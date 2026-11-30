@@ -5,6 +5,7 @@ import CoursesOffered from "@/components/CoursesOffered";
 import WhyJoinUs from "@/components/WhyJoinUs";
 import GallerySection from "@/components/GallerySection";
 import Testimonials from "@/components/Testimonials";
+import CertificatesShowcase from "@/components/CertificatesShowcase";
 import Stats from "@/components/Stats";
 import BlogSection from "@/components/BlogSection";
 import AdmissionForm from "@/components/AdmissionForm";
@@ -33,7 +34,10 @@ export default function Home() {
         {/* 6. Student Achievements — Results, testimonials and success stories */}
         <Testimonials />
 
-        {/* 7. Career Support — Internships, career guidance and verified opportunities */}
+        {/* 7. Official UK Diplomas — Featured CTH collection on Home */}
+        <CertificatesShowcase showIndividualGrid={false} />
+
+        {/* 8. Career Support — Internships, career guidance and verified opportunities */}
         <Stats />
 
         {/* 8. Latest Workshops & Events — Academy activities and masterclasses */}

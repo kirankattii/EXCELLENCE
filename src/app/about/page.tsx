@@ -21,6 +21,7 @@ import {
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import AccreditationBanner from "@/components/AccreditationBanner";
+import CertificatesShowcase from "@/components/CertificatesShowcase";
 import { ScrollReveal, StaggerContainer, StaggerItem } from "@/components/ui/ScrollReveal";
 import { HeroAtmosphere } from "@/components/ui/HeroAtmosphere";
 
@@ -587,7 +588,10 @@ export default function AboutPage() {
           </div>
         </section>
 
-        {/* 7. CTH Accreditation Banner */}
+        {/* 7. Official CTH Diplomas Awarded */}
+        <CertificatesShowcase />
+
+        {/* 8. CTH Accreditation Banner */}
         <AccreditationBanner />
       </main>
 
