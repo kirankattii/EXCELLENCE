@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { MapPin, Phone, Mail, Clock, Award } from "lucide-react";
 import BackToTopButton from "@/components/BackToTopButton";
+import { CurrentYear } from "@/components/ui/CurrentYear";
 
 export default function Footer() {
   return (
@@ -208,9 +209,9 @@ export default function Footer() {
         </div>
 
         {/* Bottom Bar: Copyright */}
-        <div className="mt-14 pt-8 border-t border-slate-800/80 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
-          <p>
-            &copy; 2026 Excellence Education Academy. All rights reserved. Recognized by CTH (UK).
+        <div className="mt-14 pt-8 border-t border-slate-800/80 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500 text-center sm:text-left">
+          <p className="text-center sm:text-left">
+            &copy; <CurrentYear /> Excellence Education Academy. All rights reserved. Recognized by CTH (UK).
           </p>
 
           <div className="flex items-center gap-6">

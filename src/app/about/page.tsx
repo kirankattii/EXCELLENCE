@@ -130,6 +130,22 @@ const INSTRUCTIONAL_ADVISORS = [
     imageAlt:
       "Mr. Alphonso Pereira, Academic Head at Excellence Education Academy",
   },
+  {
+    name: "Chef Chaya Panjikar",
+    role: "Culinary & Patisserie Faculty",
+    badge: "Culinary Mentor",
+    image: "/testinomials/Chef Chaya Panjikar.png",
+    imageAlt:
+      "Chef Chaya Panjikar, Culinary & Patisserie Faculty at Excellence Education Academy",
+  },
+  {
+    name: "Mr. Joseph Pereira",
+    role: "Master of Sommelier & Beverage Faculty",
+    badge: "Sommelier & Service",
+    image: "/testinomials/Master of Sommelier Joseph Pereira.png",
+    imageAlt:
+      "Mr. Joseph Pereira, Master of Sommelier at Excellence Education Academy",
+  },
 ];
 
 export default function AboutPage() {
@@ -538,53 +554,55 @@ export default function AboutPage() {
             <ScrollReveal variant="fade-up" className="max-w-3xl mx-auto text-center space-y-4">
               <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#F0F6FE] border border-[#1E6DEB]/20 text-xs font-black text-[#1E6DEB]">
                 <ChefHat className="w-3.5 h-3.5" aria-hidden="true" />
-                <span>COURSE MENTORS</span>
+                <span>FACULTY &amp; COURSE MENTORS</span>
               </div>
 
               <h2 className="text-3xl sm:text-5xl font-black tracking-tight text-slate-950">
-                Instructional Advisors
+                Faculty &amp; Instructional Advisors
               </h2>
 
               <p className="text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl mx-auto font-normal">
-                Dedicated academic leadership mentoring students to
+                Dedicated academic and culinary leadership mentoring students to
                 international CTH hospitality standards.
               </p>
             </ScrollReveal>
 
-            <ScrollReveal variant="scale-up" delay={0.1} className="max-w-md mx-auto">
+            <StaggerContainer
+              staggerDelay={0.08}
+              className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto"
+            >
               {INSTRUCTIONAL_ADVISORS.map((advisor) => (
-                <article
-                  key={advisor.name}
-                  className="group bg-[#F8FAFC] rounded-[32px] p-4 border border-slate-200/90 shadow-[0_4px_24px_rgba(10,17,24,0.04)] hover:shadow-[0_20px_48px_rgba(30,109,235,0.12)] hover:border-[#1E6DEB]/40 transition-all duration-300"
-                >
-                  <div className="relative aspect-[4/5] w-full rounded-[24px] overflow-hidden bg-slate-100">
-                    <Image
-                      src={advisor.image}
-                      alt={advisor.imageAlt}
-                      fill
-                      className="object-cover object-top group-hover:scale-105 transition-transform duration-500"
-                      sizes="(max-width: 768px) 100vw, 420px"
-                    />
-                    <div className="absolute inset-0 bg-gradient-to-t from-[#0A1118]/65 via-transparent to-transparent pointer-events-none" />
-                    <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between">
-                      <span className="inline-flex items-center gap-1.5 bg-[#D4F85A] text-[#0A1118] text-[10px] font-black uppercase tracking-wider px-3 py-1 rounded-full shadow-sm">
-                        <GraduationCap className="w-3 h-3" aria-hidden="true" />
-                        <span>{advisor.badge}</span>
-                      </span>
+                <StaggerItem key={advisor.name}>
+                  <article className="group bg-[#F8FAFC] rounded-[32px] p-4 border border-slate-200/90 shadow-[0_4px_24px_rgba(10,17,24,0.04)] hover:shadow-[0_20px_48px_rgba(30,109,235,0.12)] hover:border-[#1E6DEB]/40 transition-all duration-300 h-full flex flex-col">
+                    <div className="relative aspect-[4/5] w-full rounded-[24px] overflow-hidden bg-white border border-slate-100">
+                      <Image
+                        src={advisor.image}
+                        alt={advisor.imageAlt}
+                        fill
+                        className="object-cover object-top group-hover:scale-105 transition-transform duration-500"
+                        sizes="(max-width: 768px) 100vw, 33vw"
+                      />
+                      <div className="absolute inset-0 bg-gradient-to-t from-[#0A1118]/65 via-transparent to-transparent pointer-events-none" />
+                      <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between">
+                        <span className="inline-flex items-center gap-1.5 bg-[#D4F85A] text-[#0A1118] text-[10px] font-black uppercase tracking-wider px-3 py-1 rounded-full shadow-sm">
+                          <GraduationCap className="w-3 h-3" aria-hidden="true" />
+                          <span>{advisor.badge}</span>
+                        </span>
+                      </div>
                     </div>
-                  </div>
 
-                  <div className="px-3 pt-5 pb-3 text-center space-y-1">
-                    <h3 className="text-2xl font-black text-slate-950 tracking-tight">
-                      {advisor.name}
-                    </h3>
-                    <p className="text-sm font-bold text-[#1E6DEB]">
-                      {advisor.role}
-                    </p>
-                  </div>
-                </article>
+                    <div className="px-3 pt-5 pb-3 text-center space-y-1 flex-grow flex flex-col justify-center">
+                      <h3 className="text-xl sm:text-2xl font-black text-slate-950 tracking-tight">
+                        {advisor.name}
+                      </h3>
+                      <p className="text-sm font-bold text-[#1E6DEB]">
+                        {advisor.role}
+                      </p>
+                    </div>
+                  </article>
+                </StaggerItem>
               ))}
-            </ScrollReveal>
+            </StaggerContainer>
           </div>
         </section>
 

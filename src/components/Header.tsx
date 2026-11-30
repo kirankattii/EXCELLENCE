@@ -69,8 +69,8 @@ export default function Header() {
       <nav
         className={`w-full flex items-center justify-between pointer-events-auto transition-all duration-300 ease-out relative ${
           isScrolled
-            ? "max-w-6xl mt-2 sm:mt-2.5 h-12 sm:h-[58px] md:h-[62px] pl-1.5 sm:pl-2 pr-2.5 sm:pr-3 rounded-full bg-white/90 backdrop-blur-xl shadow-[0_12px_36px_-10px_rgba(10,17,24,0.14)] border border-slate-200/80 text-slate-900"
-            : "max-w-7xl mt-2 sm:mt-4 h-12 sm:h-[58px] md:h-[62px] pl-1.5 sm:pl-2 pr-2.5 sm:pr-3 rounded-full bg-white/15 backdrop-blur-md border border-white/25 text-white shadow-sm"
+            ? "max-w-6xl mt-2 sm:mt-2.5 h-14 sm:h-[58px] md:h-[62px] pl-1.5 sm:pl-2 pr-2.5 sm:pr-3 rounded-full bg-white/90 backdrop-blur-xl shadow-[0_12px_36px_-10px_rgba(10,17,24,0.14)] border border-slate-200/80 text-slate-900"
+            : "max-w-7xl mt-2 sm:mt-4 h-14 sm:h-[58px] md:h-[62px] pl-1.5 sm:pl-2 pr-2.5 sm:pr-3 rounded-full bg-white/15 backdrop-blur-md border border-white/25 text-white shadow-sm"
         }`}
         aria-label="Main Navigation"
       >
@@ -80,7 +80,7 @@ export default function Header() {
           className="flex items-center gap-2 sm:gap-2.5 group cursor-pointer"
           aria-label="Excellence Education Academy"
         >
-          <div className="relative w-10 h-10 sm:w-11 sm:h-11 md:w-13 md:h-13 flex-shrink-0 transition-transform duration-300 group-hover:scale-105">
+          <div className="relative w-12 h-12 sm:w-12 sm:h-12 md:w-13 md:h-13 flex-shrink-0 transition-transform duration-300 group-hover:scale-105">
             <Image
               src="/logo.png"
               alt="Excellence Education Academy Crest"
@@ -92,25 +92,25 @@ export default function Header() {
           <div className="flex flex-col justify-center">
             <div className="flex items-center gap-1.5 sm:gap-2 leading-none">
               <span
-                className={`font-black text-sm sm:text-lg md:text-xl tracking-tight leading-none transition-colors ${
+                className={`font-black text-base sm:text-lg md:text-xl tracking-tight leading-none transition-colors ${
                   isScrolled ? "text-slate-950" : "text-white"
                 }`}
               >
                 Excellence
               </span>
-              <div className="inline-flex items-center bg-white px-1.5 py-0.5 rounded-full border border-slate-200/80 shadow-xs flex-shrink-0">
+              <div className="inline-flex items-center bg-white px-2 py-0.5 sm:py-1 rounded-full border border-slate-200/80 shadow-xs flex-shrink-0">
                 <Image
                   src="/cth-logo.png"
                   alt="CTH UK Logo"
                   width={65}
                   height={13}
-                  className="h-2 sm:h-2.5 md:h-3 w-auto object-contain"
+                  className="h-3 sm:h-3 md:h-3.5 w-auto object-contain"
                   priority
                 />
               </div>
             </div>
             <span
-              className={`text-[8.5px] sm:text-[10.5px] font-semibold uppercase tracking-wider mt-0.5 transition-colors leading-none ${
+              className={`text-[9.5px] sm:text-[10.5px] font-semibold uppercase tracking-wider mt-0.5 transition-colors leading-none ${
                 isScrolled ? "text-slate-500" : "text-white/80"
               }`}
             >
