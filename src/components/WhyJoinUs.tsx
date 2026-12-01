@@ -124,13 +124,15 @@ export default function WhyJoinUs() {
             className="bg-white rounded-[22px] sm:rounded-[32px] p-5 sm:p-8  border border-slate-200/90 shadow-[0_4px_24px_rgba(10,17,24,0.04)] hover:shadow-[0_16px_40px_rgba(30,109,235,0.08)] hover:border-[#1E6DEB]/40 transition-all duration-300 flex flex-col justify-between space-y-5 sm:space-y-8"
           >
             <div className="space-y-3.5 sm:space-y-4">
-              <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-2xl bg-[#F0F6FE] border border-[#1E6DEB]/20 text-[#1E6DEB] flex items-center justify-center shadow-xs">
-                <Flame className="w-5 h-5 sm:w-6 sm:h-6" aria-hidden="true" />
-              </div>
+              <div className="flex items-center gap-3.5 sm:block sm:space-y-4">
+                <div className="w-11 h-11 sm:w-12 sm:h-12 shrink-0 rounded-2xl bg-[#F0F6FE] border border-[#1E6DEB]/20 text-[#1E6DEB] flex items-center justify-center shadow-xs">
+                  <Flame className="w-5 h-5 sm:w-6 sm:h-6" aria-hidden="true" />
+                </div>
 
-              <h3 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-950 tracking-tight">
-                State-of-the-Art Training Kitchens and Facilities
-              </h3>
+                <h3 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-950 tracking-tight leading-snug">
+                  State-of-the-Art Training Kitchens and Facilities
+                </h3>
+              </div>
 
               <p className="text-sm sm:text-base text-slate-600 leading-relaxed font-normal">
                 In our modern kitchen and bakery labs, students train with
@@ -186,13 +188,15 @@ export default function WhyJoinUs() {
             className="bg-white rounded-[22px] sm:rounded-[32px] p-5 sm:p-8 md:p-10 border border-slate-200/90 shadow-[0_4px_24px_rgba(10,17,24,0.04)] hover:shadow-[0_16px_40px_rgba(30,109,235,0.08)] hover:border-[#1E6DEB]/40 transition-all duration-300 flex flex-col justify-between space-y-5 sm:space-y-8"
           >
             <div className="space-y-3.5 sm:space-y-4">
-              <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-2xl bg-[#D4F85A] text-[#0A1118] flex items-center justify-center shadow-xs">
-                <Globe2 className="w-5 h-5 sm:w-6 sm:h-6" aria-hidden="true" />
-              </div>
+              <div className="flex items-center gap-3.5 sm:block sm:space-y-4">
+                <div className="w-11 h-11 sm:w-12 sm:h-12 shrink-0 rounded-2xl bg-[#D4F85A] text-[#0A1118] flex items-center justify-center shadow-xs">
+                  <Globe2 className="w-5 h-5 sm:w-6 sm:h-6" aria-hidden="true" />
+                </div>
 
-              <h3 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-950 tracking-tight">
-                Career Opportunities &amp; Placements
-              </h3>
+                <h3 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-950 tracking-tight leading-snug">
+                  Career Opportunities &amp; Placements
+                </h3>
+              </div>
 
               <p className="text-sm sm:text-base text-slate-600 leading-relaxed font-normal">
                 Graduates build careers across hotels and resorts, restaurants

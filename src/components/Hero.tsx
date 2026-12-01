@@ -78,28 +78,28 @@ export default function Hero() {
       <section className="relative pt-20 sm:pt-36 overflow-hidden text-white bg-gradient-to-b from-[#1351C7] via-[#1E6DEB] to-[#4F94FA]">
         {/* Faded White Globe, UK Flag & Cruise Ship Atmosphere */}
         <HeroAtmosphere variant="home" />
-        {/* Floating Side Action Icons (Right Edge) */}
+        {/* Floating Side Action Icons (Right Edge on Desktop, Bottom Right on Mobile) */}
         <aside
           aria-label="Quick contact"
-          className="fixed right-4 top-1/2 -translate-y-1/2 z-40 hidden sm:flex flex-col gap-3"
+          className="fixed bottom-4 right-3 sm:bottom-auto sm:right-4 sm:top-1/2 sm:-translate-y-1/2 z-40 flex flex-col gap-2.5 sm:gap-3"
         >
           <a
             href="tel:+918329208271"
-            className="w-12 h-12 rounded-full bg-[#0A1118] hover:bg-[#162436] text-[#D4F85A] flex items-center justify-center shadow-2xl hover:scale-110 transition-all focus-visible:outline-2 focus-visible:outline-[#D4F85A]"
+            className="w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-[#0A1118] hover:bg-[#162436] text-[#D4F85A] flex items-center justify-center shadow-2xl hover:scale-110 transition-all focus-visible:outline-2 focus-visible:outline-[#D4F85A]"
             aria-label="Call Admissions Directly"
             title="Call Admissions: +91 8329208271"
           >
-            <Phone className="w-5 h-5" aria-hidden="true" />
+            <Phone className="w-4 h-4 sm:w-5 sm:h-5" aria-hidden="true" />
           </a>
           <a
             href="https://wa.me/918329208271?text=Hi%20Excellence%20Education%20Academy,%20I%20am%20interested%20in%20your%20culinary%20and%20hospitality%20courses."
             target="_blank"
             rel="noopener noreferrer"
-            className="w-12 h-12 rounded-full bg-[#25D366] hover:bg-[#20ba59] text-white flex items-center justify-center shadow-2xl hover:scale-110 transition-all focus-visible:outline-2 focus-visible:outline-[#25D366]"
+            className="w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-[#25D366] hover:bg-[#20ba59] text-white flex items-center justify-center shadow-2xl hover:scale-110 transition-all focus-visible:outline-2 focus-visible:outline-[#25D366]"
             aria-label="Chat on WhatsApp"
             title="Chat on WhatsApp"
           >
-            <MessageSquare className="w-5 h-5" aria-hidden="true" />
+            <MessageSquare className="w-4 h-4 sm:w-5 sm:h-5" aria-hidden="true" />
           </a>
         </aside>
 
