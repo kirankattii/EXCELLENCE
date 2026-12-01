@@ -43,22 +43,6 @@ const TESTIMONIALS: TestimonialItem[] = [
     quote:
       "From dough lamination to chocolate tempering, our faculty guided us step by step. Earning an Ofqual-regulated CTH diploma from the UK is a proud milestone in my career.",
   },
-  {
-    name: "Alisha Joyce Coutto",
-    role: "Culinary & Hospitality Graduate",
-    location: "Excellence Education Academy • Goa",
-    image: "/testinomials/ALISHA JOYCE COUTTO.jpeg",
-    quote:
-      "The mentorship, structured practicals, and global hospitality focus at Excellence Education Academy prepared me to step into professional kitchens with real confidence.",
-  },
-  {
-    name: "Swarali Shirodkar",
-    role: "Culinary & Patisserie Graduate",
-    location: "Excellence Education Academy • Goa",
-    image: "/testinomials/Swarali Shirodkar.jpg",
-    quote:
-      "Training in a supportive, industry-grade environment with dedicated chef instructors made every lab session inspiring and career-focused.",
-  },
 ];
 
 function TestimonialCard({ item }: { item: TestimonialItem }) {

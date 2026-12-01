@@ -131,20 +131,36 @@ const INSTRUCTIONAL_ADVISORS = [
       "Mr. Alphonso Pereira, Academic Head at Excellence Education Academy",
   },
   {
+    name: "Ms. Alisha Joyce Coutto",
+    role: "Academic Co-ordinator",
+    badge: "Academic Coordination",
+    image: "/testinomials/ALISHA JOYCE COUTTO.jpeg",
+    imageAlt:
+      "Ms. Alisha Joyce Coutto, Academic Co-ordinator at Excellence Education Academy",
+  },
+  {
     name: "Chef Chaya Panjikar",
-    role: "Culinary & Patisserie Faculty",
-    badge: "Culinary Mentor",
+    role: "Patisserie and Confectionery Faculty",
+    badge: "Patisserie & Confectionery",
     image: "/testinomials/Chef Chaya Panjikar.png",
     imageAlt:
-      "Chef Chaya Panjikar, Culinary & Patisserie Faculty at Excellence Education Academy",
+      "Chef Chaya Panjikar, Patisserie and Confectionery Faculty at Excellence Education Academy",
   },
   {
     name: "Mr. Joseph Pereira",
-    role: "Master of Sommelier & Beverage Faculty",
-    badge: "Sommelier & Service",
+    role: "Master of Sommelier and Bartending Faculty",
+    badge: "Sommelier & Bartending",
     image: "/testinomials/Master of Sommelier Joseph Pereira.png",
     imageAlt:
-      "Mr. Joseph Pereira, Master of Sommelier at Excellence Education Academy",
+      "Mr. Joseph Pereira, Master of Sommelier and Bartending Faculty at Excellence Education Academy",
+  },
+  {
+    name: "Ms. Swarali Shirodkar",
+    role: "Marketing & Growth Co-ordinator",
+    badge: "Marketing & Growth",
+    image: "/testinomials/Swarali Shirodkar.jpg",
+    imageAlt:
+      "Ms. Swarali Shirodkar, Marketing & Growth Co-ordinator at Excellence Education Academy",
   },
 ];
 
@@ -569,10 +585,13 @@ export default function AboutPage() {
 
             <StaggerContainer
               staggerDelay={0.08}
-              className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto"
+              className="flex flex-wrap justify-center gap-7 max-w-6xl mx-auto"
             >
               {INSTRUCTIONAL_ADVISORS.map((advisor) => (
-                <StaggerItem key={advisor.name}>
+                <StaggerItem
+                  key={advisor.name}
+                  className="w-full sm:w-[calc(50%-14px)] lg:w-[calc(33.333%-19px)]"
+                >
                   <article className="group bg-[#F8FAFC] rounded-[32px] p-4 border border-slate-200/90 shadow-[0_4px_24px_rgba(10,17,24,0.04)] hover:shadow-[0_20px_48px_rgba(30,109,235,0.12)] hover:border-[#1E6DEB]/40 transition-all duration-300 h-full flex flex-col">
                     <div className="relative aspect-[4/5] w-full rounded-[24px] overflow-hidden bg-white border border-slate-100">
                       <Image
