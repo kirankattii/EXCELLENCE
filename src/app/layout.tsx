@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import ScrollManager from "@/components/ScrollManager";
+import { SITE_NAME, SITE_URL } from "@/lib/seo";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -20,8 +21,12 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://exceleduacademy.com"),
-  title: "Excellence Education Academy | Goa's Leading Culinary & Hospitality Academy",
+  metadataBase: new URL(SITE_URL),
+  title: {
+    default:
+      "Excellence Education Academy | Goa's Leading Culinary & Hospitality Academy",
+    template: `%s`,
+  },
   description:
     "Goa's first CTH-accredited culinary and hospitality institute. Professional Diplomas & Certificates in Culinary Skills, Patisserie, Cruise Hospitality, Front Office, and Bartending with 100% placement assistance.",
   keywords: [
@@ -34,16 +39,31 @@ export const metadata: Metadata = {
     "Chef training institute Goa",
     "Excellence Education Academy",
   ],
+  alternates: {
+    canonical: "/",
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
+  },
   icons: {
     icon: "/logo.png",
     apple: "/logo.png",
   },
   openGraph: {
-    title: "Excellence Education Academy | Goa's Leading Culinary & Hospitality Academy",
+    title:
+      "Excellence Education Academy | Goa's Leading Culinary & Hospitality Academy",
     description:
       "Goa's first CTH-accredited institute for culinary arts, pastry, cruise line hospitality, and hotel management with dedicated placement assistance.",
-    url: "https://exceleduacademy.com",
-    siteName: "Excellence Education Academy",
+    url: SITE_URL,
+    siteName: SITE_NAME,
     images: [
       {
         url: "/logo1.png",
@@ -55,6 +75,68 @@ export const metadata: Metadata = {
     locale: "en_IN",
     type: "website",
   },
+  twitter: {
+    card: "summary_large_image",
+    title:
+      "Excellence Education Academy | Goa's Leading Culinary & Hospitality Academy",
+    description:
+      "Goa's first CTH-accredited institute for culinary arts, pastry, cruise line hospitality, and hotel management.",
+    images: ["/logo1.png"],
+  },
+};
+
+const ORGANIZATION_SCHEMA = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": ["EducationalOrganization", "LocalBusiness"],
+      "@id": `${SITE_URL}/#organization`,
+      name: SITE_NAME,
+      url: SITE_URL,
+      logo: `${SITE_URL}/logo1.png`,
+      image: `${SITE_URL}/eea-gallary/eea-gallary1.jpg`,
+      description:
+        "Goa's premier CTH-UK accredited culinary arts, patisserie, bartending, and cruise hospitality training academy in Alto Porvorim, Goa.",
+      telephone: ["+91-8329208271", "+91-832-2418414"],
+      email: "contact@exceleduacademy.com",
+      address: {
+        "@type": "PostalAddress",
+        streetAddress:
+          "The Capital, 660/3, above Max Showroom, near O'Coqueiro Restaurant, Defence Colony, Alto Porvorim",
+        addressLocality: "Porvorim",
+        addressRegion: "Goa",
+        postalCode: "403521",
+        addressCountry: "IN",
+      },
+      openingHoursSpecification: [
+        {
+          "@type": "OpeningHoursSpecification",
+          dayOfWeek: [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+          ],
+          opens: "10:00",
+          closes: "18:00",
+        },
+      ],
+      sameAs: [
+        "https://www.instagram.com/excellence_education_academy/",
+        "https://www.facebook.com/excellenceeducationacademygoa/",
+      ],
+    },
+    {
+      "@type": "WebSite",
+      "@id": `${SITE_URL}/#website`,
+      url: SITE_URL,
+      name: SITE_NAME,
+      publisher: { "@id": `${SITE_URL}/#organization` },
+      inLanguage: "en-IN",
+    },
+  ],
 };
 
 export default function RootLayout({
@@ -68,6 +150,12 @@ export default function RootLayout({
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col bg-white text-slate-900 selection:bg-[#D4F85A] selection:text-[#0A1118]">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(ORGANIZATION_SCHEMA),
+          }}
+        />
         <ScrollManager />
         {children}
       </body>

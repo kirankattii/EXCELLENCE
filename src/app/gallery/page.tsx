@@ -4,12 +4,22 @@ import Footer from "@/components/Footer";
 import PageHero from "@/components/PageHero";
 import GallerySection from "@/components/GallerySection";
 import AccreditationBanner from "@/components/AccreditationBanner";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: "Gallery | Excellence Education Academy – Goa",
   description:
-    "Explore our commercial training kitchens, bakery labs, live hospitality service, and campus inauguration highlights at Excellence Education Academy in Alto Porvorim, Goa.",
-};
+    "Explore our commercial training kitchens, bakery labs, live practicals, and campus inauguration highlights at Excellence Education Academy in Alto Porvorim, Goa.",
+  path: "/gallery",
+  keywords: [
+    "Excellence Education Academy gallery",
+    "culinary training kitchen Goa",
+    "patisserie lab Goa",
+    "hospitality student practicals Goa",
+  ],
+  image: "/eea-gallary/eea-gallary2.jpg",
+  imageAlt: "Commercial Hot Kitchen at Excellence Education Academy Goa",
+});
 
 export default function GalleryPage() {
   return (

@@ -5,12 +5,19 @@ import Footer from "@/components/Footer";
 import PageHero from "@/components/PageHero";
 import EnrollExperience from "@/components/EnrollExperience";
 import AccreditationBanner from "@/components/AccreditationBanner";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: "Enroll Online | Excellence Education Academy – Goa",
   description:
     "Apply online for CTH-UK accredited culinary, patisserie, bartending, front-of-house, and cruise hospitality courses at Excellence Education Academy in Goa.",
-};
+  path: "/enroll",
+  keywords: [
+    "enroll culinary course Goa",
+    "CTH admission Goa",
+    "apply hospitality diploma Goa",
+  ],
+});
 
 function EnrollSkeleton() {
   return (

@@ -24,12 +24,23 @@ import AccreditationBanner from "@/components/AccreditationBanner";
 import CertificatesShowcase from "@/components/CertificatesShowcase";
 import { ScrollReveal, StaggerContainer, StaggerItem } from "@/components/ui/ScrollReveal";
 import { HeroAtmosphere } from "@/components/ui/HeroAtmosphere";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: "About Us | Excellence Education Academy – Goa",
   description:
-    "Excellence Education Academy – Goa is a premier CTH-accredited vocational training institution specializing in Culinary Arts, Bakery, and Hospitality.",
-};
+    "Excellence Education Academy – Goa is a premier CTH-UK accredited vocational training institution in Alto Porvorim specializing in Culinary Arts, Bakery, and Hospitality.",
+  path: "/about",
+  keywords: [
+    "About Excellence Education Academy Goa",
+    "CTH UK approved centre Goa",
+    "culinary faculty Goa",
+    "Ofqual regulated diplomas Goa",
+    "hospitality academy Porvorim",
+  ],
+  image: "/eea-gallary/eea-gallary1.jpg",
+  imageAlt: "Excellence Education Academy Goa Campus Reception",
+});
 
 const CTH_PILLARS = [
   {

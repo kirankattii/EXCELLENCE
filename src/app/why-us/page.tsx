@@ -5,12 +5,22 @@ import PageHero from "@/components/PageHero";
 import WhyJoinUs from "@/components/WhyJoinUs";
 import Stats from "@/components/Stats";
 import AccreditationBanner from "@/components/AccreditationBanner";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: "Why Us | Excellence Education Academy – Goa",
   description:
-    "Discover top reasons to join Excellence Education Academy in Goa: CTH-UK accreditation, modern culinary & bakery labs, and 100% placement support.",
-};
+    "Discover why students choose Excellence Education Academy in Goa: CTH-UK accreditation, modern commercial culinary & bakery labs, executive chef faculty, and placement support.",
+  path: "/why-us",
+  keywords: [
+    "best culinary institute in Goa",
+    "CTH UK accredited academy Goa",
+    "cruise ship placement culinary school",
+    "hands on chef training Goa",
+  ],
+  image: "/eea-gallary/eea-gallary5.jpg",
+  imageAlt: "Bakery & Pastry Lab at Excellence Education Academy Goa",
+});
 
 export default function WhyUsPage() {
   return (

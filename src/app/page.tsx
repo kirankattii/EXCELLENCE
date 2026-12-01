@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import AccreditationBanner from "@/components/AccreditationBanner";
@@ -10,6 +11,25 @@ import Stats from "@/components/Stats";
 import BlogSection from "@/components/BlogSection";
 import AdmissionForm from "@/components/AdmissionForm";
 import Footer from "@/components/Footer";
+import { buildPageMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = buildPageMetadata({
+  title:
+    "Excellence Education Academy | Goa's Leading CTH-UK Culinary & Hospitality Academy",
+  description:
+    "Join Goa's premier CTH-UK accredited culinary arts, patisserie, bartending, front-of-house, and cruise hospitality institute in Alto Porvorim with 100% placement assistance.",
+  path: "/",
+  keywords: [
+    "Excellence Education Academy Goa",
+    "CTH UK culinary school Goa",
+    "hotel management institute in Goa",
+    "bakery and patisserie course Goa",
+    "cruise ship hospitality training Goa",
+    "professional chef diploma India",
+  ],
+  image: "/eea-gallary/eea-gallary2.jpg",
+  imageAlt: "Commercial training kitchen at Excellence Education Academy Goa",
+});
 
 export default function Home() {
   return (

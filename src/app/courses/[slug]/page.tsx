@@ -44,6 +44,7 @@ import {
   getCourseBySlug,
   type CourseIconName,
 } from "@/data/courses";
+import { SITE_NAME, SITE_URL } from "@/lib/seo";
 
 interface PageProps {
   params: Promise<{ slug: string }>;
@@ -72,12 +73,28 @@ export async function generateMetadata({
     };
   }
 
+  const canonicalPath = `/courses/${course.slug}`;
+
   return {
     title: `${course.title} | Excellence Education Academy Goa`,
     description: `${course.tagline}. ${course.description}`,
+    keywords: [
+      course.title,
+      `${course.title} Goa`,
+      "CTH UK diploma Goa",
+      "Excellence Education Academy",
+      course.level,
+    ],
+    alternates: {
+      canonical: canonicalPath,
+    },
     openGraph: {
       title: `${course.title} – CTH UK Qualification in Goa`,
       description: course.tagline,
+      url: canonicalPath,
+      siteName: SITE_NAME,
+      locale: "en_IN",
+      type: "website",
       images: [
         {
           url: course.image,
@@ -86,6 +103,12 @@ export async function generateMetadata({
           alt: course.imageAlt,
         },
       ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: `${course.title} – CTH UK Qualification in Goa`,
+      description: course.tagline,
+      images: [course.image],
     },
   };
 }
@@ -299,8 +322,27 @@ export default async function CourseDetailPage({ params }: PageProps) {
     (c) => c.id !== course.id,
   ).slice(0, 3);
 
+  const courseSchema = {
+    "@context": "https://schema.org",
+    "@type": "Course",
+    name: course.title,
+    description: course.description,
+    url: `${SITE_URL}/courses/${course.slug}`,
+    image: `${SITE_URL}${course.image}`,
+    educationalCredentialAwarded: course.awardingBody,
+    provider: {
+      "@type": "EducationalOrganization",
+      name: SITE_NAME,
+      sameAs: SITE_URL,
+    },
+  };
+
   return (
     <div className="min-h-screen flex flex-col bg-white">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(courseSchema) }}
+      />
       <Header />
 
       <main className="flex-grow">

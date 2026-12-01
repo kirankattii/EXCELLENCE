@@ -15,12 +15,24 @@ import Footer from "@/components/Footer";
 import AccreditationBanner from "@/components/AccreditationBanner";
 import CoursesCatalog from "@/components/CoursesCatalog";
 import { HeroAtmosphere } from "@/components/ui/HeroAtmosphere";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: "Courses | Excellence Education Academy – Goa",
   description:
-    "Internationally accredited CTH-UK culinary, patisserie, cruise hospitality, front of house, and bartending courses in Goa.",
-};
+    "Explore internationally accredited CTH-UK culinary, patisserie, cruise hospitality, front of house, bartending, and RPL courses at Excellence Education Academy in Goa.",
+  path: "/courses",
+  keywords: [
+    "CTH culinary courses Goa",
+    "diploma in culinary skills Goa",
+    "patisserie and confectionery course Goa",
+    "cruise hospitality course Goa",
+    "bartending certificate Goa",
+    "RPL culinary certification",
+  ],
+  image: "/images/courses/culinary-skills.jpg",
+  imageAlt: "CTH UK Culinary & Hospitality Courses in Goa",
+});
 
 export default function CoursesPage() {
   return (

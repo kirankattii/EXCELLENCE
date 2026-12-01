@@ -16,12 +16,14 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import PageHero from "@/components/PageHero";
 import AccreditationBanner from "@/components/AccreditationBanner";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: "Terms of Admission | Excellence Education Academy – Goa",
   description:
     "Admission guidelines, CTH-UK program eligibility, documentation, attendance, kitchen safety, and career placement terms at Excellence Education Academy, Goa.",
-};
+  path: "/terms-of-admission",
+});
 
 const HIGHLIGHTS = [
   {

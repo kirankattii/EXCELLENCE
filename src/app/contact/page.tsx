@@ -14,12 +14,19 @@ import Footer from "@/components/Footer";
 import AdmissionForm from "@/components/AdmissionForm";
 import AccreditationBanner from "@/components/AccreditationBanner";
 import { HeroAtmosphere } from "@/components/ui/HeroAtmosphere";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: "Contact Us | Excellence Education Academy – Goa",
   description:
-    "Get in touch with Excellence Education Academy in Alto Porvorim, Goa. Call +91 8329208271 or email contact@exceleduacademy.com for CTH-UK culinary & hospitality admissions.",
-};
+    "Get in touch with Excellence Education Academy in Alto Porvorim, Goa. Call +91 8329208271 or 0832 2418414, or email contact@exceleduacademy.com for CTH-UK admissions.",
+  path: "/contact",
+  keywords: [
+    "contact Excellence Education Academy",
+    "culinary academy Alto Porvorim Goa",
+    "hospitality admissions Goa phone",
+  ],
+});
 
 const MAPS_URL =
   "https://www.google.com/maps/search/?api=1&query=Excellence+Education+Academy+The+Capital+660%2F3+Alto+Porvorim+Goa+403521";

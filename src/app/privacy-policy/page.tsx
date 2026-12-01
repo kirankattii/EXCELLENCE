@@ -16,12 +16,14 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import PageHero from "@/components/PageHero";
 import AccreditationBanner from "@/components/AccreditationBanner";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: "Privacy Policy | Excellence Education Academy – Goa",
   description:
     "How Excellence Education Academy in Alto Porvorim, Goa collects, uses, protects, and manages applicant and student information for CTH-UK hospitality programs.",
-};
+  path: "/privacy-policy",
+});
 
 const HIGHLIGHTS = [
   {

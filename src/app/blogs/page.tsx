@@ -34,14 +34,32 @@ export const metadata: Metadata = {
     "RPL culinary certification India",
     "Excellence Education Academy Goa",
   ],
+  alternates: {
+    canonical: "/blogs",
+  },
   openGraph: {
     title: "The Culinary Journal & Insights | Excellence Education Academy Goa",
     description:
       "Explore 10 comprehensive masterclasses on commercial cookery, French patisserie, cruise ship placements, and British CTH certifications from Goa's premier culinary academy.",
     url: "https://exceleduacademy.com/blogs",
     siteName: "Excellence Education Academy",
-    locale: "en_US",
+    locale: "en_IN",
     type: "website",
+    images: [
+      {
+        url: "/logo1.png",
+        width: 1080,
+        height: 900,
+        alt: "The Culinary Journal – Excellence Education Academy Goa",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "The Culinary Journal & Insights | Excellence Education Academy Goa",
+    description:
+      "Authoritative culinary masterclasses, French pastry techniques, cruise ship career roadmaps, and CTH-UK qualification guides.",
+    images: ["/logo1.png"],
   },
 };
 
