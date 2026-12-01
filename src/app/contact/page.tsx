@@ -82,6 +82,13 @@ export default function ContactPage() {
                 <span>+91 8329208271</span>
               </a>
               <a
+                href="tel:+918322418414"
+                className="inline-flex items-center gap-2 bg-white/15 hover:bg-white/25 border border-white/30 backdrop-blur-md text-white px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold transition-colors"
+              >
+                <Phone className="w-4 h-4 text-[#D4F85A]" aria-hidden="true" />
+                <span>0832 2418414</span>
+              </a>
+              <a
                 href="mailto:contact@exceleduacademy.com"
                 className="inline-flex items-center gap-2 bg-white/15 hover:bg-white/25 border border-white/30 backdrop-blur-md text-white px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold transition-colors"
               >

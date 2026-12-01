@@ -163,14 +163,22 @@ export default function Footer() {
                   du Mundu, Goa 403521
                 </span>
               </li>
-              <li className="flex items-center gap-2.5">
-                <Phone className="w-4 h-4 text-[#D4F85A] flex-shrink-0" />
-                <a
-                  href="tel:+918329208271"
-                  className="hover:text-white transition-colors font-bold text-slate-300"
-                >
-                  +91 8329208271
-                </a>
+              <li className="flex items-start gap-2.5">
+                <Phone className="w-4 h-4 text-[#D4F85A] flex-shrink-0 mt-0.5" />
+                <div className="flex flex-col gap-1">
+                  <a
+                    href="tel:+918329208271"
+                    className="hover:text-white transition-colors font-bold text-slate-300"
+                  >
+                    +91 8329208271
+                  </a>
+                  <a
+                    href="tel:+918322418414"
+                    className="hover:text-white transition-colors font-bold text-slate-300"
+                  >
+                    0832 2418414
+                  </a>
+                </div>
               </li>
               <li className="flex items-center gap-2.5">
                 <Mail className="w-4 h-4 text-[#D4F85A] flex-shrink-0" />

@@ -1177,13 +1177,22 @@ function EnrollForm({
               </ol>
 
               <div className="pt-4 border-t border-white/10 flex flex-wrap items-center justify-between gap-3 text-xs">
-                <a
-                  href="tel:+918329208271"
-                  className="inline-flex items-center gap-1.5 font-bold text-[#D4F85A] hover:underline"
-                >
-                  <Phone className="w-3.5 h-3.5" aria-hidden="true" />
-                  <span>+91 8329208271</span>
-                </a>
+                <div className="flex flex-wrap items-center gap-3">
+                  <a
+                    href="tel:+918329208271"
+                    className="inline-flex items-center gap-1.5 font-bold text-[#D4F85A] hover:underline"
+                  >
+                    <Phone className="w-3.5 h-3.5" aria-hidden="true" />
+                    <span>+91 8329208271</span>
+                  </a>
+                  <a
+                    href="tel:+918322418414"
+                    className="inline-flex items-center gap-1.5 font-bold text-[#D4F85A] hover:underline"
+                  >
+                    <Phone className="w-3.5 h-3.5" aria-hidden="true" />
+                    <span>0832 2418414</span>
+                  </a>
+                </div>
                 <Link
                   href="/courses"
                   className="inline-flex items-center gap-1 font-bold text-slate-300 hover:text-white"

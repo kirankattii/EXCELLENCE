@@ -586,6 +586,12 @@ export default function AdmissionForm() {
                   >
                     +91 8329208271
                   </a>
+                  <a
+                    href="tel:+918322418414"
+                    className="text-sm sm:text-base font-bold text-slate-950 hover:text-[#1E6DEB] transition-colors block mt-0.5"
+                  >
+                    0832 2418414
+                  </a>
                 </div>
               </div>
             </div>

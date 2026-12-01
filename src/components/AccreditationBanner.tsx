@@ -21,7 +21,7 @@ export default function AccreditationBanner() {
       step: "01",
       tag: "Regulated Curriculum",
       icon: BookOpen,
-      title: "British Standard Syllabi",
+      title: "British Standard Syllabus",
       desc: "Courses follow standardized CTH curricula regulated in the UK, mastering international culinary, bakery, and hospitality benchmarks.",
       badge: "Ofqual Regulated",
     },
@@ -168,14 +168,9 @@ export default function AccreditationBanner() {
                     <Icon className="w-4 h-4" aria-hidden="true" />
                   </div>
 
-                  <div className="flex items-center gap-1.5">
-                    <span className="text-[10px] font-bold text-white/90 bg-white/15 px-2 py-0.5 rounded-md">
-                      {item.badge}
-                    </span>
-                    <span className="text-[10px] font-black text-[#D4F85A] bg-[#0A1118]/40 px-2 py-0.5 rounded-md border border-white/15">
-                      Step {item.step}
-                    </span>
-                  </div>
+                  <span className="text-[10px] font-bold text-white/90 bg-white/15 px-2 py-0.5 rounded-md">
+                    {item.badge}
+                  </span>
                 </div>
 
                 {/* Content */}
