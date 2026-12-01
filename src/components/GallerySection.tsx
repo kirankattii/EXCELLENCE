@@ -125,6 +125,7 @@ export default function GallerySection({
   const categoryCounts = useMemo(() => {
     const counts: Record<"all" | GalleryCategory, number> = {
       all: GALLERY_ITEMS.length,
+      practicals: 0,
       kitchens: 0,
       hospitality: 0,
       launch: 0,

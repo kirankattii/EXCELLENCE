@@ -43,7 +43,7 @@ export default function Hero() {
       title: "Certificate in Professional Bartending",
       subtitle: "CTH Level 2 • Craft Mixology & Bar Ops",
       badge: "CTH Level 2",
-      image: "/images/courses/bartending-skills.jpg",
+      image: "/testinomials/Copy of ASH09930.jpg",
       link: "/courses/certificate-in-professional-bartending-skills",
     },
     {

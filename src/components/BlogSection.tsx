@@ -2,7 +2,11 @@ import Image from "next/image";
 import Link from "next/link";
 import { Clock, Calendar, Sparkles } from "lucide-react";
 import { AnimatedArrow } from "@/components/ui/AnimatedArrow";
-import { ScrollReveal, StaggerContainer, StaggerItem } from "@/components/ui/ScrollReveal";
+import {
+  ScrollReveal,
+  StaggerContainer,
+  StaggerItem,
+} from "@/components/ui/ScrollReveal";
 import { BLOG_POSTS } from "@/data/blogs";
 
 export default function BlogSection() {
@@ -10,10 +14,16 @@ export default function BlogSection() {
   const featuredPosts = BLOG_POSTS.slice(0, 3);
 
   return (
-    <section id="blogs" className="py-16 sm:py-24 bg-white border-b border-slate-200/80">
-      <div className="max-w-7xl mx-auto px-4 sm:px-8 space-y-10 sm:space-y-12">
+    <section
+      id="blogs"
+      className="py-16 sm:py-20 bg-white border-b border-slate-200/80"
+    >
+      <div className="max-w-7xl mx-auto px-4 sm:px-8 space-y-8 sm:space-y-10">
         {/* Section Header */}
-        <ScrollReveal variant="fade-up" className="max-w-3xl mx-auto text-center space-y-4">
+        <ScrollReveal
+          variant="fade-up"
+          className="max-w-3xl mx-auto text-center space-y-4"
+        >
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#F0F6FE] border border-[#1E6DEB]/20 text-xs font-black text-[#1E6DEB] shadow-xs">
             <Sparkles className="w-3.5 h-3.5" />
             <span>INDUSTRY INSIGHTS &amp; ARTICLES</span>
@@ -24,7 +34,9 @@ export default function BlogSection() {
           </h2>
 
           <p className="text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl mx-auto font-normal">
-            Practical techniques, cruise career guides, and British CTH-UK qualification insights straight from our Goa campus training kitchens.
+            Practical techniques, cruise career guides, and British CTH-UK
+            qualification insights straight from our Goa campus training
+            kitchens.
           </p>
         </ScrollReveal>
 
@@ -55,12 +67,18 @@ export default function BlogSection() {
                 <div className="p-4 sm:p-5 space-y-2.5">
                   <div className="flex items-center gap-2.5 text-[11px] text-slate-400 font-semibold">
                     <span className="flex items-center gap-1">
-                      <Calendar className="w-3 h-3 text-[#1E6DEB]" aria-hidden="true" />
+                      <Calendar
+                        className="w-3 h-3 text-[#1E6DEB]"
+                        aria-hidden="true"
+                      />
                       <span>{post.publishedDate}</span>
                     </span>
                     <span>•</span>
                     <span className="flex items-center gap-1">
-                      <Clock className="w-3 h-3 text-slate-400" aria-hidden="true" />
+                      <Clock
+                        className="w-3 h-3 text-slate-400"
+                        aria-hidden="true"
+                      />
                       <span>{post.readTime}</span>
                     </span>
                   </div>
@@ -95,10 +113,10 @@ export default function BlogSection() {
         </StaggerContainer>
 
         {/* View All Blogs CTA */}
-        <div className="text-center pt-4">
+        <div className="text-center pt-2">
           <Link
             href="/blogs"
-            className="inline-flex items-center gap-2.5 bg-[#0A1118] text-white hover:bg-[#1E6DEB] font-black text-sm px-8 py-4 rounded-full shadow-md transition-all duration-200 hover:-translate-y-0.5"
+            className="inline-flex items-center gap-2.5 bg-[#0A1118] text-white hover:bg-[#1E6DEB] font-black text-sm px-8 py-3 sm:py-4 rounded-full shadow-md transition-all duration-200 hover:-translate-y-0.5"
           >
             <span>Explore All 10 Articles &amp; Guides</span>
             <AnimatedArrow size={14} />

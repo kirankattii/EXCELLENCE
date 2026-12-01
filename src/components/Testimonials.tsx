@@ -92,7 +92,7 @@ function TestimonialCard({ item }: { item: TestimonialItem }) {
             />
           </div>
 
-          <p className="text-[11px] sm:text-[13px] text-slate-700 leading-snug sm:leading-relaxed font-normal line-clamp-3 sm:line-clamp-5">
+          <p className="text-[11px] sm:text-[13px] text-slate-700 leading-snug sm:leading-relaxed font-normal line-clamp-6 ">
             &ldquo;{item.quote}&rdquo;
           </p>
         </div>

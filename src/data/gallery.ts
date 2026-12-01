@@ -1,4 +1,8 @@
-export type GalleryCategory = "kitchens" | "hospitality" | "launch";
+export type GalleryCategory =
+  | "practicals"
+  | "kitchens"
+  | "hospitality"
+  | "launch";
 
 export interface GalleryItem {
   id: string;
@@ -17,12 +21,97 @@ export const GALLERY_CATEGORIES: {
   label: string;
 }[] = [
   { id: "all", label: "All Moments" },
+  { id: "practicals", label: "Live Practicals" },
   { id: "kitchens", label: "Kitchens & Labs" },
   { id: "hospitality", label: "Campus & Hospitality" },
   { id: "launch", label: "Inauguration & Launch" },
 ];
 
 export const GALLERY_ITEMS: GalleryItem[] = [
+  {
+    id: "ash-culinary-plating-brigade",
+    src: "/testinomials/Copy of ASH09990.jpg",
+    title: "Culinary Brigade Plating Service",
+    caption:
+      "CTH Culinary Skills student executing precision plating and garnish finishing across the stainless steel service pass in our Goa hot kitchen.",
+    category: "practicals",
+    categoryLabel: "Live Practicals",
+    tag: "Hot Kitchen Pass",
+    focalPoint: "top",
+    featured: true,
+  },
+  {
+    id: "ash-fine-dining-garnishing",
+    src: "/testinomials/Copy of ASH09987.jpg",
+    title: "Fine-Dining Plating & Garnishing",
+    caption:
+      "Hands-on portion control and restaurant-grade plating drills preparing students for 5-star hotels and international cruise galleys.",
+    category: "practicals",
+    categoryLabel: "Live Practicals",
+    tag: "Plating Practical",
+    focalPoint: "top",
+    featured: true,
+  },
+  {
+    id: "ash-patisserie-mentorship",
+    src: "/testinomials/Copy of ASH09972.jpg",
+    title: "Chef Chaya Panjikar • Patisserie Mentorship",
+    caption:
+      "Direct one-on-one pastry demonstration in our Goa patisserie studio, guiding students through chocolate garnish and cake finishing techniques.",
+    category: "practicals",
+    categoryLabel: "Live Practicals",
+    tag: "Faculty Demo",
+    focalPoint: "top",
+    featured: true,
+  },
+  {
+    id: "ash-cake-piping-practical",
+    src: "/testinomials/Copy of ASH09978.jpg",
+    title: "Artisan Cake Piping & Finishing",
+    caption:
+      "Patisserie & Confectionery student practicing precision rosette piping and chocolate curl finishing on a professional turntable.",
+    category: "practicals",
+    categoryLabel: "Live Practicals",
+    tag: "Patisserie Lab",
+    focalPoint: "top",
+    featured: true,
+  },
+  {
+    id: "ash-patisserie-student-showcase",
+    src: "/testinomials/Copy of ASH09981.jpg",
+    title: "Patisserie Graduates & Finished Creations",
+    caption:
+      "CTH Level 2 Patisserie & Confectionery students showcasing their completed frosted gateau in the Excellence Education Academy bakery lab.",
+    category: "practicals",
+    categoryLabel: "Live Practicals",
+    tag: "Student Showcase",
+    focalPoint: "top",
+    featured: true,
+  },
+  {
+    id: "ash-hot-kitchen-chef-demo",
+    src: "/testinomials/Copy of ASH09965.jpg",
+    title: "Live Commercial Kitchen Demonstration",
+    caption:
+      "Senior culinary faculty demonstrating pan-searing and seasoning technique at the induction workstations inside our commercial kitchen.",
+    category: "practicals",
+    categoryLabel: "Live Practicals",
+    tag: "Chef Mentorship",
+    focalPoint: "top",
+    featured: true,
+  },
+  {
+    id: "ash-sommelier-bar-lab",
+    src: "/testinomials/Copy of ASH09930.jpg",
+    title: "Master of Sommelier & Beverage Lab",
+    caption:
+      "Mr. Joseph Pereira at the Excellence Education Academy beverage and bartending training bar overlooking Alto Porvorim, Goa.",
+    category: "practicals",
+    categoryLabel: "Live Practicals",
+    tag: "Beverage & Bar",
+    focalPoint: "top",
+    featured: true,
+  },
   {
     id: "eea-hot-kitchen",
     src: "/eea-gallary/eea-gallary2.jpg",
