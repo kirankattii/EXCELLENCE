@@ -21,8 +21,8 @@ export function HeroAtmosphere({
     >
       {/* 1. Faded White 3D Globe (Top-Left Flank) */}
       <div
-        className={`absolute -left-16 sm:-left-10 lg:-left-6 top-14 sm:top-20 w-[220px] sm:w-[360px] aspect-square opacity-25 sm:opacity-30 lg:opacity-35 transition-all duration-500 [mask-image:radial-gradient(circle_at_50%_50%,black_40%,transparent_72%)] ${
-          isHome ? "lg:top-16 lg:w-[480px]" : "lg:top-10 lg:w-[340px]"
+        className={`absolute -left-16 sm:-left-10 lg:-left-6 top-24 sm:top-20 w-[250px] sm:w-[400px] aspect-square opacity-25 sm:opacity-30 lg:opacity-35 transition-all duration-500 [mask-image:radial-gradient(circle_at_50%_50%,black_40%,transparent_72%)] ${
+          isHome ? "lg:top-14 lg:w-[540px]" : "lg:top-10 lg:w-[380px]"
         }`}
       >
         <Image
@@ -32,15 +32,15 @@ export function HeroAtmosphere({
           className="object-contain"
           sizes={
             isHome
-              ? "(max-width: 640px) 220px, (max-width: 1024px) 360px, 480px"
-              : "(max-width: 640px) 220px, (max-width: 1024px) 360px, 340px"
+              ? "(max-width: 640px) 250px, (max-width: 1024px) 400px, 540px"
+              : "(max-width: 640px) 250px, (max-width: 1024px) 400px, 380px"
           }
         />
       </div>
 
       {/* 2. Blended UK Flag & Sunlit Cruise Ship Composition (Top-Right Flank) */}
       <div
-        className={`absolute -right-10 sm:-right-8 lg:-right-4 top-12 sm:top-16 w-[250px] sm:w-[430px] h-[245px] sm:h-[395px] pointer-events-none transition-all duration-500 [mask-image:radial-gradient(ellipse_at_55%_48%,black_42%,transparent_80%)] ${
+        className={`absolute -right-10 sm:-right-8 lg:-right-4 top-22 sm:top-16 w-[250px] sm:w-[430px] h-[245px] sm:h-[395px] pointer-events-none transition-all duration-500 [mask-image:radial-gradient(ellipse_at_55%_48%,black_42%,transparent_80%)] ${
           isHome
             ? "lg:top-12 lg:w-[580px] lg:h-[510px]"
             : "lg:top-8 lg:w-[420px] lg:h-[360px]"
