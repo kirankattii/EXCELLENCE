@@ -20,10 +20,12 @@ import { ScrollReveal } from "@/components/ui/ScrollReveal";
 
 const COURSE_SLUGS: Record<string, string> = {
   "diploma-culinary": "/courses/diploma-in-culinary-skills",
-  "diploma-patisserie": "/courses/diploma-in-patisserie-and-confectionery-skills",
+  "diploma-patisserie":
+    "/courses/diploma-in-patisserie-and-confectionery-skills",
   "diploma-cruise": "/courses/diploma-in-cruise-hospitality-services",
   "cert-bartending": "/courses/certificate-in-professional-bartending-skills",
-  "cert-front-office": "/courses/certificate-in-restaurant-front-of-house-service",
+  "cert-front-office":
+    "/courses/certificate-in-restaurant-front-of-house-service",
   "award-cookery": "/courses/award-in-basic-cookery-skills",
 };
 
@@ -153,7 +155,8 @@ export default function CoursesOffered() {
     const { scrollLeft, scrollWidth, clientWidth } = track;
     const maxScrollLeft = Math.max(0, scrollWidth - clientWidth);
     const trackRect = track.getBoundingClientRect();
-    const paddingLeft = Number.parseFloat(getComputedStyle(track).paddingLeft) || 0;
+    const paddingLeft =
+      Number.parseFloat(getComputedStyle(track).paddingLeft) || 0;
 
     // Build exact deduplicated snap stops that are actually reachable on the current viewport
     const positions: number[] = [];
@@ -280,7 +283,10 @@ export default function CoursesOffered() {
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-8 space-y-6 sm:space-y-12">
         {/* Section Header */}
-        <ScrollReveal variant="fade-up" className="max-w-3xl mx-auto text-center space-y-3 sm:space-y-4">
+        <ScrollReveal
+          variant="fade-up"
+          className="max-w-3xl mx-auto text-center space-y-3 sm:space-y-4"
+        >
           <div className="inline-flex items-center gap-2 px-3.5 sm:px-4 py-1 sm:py-1.5 rounded-full bg-[#F0F6FE] border border-[#1E6DEB]/20 text-[11px] sm:text-xs font-black text-[#1E6DEB] shadow-xs">
             <Award className="w-3.5 h-3.5" aria-hidden="true" />
             <span>CTH ACCREDITED VOCATIONAL PATHWAYS</span>
@@ -290,9 +296,9 @@ export default function CoursesOffered() {
             <Image
               src="/cth-approved.png"
               alt="CTH Approved Centre"
-              width={180}
-              height={72}
-              className="h-8 sm:h-10 w-auto object-contain"
+              width={220}
+              height={88}
+              className="h-11 sm:h-14 w-auto object-contain"
             />
           </div>
 
@@ -314,7 +320,11 @@ export default function CoursesOffered() {
         </ScrollReveal>
 
         {/* Horizontal Slider Wrapper */}
-        <ScrollReveal variant="fade-up" delay={0.1} className="space-y-3 sm:space-y-5">
+        <ScrollReveal
+          variant="fade-up"
+          delay={0.1}
+          className="space-y-3 sm:space-y-5"
+        >
           {/* Top Controls Bar: Program Summary + Highlighted Prev/Next Arrows */}
           <div className="flex items-center justify-between gap-3">
             <div className="flex items-center gap-2.5">
@@ -449,7 +459,10 @@ export default function CoursesOffered() {
                       className="w-full inline-flex items-center justify-center gap-1 sm:gap-1.5 bg-[#F0F6FE] hover:bg-[#E0EEFD] border border-[#1E6DEB]/25 text-[#1E6DEB] hover:text-[#175CD3] font-black text-[11px] sm:text-xs py-2.5 sm:py-3 px-2 sm:px-3 rounded-full transition-all duration-200 text-center"
                     >
                       <span className="truncate">Course Details</span>
-                      <AnimatedArrow size={12} boxClassName="h-3.5 w-3.5 shrink-0" />
+                      <AnimatedArrow
+                        size={12}
+                        boxClassName="h-3.5 w-3.5 shrink-0"
+                      />
                     </Link>
 
                     <Link
