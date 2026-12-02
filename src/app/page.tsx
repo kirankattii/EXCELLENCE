@@ -27,8 +27,9 @@ export const metadata: Metadata = buildPageMetadata({
     "cruise ship hospitality training Goa",
     "professional chef diploma India",
   ],
-  image: "/eea-gallary/eea-gallary2.jpg",
-  imageAlt: "Commercial training kitchen at Excellence Education Academy Goa",
+  image: "/home-meta.png",
+  imageAlt:
+    "Excellence Education Academy – Goa's Leading CTH-UK Culinary & Hospitality Academy",
 });
 
 export default function Home() {
