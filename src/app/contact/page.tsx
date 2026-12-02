@@ -225,7 +225,10 @@ export default function ContactPage() {
           </div>
         </section>
 
-        {/* 4. CTH Accreditation Banner */}
+        {/* 4. Contact & Admissions Inquiry Form */}
+        <AdmissionForm />
+
+        {/* 5. CTH Accreditation Banner */}
         <AccreditationBanner />
       </main>
 

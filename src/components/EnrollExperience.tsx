@@ -28,6 +28,7 @@ import {
 } from "lucide-react";
 import { AnimatedArrow } from "@/components/ui/AnimatedArrow";
 import { submitInquiry } from "@/app/actions/inquire";
+import { submitToWeb3Forms } from "@/lib/web3forms";
 import {
   COURSE_PROGRAMS,
   resolveCourseParam,
@@ -331,22 +332,29 @@ function EnrollForm({
 
     setSubmitting(true);
     const data = new FormData(form);
-    data.set("gradeStream", selectedCourse?.title ?? "General Inquiry");
+    const courseTitle = selectedCourse?.title ?? "General Inquiry";
+    data.set("gradeStream", courseTitle);
     data.set("source", "enroll-page");
 
-    const result = await submitInquiry(data);
+    const [web3Result, localResult] = await Promise.all([
+      submitToWeb3Forms(data, {
+        subject: `New Online Enrollment - ${courseTitle}`,
+      }),
+      submitInquiry(data).catch(() => null),
+    ]);
     setSubmitting(false);
 
-    if (result.success) {
+    if (web3Result.success) {
+      const fallbackRef = `EEA-${Date.now().toString().slice(-6)}`;
       setSubmittedData({
-        referenceId: result.referenceId || "EEA-APP",
+        referenceId: localResult?.referenceId || fallbackRef,
         name: fullName.trim(),
         phone: phone.trim(),
         courseTitle: selectedCourse?.title ?? "CTH Program",
       });
     } else {
       setServerError(
-        result.error || "Failed to submit application. Please try again.",
+        web3Result.error || "Failed to submit application. Please try again.",
       );
     }
   };

@@ -24,6 +24,7 @@ import {
 } from "lucide-react";
 import { AnimatedArrow } from "@/components/ui/AnimatedArrow";
 import { submitInquiry } from "@/app/actions/inquire";
+import { submitToWeb3Forms } from "@/lib/web3forms";
 
 const COURSE_OPTIONS = [
   {
@@ -150,11 +151,16 @@ export default function AdmissionForm() {
     const form = e.currentTarget;
     const data = new FormData(form);
 
-    const result = await submitInquiry(data);
+    const [web3Result] = await Promise.all([
+      submitToWeb3Forms(data, {
+        subject: `New Admission Inquiry - ${selectedCourse}`,
+      }),
+      submitInquiry(data).catch(() => null),
+    ]);
 
     setSubmitting(false);
 
-    if (result.success) {
+    if (web3Result.success) {
       setStudentSuccessName((data.get("studentName") as string) || "Applicant");
       setPhoneSuccess((data.get("phone") as string) || "");
       setSubmitted(true);
@@ -162,7 +168,7 @@ export default function AdmissionForm() {
       form.reset();
     } else {
       setErrorMessage(
-        result.error || "Failed to submit inquiry. Please try again.",
+        web3Result.error || "Failed to submit inquiry. Please try again.",
       );
     }
   };
