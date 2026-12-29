@@ -71,16 +71,10 @@ function ProgramIcon({
 export default function EnrollExperience() {
   const searchParams = useSearchParams();
   const rawCourseParam = searchParams.get("course");
-  const rawPathwayParam = searchParams.get("pathway");
 
   const preselectedCourse = useMemo(() => {
-    const resolved = resolveCourseParam(rawCourseParam);
-    if (resolved) return resolved;
-    if (rawPathwayParam?.toLowerCase() === "rpl") {
-      return resolveCourseParam("rpl-certification");
-    }
-    return null;
-  }, [rawCourseParam, rawPathwayParam]);
+    return resolveCourseParam(rawCourseParam) ?? null;
+  }, [rawCourseParam]);
 
   return (
     <EnrollForm
@@ -105,9 +99,7 @@ function EnrollForm({
   const [email, setEmail] = useState("");
   const [phone, setPhone] = useState("");
   const [city, setCity] = useState("");
-  const [educationLevel, setEducationLevel] = useState<string>(
-    () => (preselectedCourse?.id === "rpl-certification" ? "working-pro" : "10th-pass"),
-  );
+  const [educationLevel, setEducationLevel] = useState<string>("10th-pass");
   const [queries, setQueries] = useState("");
 
   const [submitting, setSubmitting] = useState(false);
@@ -303,9 +295,6 @@ function EnrollForm({
     (courseId: string) => {
       setSelectedCourseId(courseId);
       setWasAutoSelected(false);
-      if (courseId === "rpl-certification") {
-        setEducationLevel("working-pro");
-      }
       courseSelectRef.current?.focus();
     },
     [],
@@ -652,9 +641,6 @@ function EnrollForm({
                           onChange={(e) => {
                             setSelectedCourseId(e.target.value);
                             setWasAutoSelected(false);
-                            if (e.target.value === "rpl-certification") {
-                              setEducationLevel("working-pro");
-                            }
                           }}
                           className="enroll-select appearance-none w-full bg-slate-50 hover:bg-white text-slate-950 font-semibold text-xs sm:text-sm px-3.5 sm:px-4 pr-10 sm:pr-11 py-2 sm:py-3.5 rounded-xl sm:rounded-2xl border border-slate-200 focus:border-[#1E6DEB] focus:ring-2 focus:ring-[#1E6DEB]/15 focus:bg-white focus:outline-none transition-all min-h-[40px] sm:min-h-[50px] cursor-pointer truncate"
                         >
@@ -672,9 +658,9 @@ function EnrollForm({
                               </option>
                             ))}
                           </optgroup>
-                          <optgroup label="Foundation & Working Professional Pathways">
+                          <optgroup label="CTH Level 1 Foundation Award">
                             {COURSE_PROGRAMS.filter(
-                              (c) => c.track === "award" || c.track === "rpl",
+                              (c) => c.track === "award",
                             ).map((course) => (
                               <option key={course.id} value={course.id}>
                                 {course.title} ({course.shortDuration})

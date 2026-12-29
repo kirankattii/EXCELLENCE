@@ -35,7 +35,7 @@ export const CERTIFICATE_SPREAD: CertificateSpread = {
 export const CERTIFICATES: CertificateItem[] = [
   {
     id: "cert-brendon-monteiro",
-    src: "/certificates/certificate1.png",
+    src: "/certificates/brendon_francis_monteiro_framed_certificate.jpeg",
     studentName: "Brendon Francis Monteiro",
     qualification: "CTH Level 2 Diploma in Culinary Skills",
     category: "culinary",
@@ -49,7 +49,7 @@ export const CERTIFICATES: CertificateItem[] = [
   },
   {
     id: "cert-ruchira-parab",
-    src: "/certificates/certificate2.png",
+    src: "/certificates/ruchira_vijay_parab_framed_certificate.jpeg",
     studentName: "Ruchira Vijay Parab",
     qualification: "CTH Level 2 Diploma in Culinary Skills",
     category: "culinary",
@@ -63,7 +63,7 @@ export const CERTIFICATES: CertificateItem[] = [
   },
   {
     id: "cert-suzana-john",
-    src: "/certificates/certificate3.png",
+    src: "/certificates/suzana_john_framed_certificate.jpeg",
     studentName: "Suzana John",
     qualification: "CTH Level 2 Diploma in Patisserie and Confectionery Skills",
     category: "patisserie",
@@ -77,7 +77,7 @@ export const CERTIFICATES: CertificateItem[] = [
   },
   {
     id: "cert-deepkumari-kusari",
-    src: "/certificates/certificate4.png",
+    src: "/certificates/deepkumari_kusari_framed_certificate.jpeg",
     studentName: "Deepkumari Kusari",
     qualification: "CTH Level 2 Diploma in Patisserie and Confectionery Skills",
     category: "patisserie",

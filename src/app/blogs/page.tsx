@@ -16,7 +16,6 @@ import {
 } from "lucide-react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-import AccreditationBanner from "@/components/AccreditationBanner";
 import { AnimatedArrow } from "@/components/ui/AnimatedArrow";
 import { BLOG_POSTS } from "@/data/blogs";
 import BlogsClient from "./BlogsClient";
@@ -261,9 +260,6 @@ export default function BlogsPage() {
 
         {/* Blogs Catalog, Search & Filter Section */}
         <BlogsClient />
-
-        {/* CTH UK Accreditation Banner */}
-        <AccreditationBanner />
       </main>
 
       <Footer />

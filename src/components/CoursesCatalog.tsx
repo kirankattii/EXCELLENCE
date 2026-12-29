@@ -50,11 +50,6 @@ const FILTER_TABS: Array<{ id: FilterTrack; label: string; count: number }> = [
     label: "Foundation Award (1 Month)",
     count: COURSE_PROGRAMS.filter((c) => c.track === "award").length,
   },
-  {
-    id: "rpl",
-    label: "Working Professionals (RPL)",
-    count: COURSE_PROGRAMS.filter((c) => c.track === "rpl").length,
-  },
 ];
 
 function CourseIcon({
@@ -81,43 +76,6 @@ function CourseIcon({
     default:
       return <Award className={className} aria-hidden="true" />;
   }
-}
-
-function renderEligibility(text: string) {
-  if (text.includes(" | ")) {
-    const [part1, part2] = text.split(" | ");
-    return (
-      <>
-        {/* Mobile: 2 lines */}
-        <div className="leading-snug sm:hidden">
-          <span className="block font-medium text-slate-800">{part1}</span>
-          <span className="block text-[11px] text-slate-500 font-normal">{part2}</span>
-        </div>
-        {/* Desktop / Tablet: single line */}
-        <span className="hidden sm:inline whitespace-nowrap">{text}</span>
-      </>
-    );
-  }
-  if (text.includes(" / ")) {
-    const [part1, part2] = text.split(" / ");
-    return (
-      <>
-        {/* Mobile: 2 lines */}
-        <div className="leading-snug sm:hidden">
-          <span className="block font-medium text-slate-800">{part1}</span>
-          <span className="block text-[11px] text-slate-500 font-normal">{part2}</span>
-        </div>
-        {/* Desktop / Tablet: single line */}
-        <span className="hidden sm:inline whitespace-nowrap">{text}</span>
-      </>
-    );
-  }
-  return (
-    <>
-      <span className="block leading-snug sm:hidden">{text}</span>
-      <span className="hidden sm:inline whitespace-nowrap">{text}</span>
-    </>
-  );
 }
 
 export default function CoursesCatalog() {
@@ -320,80 +278,6 @@ export default function CoursesCatalog() {
           </StaggerItem>
         ))}
       </StaggerContainer>
-
-      {/* Quick Comparison Table */}
-      <ScrollReveal variant="fade-up" className="rounded-[20px] sm:rounded-[32px] bg-[#F8FAFC] border border-slate-200/90 p-2.5 sm:p-8 shadow-xs space-y-3.5 sm:space-y-5">
-        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1.5 sm:gap-2 px-1 sm:px-0">
-          <div>
-            <span className="text-[10px] sm:text-[11px] font-black uppercase tracking-widest text-[#1E6DEB]">
-              AT A GLANCE
-            </span>
-            <h3 className="text-lg sm:text-2xl font-black text-slate-950 tracking-tight">
-              Program Comparison &amp; Dedicated Pages
-            </h3>
-          </div>
-          <span className="text-[11px] sm:text-xs font-bold text-slate-500">
-            Regulated by CTH (UK) &amp; Ofqual (UK)
-          </span>
-        </div>
-
-        <div className="overflow-x-auto rounded-xl sm:rounded-2xl border border-slate-200 bg-white">
-          <table className="w-full text-left border-collapse text-xs sm:text-sm">
-            <thead>
-              <tr className="bg-slate-50 border-b border-slate-200 text-[10px] sm:text-[11px] font-black uppercase tracking-wider text-slate-500">
-                <th className="py-3 px-3 sm:py-3.5 sm:px-5">Program</th>
-                <th className="py-3 px-2.5 sm:py-3.5 sm:px-4">Level</th>
-                <th className="py-3 px-2.5 sm:py-3.5 sm:px-4">Duration</th>
-                <th className="py-3 px-2.5 sm:py-3.5 sm:px-4 min-w-[140px] sm:min-w-0 sm:whitespace-nowrap">Eligibility</th>
-                <th className="py-3 px-3 sm:py-3.5 sm:px-5 text-right">Explore</th>
-              </tr>
-            </thead>
-            <tbody className="divide-y divide-slate-100">
-              {COURSE_PROGRAMS.map((course) => (
-                <tr
-                  key={`row-${course.id}`}
-                  className="hover:bg-[#F0F6FE]/50 transition-colors"
-                >
-                  <td className="py-3 px-3 sm:py-3.5 sm:px-5 font-bold text-slate-950">
-                    <Link
-                      href={`/courses/${course.slug}`}
-                      className="hover:text-[#1E6DEB] transition-colors"
-                    >
-                      {course.shortTitle}
-                    </Link>
-                  </td>
-                  <td className="py-3 px-2.5 sm:py-3.5 sm:px-4 whitespace-nowrap">
-                    <span className="inline-block bg-[#D4F85A] text-[#0A1118] text-[10px] font-black px-2.5 py-0.5 rounded-full">
-                      {course.level}
-                    </span>
-                  </td>
-                  <td className="py-3 px-2.5 sm:py-3.5 sm:px-4 font-semibold text-slate-700 whitespace-nowrap">
-                    {course.shortDuration}
-                  </td>
-                  <td className="py-3 px-2.5 sm:py-3.5 sm:px-4 text-slate-600 min-w-[140px] sm:min-w-0 sm:whitespace-nowrap">
-                    {renderEligibility(course.eligibility)}
-                  </td>
-                  <td className="py-3 px-3 sm:py-3.5 sm:px-5 text-right whitespace-nowrap space-x-2.5 sm:space-x-3">
-                    <Link
-                      href={`/courses/${course.slug}`}
-                      className="inline-flex items-center gap-1 font-black text-xs text-[#1E6DEB] hover:text-[#175CD3]"
-                    >
-                      <span>Details</span>
-                      <AnimatedArrow size={12} boxClassName="h-3 w-3" />
-                    </Link>
-                    <Link
-                      href={`/enroll?course=${course.id}`}
-                      className="inline-flex items-center gap-1 font-black text-xs text-slate-800 hover:text-black"
-                    >
-                      <span>Enroll</span>
-                    </Link>
-                  </td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-      </ScrollReveal>
     </div>
   );
 }

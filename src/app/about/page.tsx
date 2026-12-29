@@ -167,14 +167,6 @@ const INSTRUCTIONAL_ADVISORS = [
     imageAlt:
       "Mr. Joseph Pereira, Master of Sommelier and Bartending Faculty at Excellence Education Academy",
   },
-  {
-    name: "Ms. Swarali Shirodkar",
-    role: "Marketing & Growth Co-ordinator",
-    badge: "Marketing & Growth",
-    image: "/testinomials/Swarali Shirodkar.jpg",
-    imageAlt:
-      "Ms. Swarali Shirodkar, Marketing & Growth Co-ordinator at Excellence Education Academy",
-  },
 ];
 
 export default function AboutPage() {
@@ -212,7 +204,7 @@ export default function AboutPage() {
             <div className="space-y-4 max-w-4xl mx-auto">
               <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#0A1118]/30 border border-white/25 backdrop-blur-md text-[11px] font-black uppercase tracking-widest text-[#D4F85A]">
                 <Sparkles className="w-3.5 h-3.5" aria-hidden="true" />
-                <span>WHO ARE &ldquo;EXCELLENCE EDUCATION ACADEMY&rdquo;?</span>
+                <span>WHO WE ARE</span>
               </div>
 
               <h1 className="text-4xl sm:text-6xl lg:text-7xl font-black tracking-tight text-white leading-[1.05] drop-shadow-[0_4px_24px_rgba(0,0,0,0.3)]">
@@ -244,7 +236,7 @@ export default function AboutPage() {
                 </div>
 
                 <h2 className="text-3xl sm:text-5xl font-black tracking-tight text-slate-950 leading-[1.1]">
-                  Who Are &ldquo;Excellence Education Academy&rdquo;?
+                  Who We Are
                 </h2>
 
                 <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
@@ -278,7 +270,7 @@ export default function AboutPage() {
                   </div>
                   <div className="rounded-2xl bg-[#D4F85A] border border-[#8BAE16]/25 p-4">
                     <p className="text-2xl font-black text-[#0A1118]">
-                      30+ Yrs
+                      40+ Yrs
                     </p>
                     <p className="text-xs font-bold text-[#0A1118]/80 mt-1">
                       CTH Awarding Expertise
@@ -349,85 +341,11 @@ export default function AboutPage() {
           </div>
         </section>
 
-        {/* 3. What is CTH? / CTH Accreditation */}
-        <section className="py-10 sm:py-16 md:py-24 bg-[#F8FAFC] border-b border-slate-200/80">
-          <div className="max-w-7xl mx-auto px-4 sm:px-8 space-y-6 sm:space-y-10 md:space-y-12">
-            {/* Section Header */}
-            <ScrollReveal variant="fade-up" className="max-w-4xl mx-auto text-center space-y-3 sm:space-y-5">
-              <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3.5 sm:px-4 py-1 sm:py-1.5 rounded-full bg-white border border-slate-200 text-[11px] sm:text-xs font-black text-[#1E6DEB] shadow-xs">
-                <Award className="w-3 h-3 sm:w-3.5 sm:h-3.5" aria-hidden="true" />
-                <span>CTH ACCREDITATION</span>
-              </div>
-
-              <div className="flex justify-center">
-                <div className="inline-flex items-center justify-center rounded-xl sm:rounded-2xl bg-white px-4 py-2 sm:px-6 sm:py-3 border border-slate-200/90 shadow-sm">
-                  <Image
-                    src="/cth-approved.png"
-                    alt="CTH Approved Centre — Confederation of Tourism & Hospitality"
-                    width={220}
-                    height={88}
-                    className="h-8 sm:h-12 w-auto object-contain"
-                  />
-                </div>
-              </div>
-
-              <h2 className="text-2xl sm:text-4xl md:text-5xl font-black tracking-tight text-slate-950">
-                What is CTH?
-              </h2>
-
-              <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
-                The Confederation of Tourism &amp; Hospitality (CTH) is a
-                UK-based specialist awarding body offering professional
-                qualifications across the tourism, hospitality, and culinary
-                sectors. With over 30 years of expertise, CTH qualifications are
-                globally respected and recognized by employers and academic
-                institutions in over 100 countries.
-              </p>
-            </ScrollReveal>
-
-            {/* 5 CTH Pillars in balanced 6-col bento grid (3 top + 2 bottom) */}
-            <StaggerContainer
-              staggerDelay={0.08}
-              className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-3.5 sm:gap-6"
-            >
-              {CTH_PILLARS.map((pillar, idx) => {
-                const Icon = pillar.icon;
-                const spanClass = idx < 3 ? "lg:col-span-2" : "lg:col-span-3";
-                return (
-                  <StaggerItem
-                    key={pillar.number}
-                    className={`${spanClass} bg-white rounded-[20px] sm:rounded-[28px] p-4.5 sm:p-7 md:p-8 border border-slate-200/90 shadow-[0_4px_20px_rgba(10,17,24,0.03)] hover:shadow-[0_16px_36px_rgba(30,109,235,0.08)] hover:border-[#1E6DEB]/40 transition-all flex flex-col justify-between space-y-3 sm:space-y-5 group`}
-                  >
-                    <div className="space-y-2.5 sm:space-y-4">
-                      <div className="flex items-center justify-between">
-                        <div className="w-10 h-10 sm:w-12 sm:h-12 rounded-xl sm:rounded-2xl bg-[#D4F85A] text-[#0A1118] flex items-center justify-center shadow-sm group-hover:scale-105 transition-transform">
-                          <Icon className="w-5 h-5 sm:w-6 sm:h-6" aria-hidden="true" />
-                        </div>
-                        <span className="text-[11px] sm:text-xs font-black text-slate-400 tracking-wider">
-                          {pillar.number}
-                        </span>
-                      </div>
-
-                      <h3 className="text-base sm:text-lg md:text-xl font-black text-slate-950 tracking-tight">
-                        {pillar.title}
-                      </h3>
-
-                      <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-normal">
-                        {pillar.description}
-                      </p>
-                    </div>
-                  </StaggerItem>
-                );
-              })}
-            </StaggerContainer>
-          </div>
-        </section>
-
-        {/* 4. Vision, Mission And Goals */}
-        <section className="py-16 sm:py-24 bg-white border-b border-slate-200/80">
+        {/* 3. Vision, Mission And Goals */}
+        <section className="py-16 sm:py-24 bg-[#F8FAFC] border-b border-slate-200/80">
           <div className="max-w-7xl mx-auto px-4 sm:px-8 space-y-12">
             <ScrollReveal variant="fade-up" className="max-w-3xl mx-auto text-center space-y-4">
-              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#F0F6FE] border border-[#1E6DEB]/20 text-xs font-black text-[#1E6DEB]">
+              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-slate-200 text-xs font-black text-[#1E6DEB] shadow-xs">
                 <Compass className="w-3.5 h-3.5" aria-hidden="true" />
                 <span>OUR PURPOSE &amp; DIRECTION</span>
               </div>
@@ -495,7 +413,7 @@ export default function AboutPage() {
             </StaggerContainer>
 
             {/* Goals Card */}
-            <ScrollReveal variant="fade-up" delay={0.1} className="rounded-[32px] bg-[#F8FAFC] border border-slate-200/90 p-8 sm:p-10 shadow-[0_4px_24px_rgba(10,17,24,0.03)] space-y-6">
+            <ScrollReveal variant="fade-up" delay={0.1} className="rounded-[32px] bg-white border border-slate-200/90 p-8 sm:p-10 shadow-[0_4px_24px_rgba(10,17,24,0.03)] space-y-6">
               <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-200/80 pb-5">
                 <div>
                   <span className="text-xs font-black uppercase tracking-widest text-[#1E6DEB]">
@@ -514,7 +432,7 @@ export default function AboutPage() {
                 {ACADEMY_GOALS.map((goal, idx) => (
                   <div
                     key={idx}
-                    className="flex items-start gap-3 rounded-2xl bg-white p-5 border border-slate-200/80 shadow-xs"
+                    className="flex items-start gap-3 rounded-2xl bg-[#F8FAFC] p-5 border border-slate-200/80 shadow-xs"
                   >
                     <div className="w-6 h-6 rounded-full bg-[#D4F85A] text-[#0A1118] flex items-center justify-center flex-shrink-0 mt-0.5">
                       <CheckCircle2 className="w-4 h-4" aria-hidden="true" />
@@ -529,7 +447,82 @@ export default function AboutPage() {
           </div>
         </section>
 
-        {/* 5. Excellence Education Academy Gallery */}
+        {/* 4. What is CTH? / CTH Accreditation */}
+        <section className="py-10 sm:py-16 md:py-24 bg-white border-b border-slate-200/80">
+          <div className="max-w-7xl mx-auto px-4 sm:px-8 space-y-6 sm:space-y-10 md:space-y-12">
+            {/* Section Header */}
+            <ScrollReveal variant="fade-up" className="max-w-4xl mx-auto text-center space-y-3 sm:space-y-5">
+              <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3.5 sm:px-4 py-1 sm:py-1.5 rounded-full bg-[#F0F6FE] border border-[#1E6DEB]/20 text-[11px] sm:text-xs font-black text-[#1E6DEB] shadow-xs">
+                <Award className="w-3 h-3 sm:w-3.5 sm:h-3.5" aria-hidden="true" />
+                <span>CTH ACCREDITATION</span>
+              </div>
+
+              <div className="flex justify-center">
+                <div className="inline-flex items-center justify-center rounded-xl sm:rounded-2xl bg-white px-4 py-2 sm:px-6 sm:py-3 border border-slate-200/90 shadow-sm">
+                  <Image
+                    src="/cth-approved.png"
+                    alt="CTH Approved Centre — Confederation of Tourism & Hospitality"
+                    width={220}
+                    height={88}
+                    className="h-8 sm:h-12 w-auto object-contain"
+                  />
+                </div>
+              </div>
+
+              <h2 className="text-2xl sm:text-4xl md:text-5xl font-black tracking-tight text-slate-950">
+                What is CTH?
+              </h2>
+
+              <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
+                The Confederation of Tourism &amp; Hospitality (CTH) is a
+                UK-based specialist awarding body offering professional
+                qualifications across the tourism, hospitality, and culinary
+                sectors. With over 40 years of expertise, CTH qualifications are
+                globally respected and recognized by employers and academic
+                institutions in over 100 countries.
+              </p>
+            </ScrollReveal>
+
+            {/* 5 CTH Pillars in balanced 6-col bento grid (3 top + 2 bottom) */}
+            <StaggerContainer
+              staggerDelay={0.08}
+              className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-3.5 sm:gap-6"
+            >
+              {CTH_PILLARS.map((pillar, idx) => {
+                const Icon = pillar.icon;
+                const spanClass = idx < 3 ? "lg:col-span-2" : "lg:col-span-3";
+                return (
+                  <StaggerItem
+                    key={pillar.number}
+                    className={`${spanClass} bg-[#F8FAFC] rounded-[20px] sm:rounded-[28px] p-4.5 sm:p-6 border border-slate-200/90 shadow-[0_4px_20px_rgba(10,17,24,0.03)] hover:shadow-[0_16px_36px_rgba(30,109,235,0.08)] hover:border-[#1E6DEB]/40 transition-all flex flex-col justify-between group`}
+                  >
+                    <div className="space-y-2.5 sm:space-y-3">
+                      <div className="flex items-center justify-between gap-3">
+                        <div className="flex items-center gap-3 min-w-0">
+                          <div className="w-10 h-10 sm:w-11 sm:h-11 rounded-xl sm:rounded-2xl bg-[#D4F85A] text-[#0A1118] flex items-center justify-center shrink-0 shadow-sm group-hover:scale-105 transition-transform">
+                            <Icon className="w-5 h-5" aria-hidden="true" />
+                          </div>
+                          <h3 className="text-base sm:text-lg font-black text-slate-950 tracking-tight leading-snug">
+                            {pillar.title}
+                          </h3>
+                        </div>
+                        <span className="text-[11px] sm:text-xs font-black text-slate-400 tracking-wider shrink-0">
+                          {pillar.number}
+                        </span>
+                      </div>
+
+                      <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-normal">
+                        {pillar.description}
+                      </p>
+                    </div>
+                  </StaggerItem>
+                );
+              })}
+            </StaggerContainer>
+          </div>
+        </section>
+
+        {/* 5. Excellence Education Academy Gallery (commented out)
         <section className="py-16 sm:py-24 bg-[#F8FAFC] border-b border-slate-200/80">
           <div className="max-w-7xl mx-auto px-4 sm:px-8 space-y-12">
             <ScrollReveal variant="fade-up" className="max-w-3xl mx-auto text-center space-y-4">
@@ -582,6 +575,7 @@ export default function AboutPage() {
             </StaggerContainer>
           </div>
         </section>
+        */}
 
         {/* 6. Course Mentors / Instructional Advisors */}
         <section className="py-16 sm:py-24 bg-white border-b border-slate-200/80">
@@ -604,36 +598,33 @@ export default function AboutPage() {
 
             <StaggerContainer
               staggerDelay={0.08}
-              className="flex flex-wrap justify-center gap-7 max-w-6xl mx-auto"
+              className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6"
             >
               {INSTRUCTIONAL_ADVISORS.map((advisor) => (
-                <StaggerItem
-                  key={advisor.name}
-                  className="w-full sm:w-[calc(50%-14px)] lg:w-[calc(33.333%-19px)]"
-                >
-                  <article className="group bg-[#F8FAFC] rounded-[32px] p-4 border border-slate-200/90 shadow-[0_4px_24px_rgba(10,17,24,0.04)] hover:shadow-[0_20px_48px_rgba(30,109,235,0.12)] hover:border-[#1E6DEB]/40 transition-all duration-300 h-full flex flex-col">
-                    <div className="relative aspect-[4/5] w-full rounded-[24px] overflow-hidden bg-white border border-slate-100">
+                <StaggerItem key={advisor.name}>
+                  <article className="group bg-[#F8FAFC] rounded-[28px] p-3.5 border border-slate-200/90 shadow-[0_4px_24px_rgba(10,17,24,0.04)] hover:shadow-[0_20px_48px_rgba(30,109,235,0.12)] hover:border-[#1E6DEB]/40 transition-all duration-300 h-full flex flex-col">
+                    <div className="relative aspect-[4/5] w-full rounded-[22px] overflow-hidden bg-white border border-slate-100">
                       <Image
                         src={advisor.image}
                         alt={advisor.imageAlt}
                         fill
                         className="object-cover object-top group-hover:scale-105 transition-transform duration-500"
-                        sizes="(max-width: 768px) 100vw, 33vw"
+                        sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
                       />
                       <div className="absolute inset-0 bg-gradient-to-t from-[#0A1118]/65 via-transparent to-transparent pointer-events-none" />
-                      <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between">
-                        <span className="inline-flex items-center gap-1.5 bg-[#D4F85A] text-[#0A1118] text-[10px] font-black uppercase tracking-wider px-3 py-1 rounded-full shadow-sm">
+                      <div className="absolute bottom-3.5 left-3.5 right-3.5 flex items-center justify-between">
+                        <span className="inline-flex items-center gap-1.5 bg-[#D4F85A] text-[#0A1118] text-[10px] font-black uppercase tracking-wider px-2.5 py-1 rounded-full shadow-sm">
                           <GraduationCap className="w-3 h-3" aria-hidden="true" />
                           <span>{advisor.badge}</span>
                         </span>
                       </div>
                     </div>
 
-                    <div className="px-3 pt-5 pb-3 text-center space-y-1 flex-grow flex flex-col justify-center">
-                      <h3 className="text-xl sm:text-2xl font-black text-slate-950 tracking-tight">
+                    <div className="px-2 pt-4 pb-2 text-center space-y-1 flex-grow flex flex-col justify-center">
+                      <h3 className="text-lg sm:text-xl font-black text-slate-950 tracking-tight">
                         {advisor.name}
                       </h3>
-                      <p className="text-sm font-bold text-[#1E6DEB]">
+                      <p className="text-xs sm:text-sm font-bold text-[#1E6DEB]">
                         {advisor.role}
                       </p>
                     </div>

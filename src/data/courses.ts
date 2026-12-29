@@ -1,4 +1,4 @@
-export type CourseTrack = "diploma" | "certificate" | "award" | "rpl";
+export type CourseTrack = "diploma" | "certificate" | "award";
 
 export type CourseIconName =
   | "chef"
@@ -12,7 +12,7 @@ export type CourseIconName =
 export interface CourseProgram {
   id: string;
   slug: string;
-  level: "CTH Level 2" | "CTH Level 1" | "CTH RPL";
+  level: "CTH Level 2" | "CTH Level 1";
   track: CourseTrack;
   trackLabel: string;
   title: string;
@@ -563,79 +563,6 @@ export const COURSE_PROGRAMS: CourseProgram[] = [
     imageAlt: "CTH Level 1 Award in Basic Cookery Skills at Excellence Education Academy Goa",
     iconName: "utensils",
   },
-  {
-    id: "rpl-certification",
-    slug: "recognition-of-prior-learning",
-    level: "CTH RPL",
-    track: "rpl",
-    trackLabel: "Working Professionals",
-    title: "Recognition of Prior Learning (RPL) British Certification",
-    shortTitle: "Recognition of Prior Learning (RPL)",
-    tagline: "Fast-Track British CTH Certification for Working Hospitality Professionals",
-    eligibility: "Working Hospitality Professionals with Kitchen or F&B Experience",
-    duration: "Fast-Track Skills Assessment",
-    shortDuration: "Fast-Track",
-    awardingBody: "Confederation of Tourism & Hospitality (CTH), UK",
-    qualificationLevel: "CTH British Certification via RPL",
-    modeOfLearning: "Skills Audit + Practical Trade Test + Portfolio Mapping",
-    idealFor:
-      "Working chefs, bakers, bartenders, and stewards in Goa seeking UK CTH certification for overseas employment and cruise liners",
-    description:
-      "Fast-track credential pathway for experienced kitchen and hospitality workers in Goa. Validate your years of hands-on industry experience into an internationally recognized British CTH certificate.",
-    overview:
-      "Recognition of Prior Learning (RPL) is a specialized certification pathway designed for experienced hospitality professionals who have acquired valuable practical culinary, baking, or service skills on the job. Awarded through CTH UK, RPL converts your real-world work experience into an internationally accredited British qualification without having to start from scratch.",
-    secondaryOverview:
-      "Ideal for culinary artists, bakers, and service staff in Goa aiming for high-paying positions on international cruise liners, five-star resorts in the Gulf (UAE, Qatar, Saudi Arabia), or Europe, where formal British credentials are an essential visa or employment requirement.",
-    skills: [
-      "Practical Competency Assessment",
-      "Portfolio & Experience Mapping",
-      "UK CTH-Accredited Credential",
-      "Global Cruise & Hotel Readiness",
-    ],
-    whatYouWillLearn: [
-      "Benchmarking skills against UK CTH Level 2 standards",
-      "Formal documentation of culinary/hospitality work experience",
-      "International kitchen brigade hierarchy and terminology",
-      "HACCP and British commercial hygiene standards compliance",
-      "Advanced culinary and service trade testing",
-      "Overseas resume and trade test interview preparation",
-    ],
-    practicalTraining:
-      "Intensive trade assessment sessions in our professional kitchen and service labs to evaluate your commercial competencies under the observation of certified CTH assessors.",
-    skillsDeveloped: [
-      "Official trade validation of hands-on skills",
-      "Standardised British culinary vocabulary",
-      "HACCP compliance documentation",
-      "Cruise line and international hiring interview readiness",
-    ],
-    careerOpportunities: [
-      "Senior Commis Chef (Overseas)",
-      "Demi Chef de Partie (Cruise Lines)",
-      "Pastry Chef (International Resorts)",
-      "Lead Bartender (Gulf & Europe)",
-      "Restaurant Captain / Head Waiter",
-    ],
-    careerProgression:
-      "Opens direct doors to international recruitment agencies, cruise line interviews (Carnival, Royal Caribbean, MSC, Viking), and Gulf luxury hotel chains.",
-    whoShouldApply: [
-      "Working chefs, cooks, and kitchen helpers with at least 1-2 years of commercial kitchen experience.",
-      "Bakery and pastry workers seeking formal international certification.",
-      "Food & beverage service staff in Goa hotels and restaurants seeking sea-going or Gulf careers.",
-      "Hospitality workers needing British credentials for visa and immigration point systems.",
-    ],
-    whyChooseCourse: [
-      "Fast-track route to an authentic British CTH qualification",
-      "Saves time by giving credit for your real-world skills and years of work",
-      "Directly unlocks international cruise liner and overseas employment opportunities",
-      "Supervised by approved CTH evaluators and master chefs",
-      "Includes comprehensive interview and trade-test preparation",
-    ],
-    whyChooseEEA:
-      "Excellence Education Academy in Goa is the trusted local bridge between working Goan hospitality talent and international employers, providing fair assessments, supportive portfolio coaching, and direct placement connections.",
-    image: "/gallary/gallary1.jpg",
-    imageAlt: "CTH UK Recognition of Prior Learning certification at Excellence Education Academy Goa",
-    iconName: "award",
-  },
 ];
 
 const COURSE_ALIASES: Record<string, string> = {
@@ -646,7 +573,6 @@ const COURSE_ALIASES: Record<string, string> = {
   "certificate-in-professional-bartending-skills": "cert-bartending",
   "certificate-in-restaurant-front-of-house-service": "cert-front-of-house",
   "award-in-basic-cookery-skills": "award-cookery",
-  "recognition-of-prior-learning": "rpl-certification",
   // Legacy short aliases
   "cert-front-office": "cert-front-of-house",
   "front-of-house": "cert-front-of-house",
@@ -656,7 +582,6 @@ const COURSE_ALIASES: Record<string, string> = {
   "cruise": "diploma-cruise",
   "bartending": "cert-bartending",
   "cookery": "award-cookery",
-  "rpl": "rpl-certification",
 };
 
 /**

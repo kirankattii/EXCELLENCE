@@ -64,8 +64,8 @@ export default function Hero() {
 
   const partners = [
     { name: "CTH UK", label: "Awarding Body" },
-    { name: "30+ Years", label: "Trusted UK Expertise" },
-    { name: "60+ Countries", label: "Global Reach" },
+    { name: "40+ Years", label: "Trusted UK Expertise" },
+    { name: "100+ Countries", label: "Global Reach" },
     { name: "100+ Institutions", label: "Partner Pathways" },
     { name: "Hotels & Resorts", label: "Global Careers" },
     { name: "Restaurants & Catering", label: "Culinary Roles" },
@@ -133,7 +133,7 @@ export default function Hero() {
           {/* Action Buttons matching Reference with Electric Lime */}
           <div className="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 pt-1 w-full max-w-[280px] mx-auto sm:max-w-none sm:w-auto">
             <Link
-              href="#courses"
+              href="/courses"
               className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-[#D4F85A] hover:bg-[#c7f445] text-[#0A1118] font-black text-sm sm:text-base py-3 px-6 sm:py-4 sm:px-8 rounded-full shadow-[0_8px_24px_rgba(212,248,90,0.5)] hover:shadow-[0_16px_40px_rgba(212,248,90,0.7)] transition-all duration-200 hover:-translate-y-0.5 active:scale-95 hover:scale-105"
             >
               <span>Explore Our Courses</span>
@@ -158,11 +158,11 @@ export default function Hero() {
           <div className="flex flex-wrap items-center justify-center gap-5 sm:gap-6 pt-1 text-xs text-white font-extrabold drop-shadow-[0_1px_6px_rgba(0,0,0,0.4)]">
             <span className="flex items-center gap-1.5">
               <CheckCircle2 className="w-4 h-4 text-[#D4F85A]" />
-              <span>30+ Trusted UK Awarding Body</span>
+              <span>40+ Years Trusted UK Awarding Body</span>
             </span>
             <span className="flex items-center gap-1.5">
               <CheckCircle2 className="w-4 h-4 text-[#D4F85A]" />
-              <span>60+ Countries Global Reach</span>
+              <span>100+ Countries Global Reach</span>
             </span>
             <span className="flex items-center gap-1.5">
               <CheckCircle2 className="w-4 h-4 text-[#D4F85A]" />

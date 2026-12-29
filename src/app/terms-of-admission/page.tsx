@@ -15,7 +15,6 @@ import {
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import PageHero from "@/components/PageHero";
-import AccreditationBanner from "@/components/AccreditationBanner";
 import { buildPageMetadata } from "@/lib/seo";
 import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
 
@@ -298,7 +297,7 @@ export default function TermsOfAdmissionPage() {
                         className="w-4 h-4 text-[#D4F85A] shrink-0"
                         aria-hidden="true"
                       />
-                      <span>Mon – Sat: 10:00 AM – 6:00 PM</span>
+                      <span>Mon – Sat: 10:00 AM – 5:00 PM</span>
                     </p>
                   </div>
 
@@ -366,8 +365,6 @@ export default function TermsOfAdmissionPage() {
             </div>
           </div>
         </section>
-
-        <AccreditationBanner />
       </main>
 
       <Footer />

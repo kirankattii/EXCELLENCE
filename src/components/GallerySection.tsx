@@ -340,9 +340,9 @@ export default function GallerySection({
       id="gallery"
       className="py-12 sm:py-24 bg-white border-b border-slate-200/80"
     >
-      <div className="max-w-7xl mx-auto px-4 sm:px-8 space-y-6 sm:space-y-12">
+      <div className="w-full max-w-[1400px] mx-auto px-4 sm:px-8 lg:px-12 space-y-6 sm:space-y-12">
         {/* Section Header */}
-        <div className="max-w-3xl mx-auto text-center space-y-2.5 sm:space-y-4">
+        <div className="w-full text-center space-y-2.5 sm:space-y-4">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#F0F6FE] border border-[#1E6DEB]/20 text-xs font-black text-[#1E6DEB] shadow-xs">
             <Sparkles className="w-3.5 h-3.5" aria-hidden="true" />
             <span>CAMPUS LIFE, KITCHENS &amp; MILESTONES</span>
@@ -352,7 +352,7 @@ export default function GallerySection({
             Life at Excellence Education Academy
           </h2>
 
-          <p className="text-sm sm:text-lg text-slate-600 leading-snug sm:leading-relaxed max-w-2xl mx-auto font-normal">
+          <p className="text-sm sm:text-lg text-slate-600 leading-snug sm:leading-relaxed max-w-5xl mx-auto font-normal">
             Explore our commercial training kitchens, patisserie labs, live
             hospitality service floor, and campus inauguration highlights in
             Alto Porvorim, Goa.

@@ -17,7 +17,6 @@ import {
   ChevronLeft,
   ChevronRight,
   Expand,
-  FileCheck2,
   Hash,
   QrCode,
   ShieldCheck,
@@ -26,7 +25,6 @@ import {
 import { AnimatedArrow } from "@/components/ui/AnimatedArrow";
 import { ScrollReveal } from "@/components/ui/ScrollReveal";
 import {
-  CERTIFICATE_SPREAD,
   CERTIFICATES,
   type CertificateCategory,
   type CertificateItem,
@@ -38,7 +36,7 @@ interface CertificatesShowcaseProps {
   showIndividualGrid?: boolean;
 }
 
-type LightboxItem = { kind: "spread" } | { kind: "certificate"; index: number };
+type LightboxItem = { kind: "certificate"; index: number };
 
 let cachedSupportsDisplayTransition: boolean | undefined;
 
@@ -257,122 +255,6 @@ export default function CertificatesShowcase({
           </p>
         </ScrollReveal>
 
-        {/* Featured Hero Spread Card (certificate.png) */}
-        <ScrollReveal variant="fade-up" delay={0.05}>
-          <div className="rounded-[32px] bg-[#0A1118] text-white border border-slate-800 shadow-[0_24px_60px_-15px_rgba(10,17,24,0.28)] overflow-hidden grid grid-cols-1 lg:grid-cols-12">
-            {/* Left: Fanned Certificates Photo */}
-            <div className="lg:col-span-7 relative min-h-[260px] sm:min-h-[360px] lg:min-h-[420px] bg-slate-900 group">
-              <button
-                type="button"
-                onClick={() => setLightbox({ kind: "spread" })}
-                className="relative w-full h-full block text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D4F85A] focus-visible:ring-inset"
-                aria-label="Inspect full-size photo of all four official CTH Level 2 Diplomas"
-              >
-                <Image
-                  src={CERTIFICATE_SPREAD.src}
-                  alt={CERTIFICATE_SPREAD.alt}
-                  fill
-                  sizes="(max-width: 1024px) 100vw, 58vw"
-                  className="object-cover group-hover:scale-[1.03] transition-transform duration-500"
-                />
-                <div
-                  className="absolute inset-0 bg-gradient-to-t from-[#0A1118]/80 via-transparent to-[#0A1118]/20 pointer-events-none"
-                  aria-hidden="true"
-                />
-
-                {/* Top Floating Badge */}
-                <div className="absolute top-4 left-4 sm:top-6 sm:left-6 inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#0A1118]/75 backdrop-blur-md border border-white/20 text-xs font-bold text-[#D4F85A]">
-                  <ShieldCheck className="w-3.5 h-3.5" aria-hidden="true" />
-                  <span>October 2026 Cohort</span>
-                </div>
-
-                {/* Bottom Expand Hint */}
-                <div className="absolute bottom-4 right-4 sm:bottom-6 sm:right-6 inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-white/95 text-[#0A1118] text-xs font-black shadow-lg group-hover:bg-[#D4F85A] transition-colors">
-                  <Expand className="w-3.5 h-3.5" aria-hidden="true" />
-                  <span>Inspect Collection</span>
-                </div>
-              </button>
-            </div>
-
-            {/* Right: Credential Pillars */}
-            <div className="lg:col-span-5 p-6 sm:p-8 lg:p-10 flex flex-col justify-between gap-6">
-              <div className="space-y-4">
-                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/15 text-[11px] font-bold text-[#D4F85A]">
-                  <BadgeCheck className="w-3.5 h-3.5" aria-hidden="true" />
-                  <span>Ofqual Recognition No. 5131</span>
-                </div>
-
-                <h3 className="text-2xl sm:text-3xl font-black tracking-tight leading-tight text-white">
-                  {CERTIFICATE_SPREAD.title}
-                </h3>
-
-                <p className="text-sm text-slate-300 leading-relaxed font-normal">
-                  {CERTIFICATE_SPREAD.subtitle}
-                </p>
-
-                <ul className="space-y-3 pt-2">
-                  <li className="flex items-start gap-3 text-xs sm:text-sm text-slate-200">
-                    <div className="w-7 h-7 rounded-lg bg-[#D4F85A]/15 text-[#D4F85A] flex items-center justify-center shrink-0 mt-0.5">
-                      <QrCode className="w-4 h-4" aria-hidden="true" />
-                    </div>
-                    <div>
-                      <span className="font-bold text-white block">
-                        AuthentiQual QR Verification
-                      </span>
-                      <span className="text-slate-400 text-xs">
-                        Each diploma carries a unique cryptographic QR code
-                        verifiable by global employers.
-                      </span>
-                    </div>
-                  </li>
-                  <li className="flex items-start gap-3 text-xs sm:text-sm text-slate-200">
-                    <div className="w-7 h-7 rounded-lg bg-[#1E6DEB]/25 text-[#4F93FA] flex items-center justify-center shrink-0 mt-0.5">
-                      <FileCheck2 className="w-4 h-4" aria-hidden="true" />
-                    </div>
-                    <div>
-                      <span className="font-bold text-white block">
-                        Embossed CTH Seal &amp; UK Signatories
-                      </span>
-                      <span className="text-slate-400 text-xs">
-                        Signed by the CTH General Manager and Chief Examiner in
-                        England.
-                      </span>
-                    </div>
-                  </li>
-                </ul>
-              </div>
-
-              <div className="flex flex-wrap items-center gap-3 pt-2 border-t border-white/10">
-                {showIndividualGrid ? (
-                  <button
-                    type="button"
-                    onClick={() =>
-                      setLightbox({ kind: "certificate", index: 0 })
-                    }
-                    className="inline-flex items-center justify-center gap-2 bg-[#D4F85A] hover:bg-[#cbf544] text-[#0A1118] font-black text-xs sm:text-sm px-5 py-2.5 rounded-full transition-colors"
-                  >
-                    <span>View Individual Diplomas</span>
-                  </button>
-                ) : (
-                  <Link
-                    href="/about#certificates"
-                    className="inline-flex items-center justify-center gap-2 bg-[#D4F85A] hover:bg-[#cbf544] text-[#0A1118] font-black text-xs sm:text-sm px-5 py-2.5 rounded-full transition-colors"
-                  >
-                    <span>View Graduate Diplomas</span>
-                  </Link>
-                )}
-                <Link
-                  href="/courses"
-                  className="group inline-flex items-center gap-2 text-xs sm:text-sm font-bold text-white/90 hover:text-[#D4F85A] px-3 py-2 transition-colors"
-                >
-                  <span>Explore Programs</span>
-                  <AnimatedArrow size={14} className="text-[#D4F85A]" />
-                </Link>
-              </div>
-            </div>
-          </div>
-        </ScrollReveal>
-
         {showIndividualGrid && (
           <>
             {/* Filter Bar */}
@@ -458,21 +340,6 @@ export default function CertificatesShowcase({
 
                   {/* Metadata Footer */}
                   <div className="px-1.5 pb-1 space-y-2.5">
-                    <div className="flex items-center justify-between gap-2">
-                      <span
-                        className={`inline-flex items-center px-2.5 py-0.5 rounded-full text-[10px] font-black uppercase tracking-wider ${
-                          cert.category === "culinary"
-                            ? "bg-[#F0F6FE] text-[#1E6DEB] border border-[#1E6DEB]/20"
-                            : "bg-[#F7FDE8] text-[#5B7706] border border-[#8BAE16]/30"
-                        }`}
-                      >
-                        {cert.categoryLabel}
-                      </span>
-                      <span className="text-[11px] font-bold text-slate-400">
-                        No. {cert.certificateNumber}
-                      </span>
-                    </div>
-
                     <div>
                       <h4 className="text-base font-black text-slate-950 tracking-tight leading-snug">
                         {cert.studentName}
@@ -513,29 +380,20 @@ export default function CertificatesShowcase({
         aria-labelledby={dialogTitleId}
         className="gallery-lightbox m-auto w-[min(94vw,1060px)] max-h-[92vh] rounded-[28px] bg-[#0A1118] text-white border border-white/15 shadow-2xl p-0 overflow-hidden"
       >
-        {lightbox && (
+        {lightbox && activeCertificate && (
           <div className="grid grid-cols-1 lg:grid-cols-12 max-h-[92vh]">
             {/* Left: Certificate Image Stage */}
             <div className="lg:col-span-7 relative bg-[#061122] flex items-center justify-center p-4 sm:p-6 min-h-[340px] sm:min-h-[480px] lg:min-h-[620px]">
               <Image
-                src={
-                  lightbox.kind === "spread"
-                    ? CERTIFICATE_SPREAD.src
-                    : (activeCertificate?.src ?? CERTIFICATE_SPREAD.src)
-                }
-                alt={
-                  lightbox.kind === "spread"
-                    ? CERTIFICATE_SPREAD.alt
-                    : (activeCertificate?.alt ?? "")
-                }
+                src={activeCertificate.src}
+                alt={activeCertificate.alt}
                 fill
                 sizes="(max-width: 1024px) 94vw, 620px"
                 className="object-contain p-3 sm:p-6"
               />
 
               {/* Prev / Next Controls for Individual Diplomas */}
-              {lightbox.kind === "certificate" &&
-                filteredCertificates.length > 1 && (
+              {filteredCertificates.length > 1 && (
                   <>
                     <button
                       type="button"
@@ -577,103 +435,75 @@ export default function CertificatesShowcase({
                   </button>
                 </div>
 
-                {lightbox.kind === "spread" ? (
-                  <div className="space-y-3">
+                <div className="space-y-4">
+                  <div>
+                    <p className="text-xs font-bold text-[#D4F85A] uppercase tracking-wider">
+                      {activeCertificate.categoryLabel}
+                    </p>
                     <h2
                       id={dialogTitleId}
-                      className="text-2xl font-black tracking-tight text-white"
+                      className="text-2xl font-black tracking-tight text-white mt-1"
                     >
-                      {CERTIFICATE_SPREAD.title}
+                      {activeCertificate.studentName}
                     </h2>
-                    <p className="text-sm text-slate-300 leading-relaxed">
-                      {CERTIFICATE_SPREAD.subtitle}
+                    <p className="text-sm text-slate-300 mt-1">
+                      {activeCertificate.qualification}
                     </p>
-                    <div className="rounded-2xl bg-white/5 border border-white/10 p-4 space-y-2 text-xs text-slate-300">
-                      <p className="font-bold text-white">
-                        Included Qualifications:
-                      </p>
-                      <p>
-                        • CTH Level 2 Diploma in Culinary Skills (603/2753/4)
-                      </p>
-                      <p>
-                        • CTH Level 2 Diploma in Patisserie &amp; Confectionery
-                        Skills (603/6108/6)
-                      </p>
-                    </div>
                   </div>
-                ) : (
-                  activeCertificate && (
-                    <div className="space-y-4">
-                      <div>
-                        <p className="text-xs font-bold text-[#D4F85A] uppercase tracking-wider">
-                          {activeCertificate.categoryLabel}
-                        </p>
-                        <h2
-                          id={dialogTitleId}
-                          className="text-2xl font-black tracking-tight text-white mt-1"
-                        >
-                          {activeCertificate.studentName}
-                        </h2>
-                        <p className="text-sm text-slate-300 mt-1">
-                          {activeCertificate.qualification}
-                        </p>
-                      </div>
 
-                      <dl className="grid grid-cols-2 gap-3 rounded-2xl bg-white/5 border border-white/10 p-4 text-xs">
-                        <div>
-                          <dt className="text-slate-400 font-medium">
-                            Certificate No
-                          </dt>
-                          <dd className="text-white font-bold mt-0.5 inline-flex items-center gap-1">
-                            <Hash
-                              className="w-3 h-3 text-[#D4F85A]"
-                              aria-hidden="true"
-                            />
-                            {activeCertificate.certificateNumber}
-                          </dd>
-                        </div>
-                        <div>
-                          <dt className="text-slate-400 font-medium">
-                            Student Number
-                          </dt>
-                          <dd className="text-white font-bold mt-0.5">
-                            {activeCertificate.studentNumber}
-                          </dd>
-                        </div>
-                        <div>
-                          <dt className="text-slate-400 font-medium">
-                            Ofqual Qual No
-                          </dt>
-                          <dd className="text-white font-bold mt-0.5">
-                            {activeCertificate.ofqualNumber}
-                          </dd>
-                        </div>
-                        <div>
-                          <dt className="text-slate-400 font-medium">
-                            Date Awarded
-                          </dt>
-                          <dd className="text-white font-bold mt-0.5">
-                            {activeCertificate.awardedDate}
-                          </dd>
-                        </div>
-                      </dl>
-
-                      <div className="flex items-start gap-2.5 text-xs text-slate-300 bg-[#1E6DEB]/15 border border-[#1E6DEB]/30 rounded-xl p-3.5">
-                        <QrCode
-                          className="w-4 h-4 text-[#D4F85A] shrink-0 mt-0.5"
+                  <dl className="grid grid-cols-2 gap-3 rounded-2xl bg-white/5 border border-white/10 p-4 text-xs">
+                    <div>
+                      <dt className="text-slate-400 font-medium">
+                        Certificate No
+                      </dt>
+                      <dd className="text-white font-bold mt-0.5 inline-flex items-center gap-1">
+                        <Hash
+                          className="w-3 h-3 text-[#D4F85A]"
                           aria-hidden="true"
                         />
-                        <span>
-                          Verified via{" "}
-                          <strong className="text-white">
-                            AuthentiQual.com
-                          </strong>{" "}
-                          and regulated by Ofqual (register.ofqual.gov.uk).
-                        </span>
-                      </div>
+                        {activeCertificate.certificateNumber}
+                      </dd>
                     </div>
-                  )
-                )}
+                    <div>
+                      <dt className="text-slate-400 font-medium">
+                        Student Number
+                      </dt>
+                      <dd className="text-white font-bold mt-0.5">
+                        {activeCertificate.studentNumber}
+                      </dd>
+                    </div>
+                    <div>
+                      <dt className="text-slate-400 font-medium">
+                        Ofqual Qual No
+                      </dt>
+                      <dd className="text-white font-bold mt-0.5">
+                        {activeCertificate.ofqualNumber}
+                      </dd>
+                    </div>
+                    <div>
+                      <dt className="text-slate-400 font-medium">
+                        Date Awarded
+                      </dt>
+                      <dd className="text-white font-bold mt-0.5">
+                        {activeCertificate.awardedDate}
+                      </dd>
+                    </div>
+                  </dl>
+
+                  <div className="flex items-start gap-2.5 text-xs text-slate-300 bg-[#1E6DEB]/15 border border-[#1E6DEB]/30 rounded-xl p-3.5">
+                    <QrCode
+                      className="w-4 h-4 text-[#D4F85A] shrink-0 mt-0.5"
+                      aria-hidden="true"
+                    />
+                    <span>
+                      Verified via{" "}
+                      <strong className="text-white">
+                        AuthentiQual.com
+                      </strong>{" "}
+                      and regulated by Ofqual (register.ofqual.gov.uk).
+                    </span>
+                  </div>
+                </div>
               </div>
 
               <div className="pt-4 border-t border-white/10 flex flex-wrap items-center justify-between gap-3">

@@ -31,6 +31,7 @@
   --color-navy-dark: #061122;
   --color-navy-light: #162436;
   --color-navy-subtle: #F4F7FD;
+  --container-7xl: clamp(80rem, 92vw, 112.5rem);
   --animate-meteor: meteor 5s linear infinite;
   --animate-marquee: marquee 45s linear infinite;
 

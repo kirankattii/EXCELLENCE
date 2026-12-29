@@ -100,10 +100,6 @@ export default function WhyChooseUs() {
                     {item.description}
                   </p>
                 </div>
-
-                <div className="mt-6 pt-4 border-t border-zinc-200/60 text-[11px] font-semibold text-zinc-400 uppercase tracking-widest">
-                  Standard 0{index + 1}
-                </div>
               </div>
             );
           })}

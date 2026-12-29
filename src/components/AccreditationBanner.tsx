@@ -46,16 +46,20 @@ export default function AccreditationBanner() {
   return (
     <section
       id="accreditation"
-      className="relative py-10 sm:py-14 bg-gradient-to-b from-[#1351C7] via-[#1E6DEB] to-[#175CD3] text-white overflow-hidden"
+      className="relative py-10 sm:py-14 bg-[#0A1D47] text-white overflow-hidden"
       aria-labelledby="accreditation-title"
     >
-      {/* Subtle Radial Ambient Glows matching Hero */}
-      <div
-        className="absolute -top-20 right-10 w-[450px] h-[450px] bg-white/10 rounded-full blur-3xl pointer-events-none"
+      {/* Big Ben & London Bridge Background Imagery */}
+      <Image
+        src="/images/london-cth-bg.jpg"
+        alt=""
+        fill
+        sizes="100vw"
+        className="object-cover object-center opacity-75 pointer-events-none"
         aria-hidden="true"
       />
       <div
-        className="absolute -bottom-20 left-10 w-[450px] h-[450px] bg-white/15 rounded-full blur-3xl pointer-events-none"
+        className="absolute inset-0 bg-gradient-to-b from-[#081A42]/80 via-[#0E3A8A]/65 to-[#081A42]/85 pointer-events-none"
         aria-hidden="true"
       />
 
@@ -77,7 +81,7 @@ export default function AccreditationBanner() {
         {/* Compact Header: Dual Logo Badge + Status Pill + Headline */}
         <ScrollReveal
           variant="fade-up"
-          className="flex flex-col items-center text-center space-y-3.5 max-w-4xl mx-auto"
+          className="flex flex-col items-center text-center space-y-3.5 max-w-6xl mx-auto"
         >
           {/* Top Status & Brand Row */}
           <div className="flex flex-wrap items-center justify-center gap-2.5 sm:gap-3">
@@ -136,7 +140,7 @@ export default function AccreditationBanner() {
               className="text-xl sm:text-2xl lg:text-3xl font-black tracking-tight text-white leading-snug drop-shadow-sm"
             >
               Excellence Education Academy - Affiliated Centre of{" "}
-              <span className="text-[#D4F85A] underline decoration-white/40 decoration-wavy decoration-1 underline-offset-4">
+              <span className="text-[#D4F85A] underline decoration-white/40 decoration-wavy decoration-1 underline-offset-4 whitespace-nowrap">
                 CTH (UK)
               </span>
             </h2>

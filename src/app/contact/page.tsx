@@ -12,7 +12,6 @@ import {
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import AdmissionForm from "@/components/AdmissionForm";
-import AccreditationBanner from "@/components/AccreditationBanner";
 import { HeroAtmosphere } from "@/components/ui/HeroAtmosphere";
 import { buildPageMetadata } from "@/lib/seo";
 import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
@@ -212,19 +211,27 @@ export default function ContactPage() {
                       href="https://www.instagram.com/excellence_education_academy/"
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-white/10 hover:bg-white/20 border border-white/15 text-xs font-bold text-white transition-colors"
+                      aria-label="Instagram"
+                      title="Instagram"
+                      className="w-10 h-10 rounded-full bg-white/10 hover:bg-[#D4F85A] text-white hover:text-[#0A1118] border border-white/15 flex items-center justify-center transition-colors"
                     >
-                      <span>Instagram</span>
-                      <AnimatedArrow size={14} boxClassName="h-4 w-4" className="text-[#D4F85A]" />
+                      <svg className="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                        <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                        <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+                      </svg>
                     </a>
                     <a
                       href="https://www.facebook.com/excellenceeducationacademygoa/"
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-white/10 hover:bg-white/20 border border-white/15 text-xs font-bold text-white transition-colors"
+                      aria-label="Facebook"
+                      title="Facebook"
+                      className="w-10 h-10 rounded-full bg-white/10 hover:bg-[#D4F85A] text-white hover:text-[#0A1118] border border-white/15 flex items-center justify-center transition-colors"
                     >
-                      <span>Facebook</span>
-                      <AnimatedArrow size={14} boxClassName="h-4 w-4" className="text-[#D4F85A]" />
+                      <svg className="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                        <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                      </svg>
                     </a>
                   </div>
                 </div>
@@ -236,8 +243,6 @@ export default function ContactPage() {
         {/* 4. Contact & Admissions Inquiry Form */}
         <AdmissionForm />
 
-        {/* 5. CTH Accreditation Banner */}
-        <AccreditationBanner />
       </main>
 
       <Footer />

@@ -69,28 +69,28 @@ export default function Header() {
       <nav
         className={`w-full flex items-center justify-between pointer-events-auto transition-all duration-300 ease-out relative ${
           isScrolled
-            ? "max-w-6xl mt-2 sm:mt-2.5 h-14 sm:h-[58px] md:h-[62px] pl-1.5 sm:pl-2 pr-2.5 sm:pr-3 rounded-full bg-white/90 backdrop-blur-xl shadow-[0_12px_36px_-10px_rgba(10,17,24,0.14)] border border-slate-200/80 text-slate-900"
-            : "max-w-7xl mt-2 sm:mt-4 h-14 sm:h-[58px] md:h-[62px] pl-1.5 sm:pl-2 pr-2.5 sm:pr-3 rounded-full bg-white/15 backdrop-blur-md border border-white/25 text-white shadow-sm"
+            ? "max-w-[1260px] mt-2 sm:mt-2.5 h-14 sm:h-[58px] md:h-[62px] pl-1.5 sm:pl-2 pr-2.5 sm:pr-3 rounded-full bg-white/90 backdrop-blur-xl shadow-[0_12px_36px_-10px_rgba(10,17,24,0.14)] border border-slate-200/80 text-slate-900"
+            : "max-w-[1380px] mt-2 sm:mt-4 h-14 sm:h-[58px] md:h-[62px] pl-1.5 sm:pl-2 pr-2.5 sm:pr-3 rounded-full bg-white/15 backdrop-blur-md border border-white/25 text-white shadow-sm"
         }`}
         aria-label="Main Navigation"
       >
-        {/* Brand Logo & Name */}
-        <Link
-          href="/"
-          className="flex items-center gap-2 sm:gap-2.5 group cursor-pointer"
-          aria-label="Excellence Education Academy"
-        >
-          <div className="relative w-12 h-12 sm:w-12 sm:h-12 md:w-13 md:h-13 flex-shrink-0 transition-transform duration-300 group-hover:scale-105">
-            <Image
-              src="/logo.png"
-              alt="Excellence Education Academy Crest"
-              fill
-              className="object-contain"
-              priority
-            />
-          </div>
-          <div className="flex flex-col justify-center">
-            <div className="flex items-center gap-1.5 sm:gap-2 leading-none">
+        {/* Brand Logo & Name + CTH Accreditation */}
+        <div className="flex items-center gap-2 sm:gap-3 min-w-0">
+          <Link
+            href="/"
+            className="flex items-center gap-2 sm:gap-2.5 group cursor-pointer shrink-0"
+            aria-label="Excellence Education Academy"
+          >
+            <div className="relative w-11 h-11 sm:w-12 sm:h-12 md:w-13 md:h-13 flex-shrink-0 transition-transform duration-300 group-hover:scale-105">
+              <Image
+                src="/logo.png"
+                alt="Excellence Education Academy Crest"
+                fill
+                className="object-contain"
+                priority
+              />
+            </div>
+            <div className="flex flex-col justify-center">
               <span
                 className={`font-black text-base sm:text-lg md:text-xl tracking-tight leading-none transition-colors ${
                   isScrolled ? "text-slate-950" : "text-white"
@@ -98,30 +98,40 @@ export default function Header() {
               >
                 Excellence
               </span>
-              <div className="inline-flex items-center bg-white px-2 py-0.5 sm:py-1 rounded-full border border-slate-200/80 shadow-xs flex-shrink-0">
-                <Image
-                  src="/cth-logo.png"
-                  alt="CTH UK Logo"
-                  width={65}
-                  height={13}
-                  className="h-3 sm:h-3 md:h-3.5 w-auto object-contain"
-                  priority
-                />
-              </div>
+              <span
+                className={`text-[9.5px] sm:text-[10.5px] font-semibold uppercase tracking-wider mt-0.5 transition-colors leading-none ${
+                  isScrolled ? "text-slate-500" : "text-white/80"
+                }`}
+              >
+                Education Academy
+              </span>
             </div>
-            <span
-              className={`text-[9.5px] sm:text-[10.5px] font-semibold uppercase tracking-wider mt-0.5 transition-colors leading-none ${
-                isScrolled ? "text-slate-500" : "text-white/80"
-              }`}
-            >
-              Education Academy
-            </span>
+          </Link>
+
+          <span
+            className={`text-lg sm:text-xl font-light select-none leading-none transition-colors ${
+              isScrolled ? "text-slate-300" : "text-white/50"
+            }`}
+            aria-hidden="true"
+          >
+            |
+          </span>
+
+          <div className="inline-flex items-center bg-white px-2 sm:px-2.5 py-1 rounded-lg border border-slate-200/80 shadow-xs flex-shrink-0">
+            <Image
+              src="/cth-logo2.png"
+              alt="CTH - Confederation of Tourism & Hospitality"
+              width={140}
+              height={42}
+              className="h-5 sm:h-6 md:h-7 w-auto object-contain"
+              priority
+            />
           </div>
-        </Link>
+        </div>
 
         {/* Desktop Navigation Links */}
         <div
-          className={`hidden lg:flex items-center gap-7 text-[14px] font-semibold transition-colors ${
+          className={`hidden lg:flex items-center gap-5 xl:gap-7 text-[14px] font-semibold transition-colors ${
             isScrolled ? "text-slate-700" : "text-white/90"
           }`}
         >

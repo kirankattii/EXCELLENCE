@@ -58,7 +58,7 @@ export default function AboutSection() {
             </div>
 
             <h2 className="text-3xl sm:text-5xl font-black tracking-tight text-slate-950 leading-[1.12]">
-              Who Are Excellence Education Academy
+              Who We Are
             </h2>
 
             <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">

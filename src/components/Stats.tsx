@@ -96,9 +96,9 @@ export default function Stats() {
               <div className="p-4 rounded-2xl bg-slate-50 border border-slate-100 space-y-2">
                 <div className="flex items-center justify-between text-xs font-black text-slate-900">
                   <span className="text-[#1E6DEB]">
-                    30+ Years Awarding Body
+                    40+ Years Awarding Body
                   </span>
-                  <span>60+ Countries Reach</span>
+                  <span>100+ Countries Reach</span>
                 </div>
                 <p className="text-xs text-slate-600 font-medium">
                   Trusted UK awarding body recognized by employers and academic

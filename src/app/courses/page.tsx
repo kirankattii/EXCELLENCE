@@ -1,19 +1,16 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { AnimatedArrow } from "@/components/ui/AnimatedArrow";
 import {
-  Award,
   CheckCircle2,
   ChevronRight,
-  Compass,
-  GraduationCap,
   Sparkles,
 } from "lucide-react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-import AccreditationBanner from "@/components/AccreditationBanner";
+import CoursesOffered from "@/components/CoursesOffered";
 import CoursesCatalog from "@/components/CoursesCatalog";
+import CoursesFaq from "@/components/CoursesFaq";
 import { HeroAtmosphere } from "@/components/ui/HeroAtmosphere";
 import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
 import { COURSE_PROGRAMS } from "@/data/courses";
@@ -46,7 +43,7 @@ const COURSES_FAQS = [
   {
     question: "Who is eligible to enroll in CTH-UK culinary and hospitality courses?",
     answer:
-      "Students from any academic stream (10th pass or equivalent and above) can apply for Level 1 and Level 2 programs. Working chefs and hospitality professionals with prior industry experience can apply for Recognition of Prior Learning (RPL).",
+      "Students from any academic stream (10th pass or equivalent and above) can apply for our CTH Level 1 and Level 2 culinary, patisserie, bartending, front-of-house, and cruise hospitality programs.",
   },
   {
     question: "Do the courses include hands-on commercial kitchen training?",
@@ -176,148 +173,18 @@ export default function CoursesPage() {
           />
         </section>
 
-        {/* 2. Interactive Course Catalog */}
+        {/* 2. Courses Offered Overview */}
+        <CoursesOffered />
+
+        {/* 3. Interactive Course Catalog */}
         <section className="py-16 sm:py-24 bg-white border-b border-slate-200/80">
           <div className="max-w-7xl mx-auto px-4 sm:px-8">
             <CoursesCatalog />
           </div>
         </section>
 
-        {/* 3. Career Pathways & RPL */}
-        <section className="py-16 sm:py-24 bg-[#F8FAFC] border-b border-slate-200/80">
-          <div className="max-w-7xl mx-auto px-4 sm:px-8 space-y-12">
-            <div className="max-w-3xl mx-auto text-center space-y-4">
-              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-slate-200 text-xs font-black text-[#1E6DEB] shadow-xs">
-                <Compass className="w-3.5 h-3.5" aria-hidden="true" />
-                <span>OPPORTUNITIES FOR STUDENTS &amp; PROFESSIONALS</span>
-              </div>
-
-              <h2 className="text-3xl sm:text-5xl font-black tracking-tight text-slate-950">
-                Career Pathways
-              </h2>
-
-              <p className="text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl mx-auto font-normal">
-                Whether you are starting fresh after school or validating your
-                existing kitchen experience for overseas opportunities, our
-                CTH-UK pathways support every stage of your career.
-              </p>
-            </div>
-
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-              {/* Pathway 1: Students from Any Stream */}
-              <div className="rounded-[32px] bg-[#0A1118] text-white p-8 sm:p-10 shadow-xl relative overflow-hidden flex flex-col justify-between space-y-8">
-                <div
-                  className="absolute -top-20 -right-20 w-64 h-64 bg-[#1E6DEB]/25 rounded-full blur-3xl pointer-events-none"
-                  aria-hidden="true"
-                />
-                <div className="space-y-4 relative z-10">
-                  <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#D4F85A] text-[#0A1118] text-xs font-black uppercase tracking-wider">
-                    <GraduationCap className="w-3.5 h-3.5" aria-hidden="true" />
-                    <span>For Aspiring Students</span>
-                  </div>
-                  <h3 className="text-2xl sm:text-3xl font-black tracking-tight">
-                    Open to Students from Any Stream
-                  </h3>
-                  <p className="text-base sm:text-lg text-slate-200 leading-relaxed font-normal">
-                    Golden opportunity for students from any stream aspiring for
-                    a bright future in the hospitality industry.
-                  </p>
-                </div>
-
-                <div className="relative z-10 pt-2">
-                  <Link
-                    href="/enroll"
-                    className="inline-flex items-center gap-2 bg-[#D4F85A] hover:bg-[#c7f445] text-[#0A1118] font-black text-sm px-7 py-3.5 rounded-full shadow-lg transition-all hover:-translate-y-0.5 active:scale-95"
-                  >
-                    <span>Enroll Now</span>
-                    <AnimatedArrow size={15} />
-                  </Link>
-                </div>
-              </div>
-
-              {/* Pathway 2: Working Professionals (RPL) */}
-              <div className="rounded-[32px] bg-[#1E6DEB] text-white p-8 sm:p-10 shadow-xl relative overflow-hidden flex flex-col justify-between space-y-8">
-                <div
-                  className="absolute -bottom-20 -left-20 w-64 h-64 bg-white/15 rounded-full blur-3xl pointer-events-none"
-                  aria-hidden="true"
-                />
-                <div className="space-y-4 relative z-10">
-                  <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white text-[#1E6DEB] text-xs font-black uppercase tracking-wider">
-                    <Award className="w-3.5 h-3.5" aria-hidden="true" />
-                    <span>RPL Certification</span>
-                  </div>
-                  <h3 className="text-2xl sm:text-3xl font-black tracking-tight">
-                    Recognition of Prior Learning (RPL)
-                  </h3>
-                  <p className="text-base sm:text-lg text-white/95 leading-relaxed font-normal">
-                    Recognition of Prior Learning (RPL) certification for
-                    working professionals in Goa seeking British certification
-                    for overseas employment.
-                  </p>
-                </div>
-
-                <div className="relative z-10 pt-2">
-                  <Link
-                    href="/enroll?course=rpl-certification"
-                    className="inline-flex items-center gap-2 bg-white hover:bg-slate-100 text-[#1E6DEB] font-black text-sm px-7 py-3.5 rounded-full shadow-lg transition-all hover:-translate-y-0.5 active:scale-95"
-                  >
-                    <span>Enroll Now</span>
-                    <AnimatedArrow size={15} />
-                  </Link>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
         {/* 4. Frequently Asked Questions */}
-        <section className="py-16 sm:py-24 bg-white border-b border-slate-200/80">
-          <div className="max-w-4xl mx-auto px-4 sm:px-8 space-y-10">
-            <div className="text-center space-y-3">
-              <h2 className="text-3xl sm:text-4xl font-black tracking-tight text-slate-950">
-                Frequently Asked Questions About Our Goa Courses
-              </h2>
-              <p className="text-base text-slate-600">
-                Answers on CTH-UK accreditation, eligibility, practical training,
-                and international placements.
-              </p>
-            </div>
-
-            <div className="space-y-4">
-              {COURSES_FAQS.map((faq) => (
-                <div
-                  key={faq.question}
-                  className="rounded-2xl border border-slate-200 bg-slate-50/70 p-6 space-y-2"
-                >
-                  <h3 className="text-lg font-black text-slate-950">
-                    {faq.question}
-                  </h3>
-                  <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
-                    {faq.answer}
-                  </p>
-                </div>
-              ))}
-            </div>
-
-            <div className="flex flex-wrap items-center justify-center gap-4 pt-2 text-sm font-bold">
-              <Link
-                href="/enroll"
-                className="text-[#175CD3] hover:underline"
-              >
-                Apply for upcoming Goa batches →
-              </Link>
-              <Link
-                href="/blogs"
-                className="text-slate-700 hover:text-[#175CD3] hover:underline"
-              >
-                Read our CTH-UK &amp; cruise career guides →
-              </Link>
-            </div>
-          </div>
-        </section>
-
-        {/* 5. CTH Accreditation Banner */}
-        <AccreditationBanner />
+        <CoursesFaq faqs={COURSES_FAQS} />
       </main>
 
       <Footer />

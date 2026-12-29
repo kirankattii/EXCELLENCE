@@ -3,8 +3,6 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import PageHero from "@/components/PageHero";
 import WhyJoinUs from "@/components/WhyJoinUs";
-import Stats from "@/components/Stats";
-import AccreditationBanner from "@/components/AccreditationBanner";
 import { buildPageMetadata } from "@/lib/seo";
 import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
 
@@ -45,8 +43,6 @@ export default function WhyUsPage() {
         />
 
         <WhyJoinUs />
-        <Stats />
-        <AccreditationBanner />
       </main>
 
       <Footer />

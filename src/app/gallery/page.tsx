@@ -3,7 +3,6 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import PageHero from "@/components/PageHero";
 import GallerySection from "@/components/GallerySection";
-import AccreditationBanner from "@/components/AccreditationBanner";
 import { buildPageMetadata } from "@/lib/seo";
 import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
 
@@ -44,8 +43,6 @@ export default function GalleryPage() {
         />
 
         <GallerySection showMosaic showAllByDefault />
-
-        <AccreditationBanner />
       </main>
 
       <Footer />

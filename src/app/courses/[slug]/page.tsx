@@ -31,7 +31,6 @@ import {
 } from "lucide-react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-import AccreditationBanner from "@/components/AccreditationBanner";
 import { AnimatedArrow } from "@/components/ui/AnimatedArrow";
 import { HeroAtmosphere } from "@/components/ui/HeroAtmosphere";
 import {
@@ -1202,8 +1201,6 @@ export default async function CourseDetailPage({ params }: PageProps) {
           </div>
         </section>
 
-        {/* 10. CTH Accreditation Banner */}
-        <AccreditationBanner />
       </main>
 
       <Footer />

@@ -25,7 +25,6 @@ import {
 } from "lucide-react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-import AccreditationBanner from "@/components/AccreditationBanner";
 import { AnimatedArrow } from "@/components/ui/AnimatedArrow";
 import { ScrollReveal, StaggerContainer, StaggerItem } from "@/components/ui/ScrollReveal";
 import {
@@ -756,8 +755,6 @@ export default async function BlogPostDetailPage({ params }: PageProps) {
           </div>
         </section>
 
-        {/* 4. Accreditation Banner */}
-        <AccreditationBanner />
       </main>
 
       <Footer />
