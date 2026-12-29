@@ -225,10 +225,10 @@ export function CaseStudyFlipStack({
 
   return (
     <main
-      className={cn("relative bg-[#F8FAFC] font-sans text-slate-900", className)}
+      className={cn("relative bg-[#FAF9FD] font-sans text-slate-900", className)}
     >
       <section className="relative z-10 flex flex-col items-center justify-center pt-16 sm:pt-24 pb-6 sm:pb-10 px-5 sm:px-10">
-        <div className="flex items-center justify-center gap-[clamp(10px,2vw,24px)] text-[clamp(18px,2.4vw,30px)] font-bold tracking-[-0.055em] text-[#1E6DEB] mb-4 sm:mb-5">
+        <div className="flex items-center justify-center gap-[clamp(10px,2vw,24px)] text-[clamp(18px,2.4vw,30px)] font-bold tracking-[-0.055em] text-[#022653] mb-4 sm:mb-5">
           <motion.span
             aria-hidden="true"
             animate={reduceMotion ? undefined : { y: [0, 8, 0] }}

@@ -47,7 +47,7 @@ const TESTIMONIALS: TestimonialItem[] = [
 
 function TestimonialCard({ item }: { item: TestimonialItem }) {
   return (
-    <article className="w-[310px] sm:w-[470px] h-[205px] sm:h-[280px] shrink-0 rounded-[22px] sm:rounded-[24px] overflow-hidden bg-white border border-slate-200/90 card-shadow hover:border-[#1E6DEB]/35 hover:shadow-[0_16px_36px_-8px_rgba(30,109,235,0.16)] transition-all duration-300 flex flex-row">
+    <article className="w-[310px] sm:w-[470px] h-[205px] sm:h-[280px] shrink-0 rounded-[22px] sm:rounded-[24px] overflow-hidden bg-white border border-slate-200/90 card-shadow hover:border-[#022653]/35 hover:shadow-[0_16px_36px_-8px_rgba(2,38,83,0.16)] transition-all duration-300 flex flex-row">
       {/* Unobstructed Portrait Frame */}
       <div className="relative w-[120px] sm:w-[195px] h-full shrink-0 bg-slate-100 overflow-hidden">
         <Image
@@ -63,15 +63,15 @@ function TestimonialCard({ item }: { item: TestimonialItem }) {
       <div className="p-3 sm:p-5 flex flex-col justify-between gap-2 flex-1 min-w-0">
         <div className="space-y-1.5 sm:space-y-2">
           <div className="flex items-center justify-between gap-1.5">
-            <span className="inline-flex items-center gap-1 px-2 sm:px-2.5 py-0.5 rounded-full bg-[#F0F6FE] border border-[#1E6DEB]/15 text-[9.5px] sm:text-[10px] text-[#1E6DEB] font-bold truncate">
+            <span className="inline-flex items-center gap-1 px-2 sm:px-2.5 py-0.5 rounded-full bg-[#EEF2F9] border border-[#022653]/15 text-[9.5px] sm:text-[10px] text-[#022653] font-bold truncate">
               <Star
-                className="w-2.5 h-2.5 fill-[#1E6DEB] text-[#1E6DEB] shrink-0"
+                className="w-2.5 h-2.5 fill-[#022653] text-[#022653] shrink-0"
                 aria-hidden="true"
               />
               <span>Verified Graduate</span>
             </span>
             <Quote
-              className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#1E6DEB]/60 shrink-0"
+              className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#022653]/60 shrink-0"
               aria-hidden="true"
             />
           </div>
@@ -85,7 +85,7 @@ function TestimonialCard({ item }: { item: TestimonialItem }) {
           <h3 className="font-black text-xs sm:text-sm text-slate-950 tracking-tight truncate">
             {item.name}
           </h3>
-          <p className="text-[10px] sm:text-[11px] font-bold text-[#1E6DEB] mt-0.5 truncate">
+          <p className="text-[10px] sm:text-[11px] font-bold text-[#022653] mt-0.5 truncate">
             {item.role}
           </p>
           <p className="text-[9.5px] sm:text-[10px] text-slate-500 mt-0.5 truncate">
@@ -101,15 +101,15 @@ export default function Testimonials() {
   return (
     <section
       id="testimonials"
-      className="py-14 sm:py-20 bg-[#F8FAFC] border-b border-slate-200/80 overflow-hidden"
+      className="py-10 sm:py-14 bg-[#FAF9FD] border-b border-slate-200/80 overflow-hidden"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-8 space-y-10">
         {/* Section Header */}
         <ScrollReveal
           variant="fade-up"
-          className="max-w-3xl mx-auto text-center space-y-4"
+          className="max-w-5xl mx-auto text-center space-y-4"
         >
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-slate-200 text-xs font-black text-[#1E6DEB] shadow-xs">
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-slate-200 text-xs font-black text-[#022653] shadow-xs">
             <Sparkles className="w-3.5 h-3.5" aria-hidden="true" />
             <span>STUDENT SUCCESS STORIES</span>
           </div>
@@ -118,7 +118,7 @@ export default function Testimonials() {
             What our graduates say
           </h2>
 
-          <p className="text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl mx-auto font-normal">
+          <p className="text-base sm:text-lg text-slate-600 leading-relaxed max-w-4xl mx-auto font-normal">
             Hear from our CTH-certified graduates who trained in our Goa
             commercial kitchens and earned globally recognized UK hospitality
             diplomas.

@@ -96,7 +96,7 @@ export default function Programs() {
   ];
 
   return (
-    <section id="programs" className="py-20 sm:py-28 bg-[#fafbfc]">
+    <section id="programs" className="py-10 sm:py-14 bg-[#fafbfc]">
       <div className="max-w-6xl mx-auto px-4 sm:px-8 space-y-14">
         {/* Section Header */}
         <div className="max-w-3xl space-y-4">
@@ -127,7 +127,7 @@ export default function Programs() {
                     <span className="text-xs font-semibold text-zinc-700 bg-zinc-100 px-3 py-1 rounded-full">
                       {prog.badge}
                     </span>
-                    <span className="text-[11px] font-bold text-[#BB9331] bg-[#BB9331]/10 px-2.5 py-0.5 rounded-full uppercase tracking-wider">
+                    <span className="text-[11px] font-bold text-[#DAB040] bg-[#DAB040]/10 px-2.5 py-0.5 rounded-full uppercase tracking-wider">
                       {prog.tag}
                     </span>
                   </div>
@@ -140,7 +140,7 @@ export default function Programs() {
                   <h3 className="text-xl font-bold text-zinc-950 tracking-tight mb-1">
                     {prog.title}
                   </h3>
-                  <p className="text-xs font-semibold text-[#BB9331] mb-3">
+                  <p className="text-xs font-semibold text-[#DAB040] mb-3">
                     {prog.target}
                   </p>
                   <p className="text-xs sm:text-sm text-zinc-600 leading-relaxed mb-6">
@@ -151,7 +151,7 @@ export default function Programs() {
                   <div className="space-y-2 pt-4 border-t border-zinc-100 mb-6">
                     {prog.highlights.map((h, i) => (
                       <div key={i} className="flex items-center gap-2 text-xs text-zinc-600">
-                        <Check className="w-3.5 h-3.5 text-[#BB9331] flex-shrink-0" aria-hidden="true" />
+                        <Check className="w-3.5 h-3.5 text-[#DAB040] flex-shrink-0" aria-hidden="true" />
                         <span>{h}</span>
                       </div>
                     ))}
@@ -174,7 +174,7 @@ export default function Programs() {
         </div>
 
         {/* Clean White Bottom Action Banner */}
-        <div className="bg-white rounded-[32px] p-8 sm:p-10 border border-zinc-200/80 shadow-[0_2px_20px_rgba(0,0,0,0.03)] flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
+        <div className="bg-white rounded-[32px] p-6 sm:p-7 border border-zinc-200/80 shadow-[0_2px_20px_rgba(0,0,0,0.03)] flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
           <div className="space-y-1">
             <h3 className="text-2xl font-bold text-zinc-950">
               Not sure which stream fits your goals?

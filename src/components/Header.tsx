@@ -69,7 +69,7 @@ export default function Header() {
       <nav
         className={`w-full flex items-center justify-between pointer-events-auto transition-all duration-300 ease-out relative ${
           isScrolled
-            ? "max-w-[1260px] mt-2 sm:mt-2.5 h-14 sm:h-[58px] md:h-[62px] pl-1.5 sm:pl-2 pr-2.5 sm:pr-3 rounded-full bg-white/90 backdrop-blur-xl shadow-[0_12px_36px_-10px_rgba(10,17,24,0.14)] border border-slate-200/80 text-slate-900"
+            ? "max-w-[1260px] mt-2 sm:mt-2.5 h-14 sm:h-[58px] md:h-[62px] pl-1.5 sm:pl-2 pr-2.5 sm:pr-3 rounded-full bg-white/90 backdrop-blur-xl shadow-[0_12px_36px_-10px_rgba(0,21,61,0.14)] border border-slate-200/80 text-slate-900"
             : "max-w-[1380px] mt-2 sm:mt-4 h-14 sm:h-[58px] md:h-[62px] pl-1.5 sm:pl-2 pr-2.5 sm:pr-3 rounded-full bg-white/15 backdrop-blur-md border border-white/25 text-white shadow-sm"
         }`}
         aria-label="Main Navigation"
@@ -138,7 +138,7 @@ export default function Header() {
           <Link
             href="/"
             className={`transition-colors py-1 ${
-              isScrolled ? "hover:text-[#1E6DEB]" : "hover:text-white"
+              isScrolled ? "hover:text-[#022653]" : "hover:text-white"
             }`}
           >
             Home
@@ -148,10 +148,10 @@ export default function Header() {
             className={`transition-colors py-1 ${
               pathname === "/about"
                 ? isScrolled
-                  ? "text-[#1E6DEB] font-bold"
-                  : "text-[#D4F85A] font-bold"
+                  ? "text-[#022653] font-bold"
+                  : "text-[#FFD25E] font-bold"
                 : isScrolled
-                  ? "hover:text-[#1E6DEB]"
+                  ? "hover:text-[#022653]"
                   : "hover:text-white"
             }`}
           >
@@ -163,10 +163,10 @@ export default function Header() {
             className={`transition-colors py-1 ${
               pathname === "/courses"
                 ? isScrolled
-                  ? "text-[#1E6DEB] font-bold"
-                  : "text-[#D4F85A] font-bold"
+                  ? "text-[#022653] font-bold"
+                  : "text-[#FFD25E] font-bold"
                 : isScrolled
-                  ? "hover:text-[#1E6DEB]"
+                  ? "hover:text-[#022653]"
                   : "hover:text-white"
             }`}
           >
@@ -178,10 +178,10 @@ export default function Header() {
             className={`transition-colors py-1 ${
               pathname === "/gallery"
                 ? isScrolled
-                  ? "text-[#1E6DEB] font-bold"
-                  : "text-[#D4F85A] font-bold"
+                  ? "text-[#022653] font-bold"
+                  : "text-[#FFD25E] font-bold"
                 : isScrolled
-                  ? "hover:text-[#1E6DEB]"
+                  ? "hover:text-[#022653]"
                   : "hover:text-white"
             }`}
           >
@@ -192,38 +192,38 @@ export default function Header() {
             className={`transition-colors py-1 ${
               pathname?.startsWith("/blogs")
                 ? isScrolled
-                  ? "text-[#1E6DEB] font-bold"
-                  : "text-[#D4F85A] font-bold"
+                  ? "text-[#022653] font-bold"
+                  : "text-[#FFD25E] font-bold"
                 : isScrolled
-                  ? "hover:text-[#1E6DEB]"
+                  ? "hover:text-[#022653]"
                   : "hover:text-white"
             }`}
           >
             Blogs
           </Link>
-          <Link
+          {/* <Link
             href="/why-us"
             className={`transition-colors py-1 ${
               pathname === "/why-us"
                 ? isScrolled
-                  ? "text-[#1E6DEB] font-bold"
-                  : "text-[#D4F85A] font-bold"
+                  ? "text-[#022653] font-bold"
+                  : "text-[#FFD25E] font-bold"
                 : isScrolled
-                  ? "hover:text-[#1E6DEB]"
+                  ? "hover:text-[#022653]"
                   : "hover:text-white"
             }`}
           >
             Why Us
-          </Link>
+          </Link> */}
           <Link
             href="/contact"
             className={`transition-colors py-1 ${
               pathname === "/contact"
                 ? isScrolled
-                  ? "text-[#1E6DEB] font-bold"
-                  : "text-[#D4F85A] font-bold"
+                  ? "text-[#022653] font-bold"
+                  : "text-[#FFD25E] font-bold"
                 : isScrolled
-                  ? "hover:text-[#1E6DEB]"
+                  ? "hover:text-[#022653]"
                   : "hover:text-white"
             }`}
           >
@@ -241,21 +241,21 @@ export default function Header() {
                 : "text-white/95 border border-white/30 hover:bg-white/15"
             }`}
           >
-            <Phone className="w-3.5 h-3.5 text-[#D4F85A]" />
+            <Phone className="w-3.5 h-3.5 text-[#FFD25E]" />
             <span>+91 8329208271</span>
           </a>
 
           {/* Electric Lime Pill Button: Strictly hidden on mobile, visible on sm+ */}
           <Link
             href="/enroll"
-            className="hidden sm:inline-flex items-center gap-1.5 px-4.5 sm:px-5 py-2 sm:py-2.5 rounded-full bg-[#D4F85A] hover:bg-[#c7f445] text-[#0A1118] font-black text-xs sm:text-sm shadow-[0_4px_16px_rgba(212,248,90,0.45)] hover:shadow-[0_6px_22px_rgba(212,248,90,0.55)] transition-all active:scale-95 hover:scale-105"
+            className="hidden sm:inline-flex items-center gap-1.5 px-4.5 sm:px-5 py-2 sm:py-2.5 rounded-full bg-[#FFD25E] hover:bg-[#EDC14F] text-[#00153D] font-black text-xs sm:text-sm shadow-[0_4px_16px_rgba(255,210,94,0.45)] hover:shadow-[0_6px_22px_rgba(255,210,94,0.55)] transition-all active:scale-95 hover:scale-105"
           >
             <span>Apply Now</span>
-            <div className="w-4 h-4 rounded-full bg-[#0A1118] flex items-center justify-center overflow-hidden">
+            <div className="w-4 h-4 rounded-full bg-[#00153D] flex items-center justify-center overflow-hidden">
               <AnimatedArrow
                 size={11}
                 boxClassName="h-3.5 w-3.5"
-                className="text-[#D4F85A]"
+                className="text-[#FFD25E]"
               />
             </div>
           </Link>
@@ -267,7 +267,7 @@ export default function Header() {
             onClick={() => setMobileMenuOpen((prev) => !prev)}
             className={`lg:hidden p-2 rounded-full transition-colors focus-visible:outline-2 ${
               isScrolled
-                ? "text-[#1E6DEB] bg-[#F0F6FE] border border-[#1E6DEB]/25 hover:bg-[#e1edfe] focus-visible:outline-[#1E6DEB]"
+                ? "text-[#022653] bg-[#EEF2F9] border border-[#022653]/25 hover:bg-[#D7E2FF] focus-visible:outline-[#022653]"
                 : "text-white bg-white/15 border border-white/25 hover:bg-white/25 focus-visible:outline-white"
             }`}
             aria-expanded={mobileMenuOpen}
@@ -328,13 +328,13 @@ export default function Header() {
                 >
                   Industry Blogs
                 </Link>
-                <Link
+                {/* <Link
                   href="/why-us"
                   onClick={() => setMobileMenuOpen(false)}
                   className="px-4 py-2.5 rounded-xl hover:bg-slate-50 transition-colors"
                 >
                   Why Join Us
-                </Link>
+                </Link> */}
                 <Link
                   href="/contact"
                   onClick={() => setMobileMenuOpen(false)}
@@ -349,13 +349,13 @@ export default function Header() {
                   href="tel:+918329208271"
                   className="flex items-center justify-center gap-2 py-2.5 text-xs font-bold text-slate-700 border border-slate-200 rounded-full hover:bg-slate-50"
                 >
-                  <Phone className="w-3.5 h-3.5 text-[#1E6DEB]" />
+                  <Phone className="w-3.5 h-3.5 text-[#022653]" />
                   <span>Call: +91 8329208271</span>
                 </a>
                 <Link
                   href="/enroll"
                   onClick={() => setMobileMenuOpen(false)}
-                  className="flex items-center justify-center gap-2 bg-[#D4F85A] text-[#0A1118] font-black text-xs py-3 rounded-full shadow-md hover:bg-[#c7f445]"
+                  className="flex items-center justify-center gap-2 bg-[#FFD25E] text-[#00153D] font-black text-xs py-3 rounded-full shadow-md hover:bg-[#EDC14F]"
                 >
                   <span>Apply / Enroll Now</span>
                   <AnimatedArrow size={15} />

@@ -71,7 +71,7 @@ export default function BlogsClient() {
   const gridPosts = showFeaturedHero ? filteredPosts.slice(1) : filteredPosts;
 
   return (
-    <div className="py-12 sm:py-20 bg-slate-50/50">
+    <div className="py-10 sm:py-14 bg-slate-50/50">
       <div className="max-w-7xl mx-auto px-4 sm:px-8 space-y-12">
         {/* Search & Category Filter Controls */}
         <div className="bg-white rounded-3xl p-5 sm:p-8 border border-slate-200/80 shadow-xs space-y-5">
@@ -87,7 +87,7 @@ export default function BlogsClient() {
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 placeholder="Search articles, techniques, cruise careers, sauces..."
-                className="w-full pl-11 pr-10 py-3.5 rounded-full bg-slate-50 border border-slate-200 text-sm text-slate-900 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-[#1E6DEB] focus:border-transparent transition-all"
+                className="w-full pl-11 pr-10 py-3.5 rounded-full bg-slate-50 border border-slate-200 text-sm text-slate-900 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-[#022653] focus:border-transparent transition-all"
               />
               {searchQuery && (
                 <button
@@ -103,7 +103,7 @@ export default function BlogsClient() {
 
             {/* Quick stats counter */}
             <div className="flex items-center gap-2 text-xs font-bold text-slate-500 self-end md:self-auto">
-              <span className="w-2 h-2 rounded-full bg-[#1E6DEB]" />
+              <span className="w-2 h-2 rounded-full bg-[#022653]" />
               <span>
                 Showing {filteredPosts.length} of {BLOG_POSTS.length} Articles
               </span>
@@ -117,15 +117,15 @@ export default function BlogsClient() {
               <button
                 type="button"
                 onClick={() => setIsMobilePopupOpen(true)}
-                className="flex-grow flex items-center justify-between gap-2 px-4 py-3 rounded-2xl bg-[#F0F6FE] border border-[#1E6DEB]/25 text-slate-900 font-black text-xs shadow-xs hover:bg-[#E2EEFD] transition-all cursor-pointer"
+                className="flex-grow flex items-center justify-between gap-2 px-4 py-3 rounded-2xl bg-[#EEF2F9] border border-[#022653]/25 text-slate-900 font-black text-xs shadow-xs hover:bg-[#D7E2FF] transition-all cursor-pointer"
               >
                 <div className="flex items-center gap-2">
-                  <SlidersHorizontal className="w-4 h-4 text-[#1E6DEB]" />
+                  <SlidersHorizontal className="w-4 h-4 text-[#022653]" />
                   <span>Topic:</span>
-                  <span className="text-[#1E6DEB]">{activeCategoryObj.label}</span>
+                  <span className="text-[#022653]">{activeCategoryObj.label}</span>
                 </div>
                 <div className="flex items-center gap-1.5">
-                  <span className="text-[10px] font-black bg-[#1E6DEB] text-white px-2 py-0.5 rounded-full">
+                  <span className="text-[10px] font-black bg-[#022653] text-white px-2 py-0.5 rounded-full">
                     {selectedCategory === "all"
                       ? BLOG_POSTS.length
                       : BLOG_POSTS.filter((p) => p.categorySlug === selectedCategory).length}
@@ -162,7 +162,7 @@ export default function BlogsClient() {
                     onClick={() => setSelectedCategory(cat.id)}
                     className={`whitespace-nowrap text-xs font-black px-3.5 py-1.5 rounded-full transition-all shrink-0 cursor-pointer flex items-center gap-1.5 ${
                       isSelected
-                        ? "bg-[#1E6DEB] text-white shadow-xs"
+                        ? "bg-[#022653] text-white shadow-xs"
                         : "bg-slate-100 text-slate-700 hover:bg-slate-200"
                     }`}
                   >
@@ -201,7 +201,7 @@ export default function BlogsClient() {
                   onClick={() => setSelectedCategory(cat.id)}
                   className={`text-xs font-black px-4 py-2 rounded-full transition-all duration-200 cursor-pointer flex items-center gap-1.5 ${
                     isSelected
-                      ? "bg-[#1E6DEB] text-white shadow-sm"
+                      ? "bg-[#022653] text-white shadow-sm"
                       : "bg-slate-100 hover:bg-slate-200/80 text-slate-700"
                   }`}
                 >
@@ -236,7 +236,7 @@ export default function BlogsClient() {
               {/* Modal Header */}
               <div className="flex items-center justify-between pb-3 border-b border-slate-100">
                 <div className="flex items-center gap-2">
-                  <div className="w-8 h-8 rounded-full bg-[#F0F6FE] flex items-center justify-center text-[#1E6DEB]">
+                  <div className="w-8 h-8 rounded-full bg-[#EEF2F9] flex items-center justify-center text-[#022653]">
                     <SlidersHorizontal className="w-4 h-4" />
                   </div>
                   <div>
@@ -278,7 +278,7 @@ export default function BlogsClient() {
                       }}
                       className={`w-full flex items-center justify-between px-4 py-3.5 rounded-2xl text-left text-xs sm:text-sm font-bold transition-all cursor-pointer ${
                         isSelected
-                          ? "bg-[#F0F6FE] text-[#1E6DEB] border border-[#1E6DEB]/30"
+                          ? "bg-[#EEF2F9] text-[#022653] border border-[#022653]/30"
                           : "hover:bg-slate-50 text-slate-800 border border-transparent"
                       }`}
                     >
@@ -286,7 +286,7 @@ export default function BlogsClient() {
                         <div
                           className={`w-5 h-5 rounded-full flex items-center justify-center border transition-all ${
                             isSelected
-                              ? "bg-[#1E6DEB] border-[#1E6DEB] text-white"
+                              ? "bg-[#022653] border-[#022653] text-white"
                               : "border-slate-300 bg-white"
                           }`}
                         >
@@ -298,7 +298,7 @@ export default function BlogsClient() {
                       <span
                         className={`text-xs px-2.5 py-0.5 rounded-full font-black ${
                           isSelected
-                            ? "bg-[#1E6DEB] text-white"
+                            ? "bg-[#022653] text-white"
                             : "bg-slate-100 text-slate-600"
                         }`}
                       >
@@ -324,7 +324,7 @@ export default function BlogsClient() {
                 <button
                   type="button"
                   onClick={() => setIsMobilePopupOpen(false)}
-                  className="w-1/2 py-3 rounded-xl bg-[#1E6DEB] hover:bg-[#175CD3] text-white font-black text-xs shadow-sm transition-colors"
+                  className="w-1/2 py-3 rounded-xl bg-[#022653] hover:bg-[#001B3F] text-white font-black text-xs shadow-sm transition-colors"
                 >
                   Apply Filter
                 </button>
@@ -336,7 +336,7 @@ export default function BlogsClient() {
         {/* Featured Post Card (Hero) */}
         {featuredPost && (
           <ScrollReveal variant="fade-up">
-            <div className="bg-white rounded-[32px] sm:rounded-[40px] overflow-hidden border border-slate-200/90 shadow-[0_8px_32px_rgba(10,17,24,0.06)] hover:border-[#1E6DEB]/50 transition-all duration-300 group">
+            <div className="bg-white rounded-[32px] sm:rounded-[40px] overflow-hidden border border-slate-200/90 shadow-[0_8px_32px_rgba(0,21,61,0.06)] hover:border-[#022653]/50 transition-all duration-300 group">
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-0">
                 {/* Image side */}
                 <div className="lg:col-span-7 relative min-h-[280px] sm:min-h-[380px] lg:min-h-full bg-slate-100 overflow-hidden">
@@ -349,11 +349,11 @@ export default function BlogsClient() {
                     sizes="(max-width: 1024px) 100vw, 60vw"
                   />
                   <div className="absolute top-5 left-5 flex items-center gap-2">
-                    <span className="bg-[#D4F85A] text-[#0A1118] px-3.5 py-1 rounded-full text-xs font-black shadow-sm flex items-center gap-1.5">
+                    <span className="bg-[#FFD25E] text-[#00153D] px-3.5 py-1 rounded-full text-xs font-black shadow-sm flex items-center gap-1.5">
                       <Sparkles className="w-3.5 h-3.5" />
                       <span>FEATURED GUIDE</span>
                     </span>
-                    <span className="bg-[#0A1118]/80 backdrop-blur-md text-white px-3 py-1 rounded-full text-xs font-bold shadow-sm">
+                    <span className="bg-[#00153D]/80 backdrop-blur-md text-white px-3 py-1 rounded-full text-xs font-bold shadow-sm">
                       {featuredPost.category}
                     </span>
                   </div>
@@ -364,7 +364,7 @@ export default function BlogsClient() {
                   <div className="space-y-4">
                     <div className="flex items-center gap-3 text-xs text-slate-400 font-semibold">
                       <span className="flex items-center gap-1.5">
-                        <Calendar className="w-4 h-4 text-[#1E6DEB]" />
+                        <Calendar className="w-4 h-4 text-[#022653]" />
                         <span>{featuredPost.publishedDate}</span>
                       </span>
                       <span>•</span>
@@ -374,7 +374,7 @@ export default function BlogsClient() {
                       </span>
                     </div>
 
-                    <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black text-slate-950 tracking-tight leading-tight group-hover:text-[#1E6DEB] transition-colors">
+                    <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black text-slate-950 tracking-tight leading-tight group-hover:text-[#022653] transition-colors">
                       <Link href={`/blogs/${featuredPost.slug}`}>
                         {featuredPost.title}
                       </Link>
@@ -388,7 +388,7 @@ export default function BlogsClient() {
                     <div className="pt-2 space-y-2 border-t border-slate-100">
                       {featuredPost.keyTakeaways.slice(0, 2).map((takeaway, idx) => (
                         <div key={idx} className="flex items-start gap-2 text-xs text-slate-700 font-medium">
-                          <CheckCircle2 className="w-4 h-4 text-[#1E6DEB] shrink-0 mt-0.5" />
+                          <CheckCircle2 className="w-4 h-4 text-[#022653] shrink-0 mt-0.5" />
                           <span>{takeaway}</span>
                         </div>
                       ))}
@@ -413,7 +413,7 @@ export default function BlogsClient() {
 
                     <Link
                       href={`/blogs/${featuredPost.slug}`}
-                      className="inline-flex items-center gap-2 bg-[#1E6DEB] hover:bg-[#175CD3] text-white font-black text-xs sm:text-sm px-5 py-2.5 rounded-full shadow-sm transition-all duration-200"
+                      className="inline-flex items-center gap-2 bg-[#022653] hover:bg-[#001B3F] text-white font-black text-xs sm:text-sm px-5 py-2.5 rounded-full shadow-sm transition-all duration-200"
                     >
                       <span>Read Guide</span>
                       <AnimatedArrow size={13} />
@@ -440,7 +440,7 @@ export default function BlogsClient() {
                 setSearchQuery("");
                 setSelectedCategory("all");
               }}
-              className="inline-flex items-center gap-2 text-xs font-black text-[#1E6DEB] hover:underline pt-2"
+              className="inline-flex items-center gap-2 text-xs font-black text-[#022653] hover:underline pt-2"
             >
               Reset all filters
             </button>
@@ -456,7 +456,7 @@ export default function BlogsClient() {
             {gridPosts.map((post) => (
               <StaggerItem
                 key={post.id}
-                className="bg-white rounded-[32px] overflow-hidden border border-slate-200/90 shadow-[0_4px_24px_rgba(10,17,24,0.04)] hover:shadow-[0_20px_48px_rgba(30,109,235,0.12)] hover:border-[#1E6DEB]/40 transition-all duration-300 flex flex-col justify-between group"
+                className="bg-white rounded-[32px] overflow-hidden border border-slate-200/90 shadow-[0_4px_24px_rgba(0,21,61,0.04)] hover:shadow-[0_20px_48px_rgba(2,38,83,0.12)] hover:border-[#022653]/40 transition-all duration-300 flex flex-col justify-between group"
               >
                 <div>
                   <Link href={`/blogs/${post.slug}`} className="block">
@@ -468,7 +468,7 @@ export default function BlogsClient() {
                         className="object-cover group-hover:scale-105 transition-transform duration-500"
                         sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                       />
-                      <div className="absolute top-4 left-4 bg-[#D4F85A] text-[#0A1118] px-3.5 py-1 rounded-full text-xs font-black shadow-sm">
+                      <div className="absolute top-4 left-4 bg-[#FFD25E] text-[#00153D] px-3.5 py-1 rounded-full text-xs font-black shadow-sm">
                         {post.category}
                       </div>
                     </div>
@@ -476,7 +476,7 @@ export default function BlogsClient() {
                     <div className="p-7 space-y-3">
                       <div className="flex items-center gap-3 text-xs text-slate-400 font-semibold">
                         <span className="flex items-center gap-1">
-                          <Calendar className="w-3.5 h-3.5 text-[#1E6DEB]" aria-hidden="true" />
+                          <Calendar className="w-3.5 h-3.5 text-[#022653]" aria-hidden="true" />
                           <span>{post.publishedDate}</span>
                         </span>
                         <span>•</span>
@@ -486,7 +486,7 @@ export default function BlogsClient() {
                         </span>
                       </div>
 
-                      <h3 className="text-xl font-black text-slate-950 tracking-tight leading-snug group-hover:text-[#1E6DEB] transition-colors line-clamp-2">
+                      <h3 className="text-xl font-black text-slate-950 tracking-tight leading-snug group-hover:text-[#022653] transition-colors line-clamp-2">
                         {post.title}
                       </h3>
 
@@ -497,7 +497,7 @@ export default function BlogsClient() {
                   </Link>
                 </div>
 
-                <div className="p-7 pt-0 border-t border-slate-100 mt-4 flex items-center justify-between text-xs font-black text-[#1E6DEB]">
+                <div className="p-7 pt-0 border-t border-slate-100 mt-4 flex items-center justify-between text-xs font-black text-[#022653]">
                   <Link
                     href={`/blogs/${post.slug}`}
                     className="hover:underline flex items-center gap-1"
@@ -507,7 +507,7 @@ export default function BlogsClient() {
                   <Link
                     href={`/blogs/${post.slug}`}
                     aria-label={`Read ${post.title}`}
-                    className="w-8 h-8 rounded-full bg-[#F0F6FE] flex items-center justify-center group-hover:bg-[#D4F85A] group-hover:text-[#0A1118] group-hover:scale-110 transition-all duration-200 overflow-hidden"
+                    className="w-8 h-8 rounded-full bg-[#EEF2F9] flex items-center justify-center group-hover:bg-[#FFD25E] group-hover:text-[#00153D] group-hover:scale-110 transition-all duration-200 overflow-hidden"
                   >
                     <AnimatedArrow trigger="card" size={15} />
                   </Link>
@@ -519,16 +519,16 @@ export default function BlogsClient() {
 
         {/* Bottom Academy Career Counseling CTA Banner */}
         <ScrollReveal variant="fade-up">
-          <div className="bg-gradient-to-br from-[#0A1118] via-[#101C2B] to-[#1351C7] rounded-[36px] p-8 sm:p-14 text-white relative overflow-hidden shadow-xl">
+          <div className="bg-gradient-to-br from-[#00153D] via-[#10305D] to-[#00153D] rounded-[36px] p-8 sm:p-14 text-white relative overflow-hidden shadow-xl">
             <div className="max-w-3xl space-y-6 relative z-10">
-              <span className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#D4F85A] text-[#0A1118] text-xs font-black uppercase tracking-wider">
+              <span className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#FFD25E] text-[#00153D] text-xs font-black uppercase tracking-wider">
                 <Sparkles className="w-3.5 h-3.5" />
                 <span>ADMISSIONS &amp; CAMPUS TOURS</span>
               </span>
 
               <h3 className="text-2xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-tight">
                 Turn Culinary Passion into a{" "}
-                <span className="text-[#D4F85A]">World-Class Career</span>
+                <span className="text-[#FFD25E]">World-Class Career</span>
               </h3>
 
               <p className="text-slate-300 text-sm sm:text-base leading-relaxed max-w-2xl font-normal">
@@ -538,7 +538,7 @@ export default function BlogsClient() {
               <div className="flex flex-wrap items-center gap-4 pt-2">
                 <Link
                   href="/enroll"
-                  className="inline-flex items-center gap-2 bg-[#D4F85A] text-[#0A1118] hover:bg-white font-black text-sm px-7 py-3.5 rounded-full shadow-md transition-all duration-200 hover:-translate-y-0.5"
+                  className="inline-flex items-center gap-2 bg-[#FFD25E] text-[#00153D] hover:bg-white font-black text-sm px-7 py-3.5 rounded-full shadow-md transition-all duration-200 hover:-translate-y-0.5"
                 >
                   <span>Apply for Admission</span>
                   <AnimatedArrow size={14} />
@@ -555,7 +555,7 @@ export default function BlogsClient() {
 
             {/* Background design elements */}
             <div
-              className="absolute -right-20 -bottom-20 w-80 h-80 rounded-full bg-[#1E6DEB]/20 blur-3xl pointer-events-none"
+              className="absolute -right-20 -bottom-20 w-80 h-80 rounded-full bg-[#022653]/20 blur-3xl pointer-events-none"
               aria-hidden="true"
             />
           </div>

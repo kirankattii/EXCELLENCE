@@ -53,7 +53,7 @@ export default function BlogTableOfContents({ items }: BlogTableOfContentsProps)
       className="bg-white rounded-3xl p-6 border border-slate-200/90 shadow-xs space-y-4"
     >
       <div className="flex items-center gap-2 pb-3 border-b border-slate-100">
-        <List className="w-4 h-4 text-[#1E6DEB]" aria-hidden="true" />
+        <List className="w-4 h-4 text-[#022653]" aria-hidden="true" />
         <h3 className="text-xs font-black uppercase tracking-wider text-slate-900">
           Table of Contents
         </h3>
@@ -69,13 +69,13 @@ export default function BlogTableOfContents({ items }: BlogTableOfContentsProps)
                 onClick={(e) => scrollToSection(e, item.id)}
                 className={`flex items-start gap-2 py-1.5 px-2.5 rounded-xl transition-all duration-200 ${
                   isActive
-                    ? "bg-[#F0F6FE] text-[#1E6DEB] font-bold"
+                    ? "bg-[#EEF2F9] text-[#022653] font-bold"
                     : "text-slate-600 hover:text-slate-900 hover:bg-slate-50"
                 }`}
               >
                 <ChevronRight
                   className={`w-3.5 h-3.5 mt-0.5 shrink-0 transition-transform ${
-                    isActive ? "text-[#1E6DEB] translate-x-0.5" : "text-slate-400"
+                    isActive ? "text-[#022653] translate-x-0.5" : "text-slate-400"
                   }`}
                   aria-hidden="true"
                 />

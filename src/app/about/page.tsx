@@ -182,7 +182,7 @@ export default function AboutPage() {
 
       <main className="flex-grow">
         {/* 1. Hero Section */}
-        <section className="relative pt-28 sm:pt-36 pb-20 sm:pb-24 overflow-hidden text-white bg-gradient-to-b from-[#1351C7] via-[#1E6DEB] to-[#4F94FA]">
+        <section className="relative pt-28 sm:pt-36 pb-20 sm:pb-24 overflow-hidden text-white bg-gradient-to-b from-[#00153D] via-[#022653] to-[#2B4775]">
           {/* Faded White Globe, UK Flag & Cruise Ship Atmosphere */}
           <HeroAtmosphere />
           <div className="max-w-7xl mx-auto px-4 sm:px-8 relative z-10 text-center space-y-6">
@@ -191,27 +191,27 @@ export default function AboutPage() {
               aria-label="Breadcrumb"
               className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/15 border border-white/25 backdrop-blur-md text-xs font-bold text-white/95"
             >
-              <Link href="/" className="hover:text-[#D4F85A] transition-colors">
+              <Link href="/" className="hover:text-[#FFD25E] transition-colors">
                 Home
               </Link>
               <ChevronRight
-                className="w-3.5 h-3.5 text-[#D4F85A]"
+                className="w-3.5 h-3.5 text-[#FFD25E]"
                 aria-hidden="true"
               />
-              <span className="text-[#D4F85A] font-black">About</span>
+              <span className="text-[#FFD25E] font-black">About</span>
             </nav>
 
-            <div className="space-y-4 max-w-4xl mx-auto">
-              <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#0A1118]/30 border border-white/25 backdrop-blur-md text-[11px] font-black uppercase tracking-widest text-[#D4F85A]">
+            <div className="space-y-4 max-w-6xl mx-auto">
+              <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#00153D]/30 border border-white/25 backdrop-blur-md text-[11px] font-black uppercase tracking-widest text-[#FFD25E]">
                 <Sparkles className="w-3.5 h-3.5" aria-hidden="true" />
                 <span>WHO WE ARE</span>
               </div>
 
               <h1 className="text-4xl sm:text-6xl lg:text-7xl font-black tracking-tight text-white leading-[1.05] drop-shadow-[0_4px_24px_rgba(0,0,0,0.3)]">
-                About <span className="text-[#D4F85A]">Us</span>
+                About <span className="text-[#FFD25E]">Us</span>
               </h1>
 
-              <p className="text-base sm:text-xl text-white/95 max-w-2xl mx-auto font-medium leading-relaxed">
+              <p className="text-base sm:text-xl text-white/95 max-w-4xl mx-auto font-medium leading-relaxed">
                 Goa&apos;s premier CTH-accredited vocational training
                 institution for Culinary Arts, Bakery, and Hospitality.
               </p>
@@ -225,12 +225,12 @@ export default function AboutPage() {
         </section>
 
         {/* 2. Institution Profile */}
-        <section className="py-16 sm:py-24 bg-white border-b border-slate-200/80">
+        <section className="py-10 sm:py-14 bg-white border-b border-slate-200/80">
           <div className="max-w-7xl mx-auto px-4 sm:px-8">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-center">
               {/* Left Content */}
               <ScrollReveal variant="fade-up" className="lg:col-span-6 space-y-6">
-                <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#F0F6FE] border border-[#1E6DEB]/20 text-xs font-black text-[#1E6DEB]">
+                <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#EEF2F9] border border-[#022653]/20 text-xs font-black text-[#022653]">
                   <Building2 className="w-3.5 h-3.5" aria-hidden="true" />
                   <span>INSTITUTION PROFILE</span>
                 </div>
@@ -256,23 +256,23 @@ export default function AboutPage() {
 
                 {/* Key Highlights Strip */}
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2">
-                  <div className="rounded-2xl bg-[#F8FAFC] border border-slate-200/90 p-4">
-                    <p className="text-2xl font-black text-[#1E6DEB]">Goa</p>
+                  <div className="rounded-2xl bg-[#FAF9FD] border border-slate-200/90 p-4">
+                    <p className="text-2xl font-black text-[#022653]">Goa</p>
                     <p className="text-xs font-bold text-slate-600 mt-1">
                       Coastal Hospitality Hub
                     </p>
                   </div>
-                  <div className="rounded-2xl bg-[#F8FAFC] border border-slate-200/90 p-4">
+                  <div className="rounded-2xl bg-[#FAF9FD] border border-slate-200/90 p-4">
                     <p className="text-2xl font-black text-slate-950">CTH UK</p>
                     <p className="text-xs font-bold text-slate-600 mt-1">
                       100+ Countries Recognition
                     </p>
                   </div>
-                  <div className="rounded-2xl bg-[#D4F85A] border border-[#8BAE16]/25 p-4">
-                    <p className="text-2xl font-black text-[#0A1118]">
+                  <div className="rounded-2xl bg-[#FFD25E] border border-[#DAB040]/25 p-4">
+                    <p className="text-2xl font-black text-[#00153D]">
                       40+ Yrs
                     </p>
-                    <p className="text-xs font-bold text-[#0A1118]/80 mt-1">
+                    <p className="text-xs font-bold text-[#00153D]/80 mt-1">
                       CTH Awarding Expertise
                     </p>
                   </div>
@@ -281,14 +281,14 @@ export default function AboutPage() {
                 <div className="pt-2 flex flex-wrap items-center gap-2.5 sm:gap-4">
                   <Link
                     href="/enroll"
-                    className="inline-flex items-center gap-1.5 sm:gap-2 bg-[#0A1118] hover:bg-black text-white font-black text-xs sm:text-sm px-4.5 sm:px-8 py-2.5 sm:py-4 rounded-full shadow-lg transition-all hover:-translate-y-0.5 active:scale-95"
+                    className="inline-flex items-center gap-1.5 sm:gap-2 bg-[#00153D] hover:bg-black text-white font-black text-xs sm:text-sm px-4.5 sm:px-8 py-2.5 sm:py-4 rounded-full shadow-lg transition-all hover:-translate-y-0.5 active:scale-95"
                   >
                     <span>Enquire for Admissions</span>
-                    <AnimatedArrow size={14} className="text-[#D4F85A]" boxClassName="h-4 w-4 sm:h-5 sm:w-[17px]" />
+                    <AnimatedArrow size={14} className="text-[#FFD25E]" boxClassName="h-4 w-4 sm:h-5 sm:w-[17px]" />
                   </Link>
                   <Link
                     href="/courses"
-                    className="inline-flex items-center gap-1.5 sm:gap-2 bg-[#F0F6FE] hover:bg-[#e1edfe] text-[#1E6DEB] font-black text-xs sm:text-sm px-4 sm:px-7 py-2.5 sm:py-4 rounded-full border border-[#1E6DEB]/20 transition-colors"
+                    className="inline-flex items-center gap-1.5 sm:gap-2 bg-[#EEF2F9] hover:bg-[#D7E2FF] text-[#022653] font-black text-xs sm:text-sm px-4 sm:px-7 py-2.5 sm:py-4 rounded-full border border-[#022653]/20 transition-colors"
                   >
                     <span>Explore Courses</span>
                   </Link>
@@ -342,10 +342,10 @@ export default function AboutPage() {
         </section>
 
         {/* 3. Vision, Mission And Goals */}
-        <section className="py-16 sm:py-24 bg-[#F8FAFC] border-b border-slate-200/80">
+        <section className="py-10 sm:py-14 bg-[#FAF9FD] border-b border-slate-200/80">
           <div className="max-w-7xl mx-auto px-4 sm:px-8 space-y-12">
-            <ScrollReveal variant="fade-up" className="max-w-3xl mx-auto text-center space-y-4">
-              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-slate-200 text-xs font-black text-[#1E6DEB] shadow-xs">
+            <ScrollReveal variant="fade-up" className="max-w-5xl mx-auto text-center space-y-4">
+              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-slate-200 text-xs font-black text-[#022653] shadow-xs">
                 <Compass className="w-3.5 h-3.5" aria-hidden="true" />
                 <span>OUR PURPOSE &amp; DIRECTION</span>
               </div>
@@ -361,13 +361,13 @@ export default function AboutPage() {
               className="grid grid-cols-1 lg:grid-cols-2 gap-6"
             >
               {/* Vision */}
-              <StaggerItem className="rounded-[32px] bg-[#0A1118] text-white p-8 sm:p-10 shadow-xl relative overflow-hidden flex flex-col justify-between space-y-6">
+              <StaggerItem className="rounded-[32px] bg-[#00153D] text-white p-6 sm:p-7 shadow-xl relative overflow-hidden flex flex-col justify-between space-y-6">
                 <div
-                  className="absolute -top-20 -right-20 w-64 h-64 bg-[#1E6DEB]/25 rounded-full blur-3xl pointer-events-none"
+                  className="absolute -top-20 -right-20 w-64 h-64 bg-[#022653]/25 rounded-full blur-3xl pointer-events-none"
                   aria-hidden="true"
                 />
                 <div className="space-y-4 relative z-10">
-                  <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#D4F85A] text-[#0A1118] text-xs font-black uppercase tracking-wider">
+                  <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#FFD25E] text-[#00153D] text-xs font-black uppercase tracking-wider">
                     <Sparkles className="w-3.5 h-3.5" aria-hidden="true" />
                     <span>Our Vision</span>
                   </div>
@@ -384,13 +384,13 @@ export default function AboutPage() {
               </StaggerItem>
 
               {/* Mission */}
-              <StaggerItem className="rounded-[32px] bg-[#1E6DEB] text-white p-8 sm:p-10 shadow-xl relative overflow-hidden flex flex-col justify-between space-y-6">
+              <StaggerItem className="rounded-[32px] bg-[#022653] text-white p-6 sm:p-7 shadow-xl relative overflow-hidden flex flex-col justify-between space-y-6">
                 <div
                   className="absolute -bottom-20 -left-20 w-64 h-64 bg-white/15 rounded-full blur-3xl pointer-events-none"
                   aria-hidden="true"
                 />
                 <div className="space-y-4 relative z-10">
-                  <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white text-[#1E6DEB] text-xs font-black uppercase tracking-wider">
+                  <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white text-[#022653] text-xs font-black uppercase tracking-wider">
                     <Target className="w-3.5 h-3.5" aria-hidden="true" />
                     <span>Our Mission</span>
                   </div>
@@ -401,7 +401,7 @@ export default function AboutPage() {
                     {MISSION_POINTS.map((point, idx) => (
                       <li key={idx} className="flex items-start gap-2.5">
                         <CheckCircle2
-                          className="w-4 h-4 text-[#D4F85A] flex-shrink-0 mt-1"
+                          className="w-4 h-4 text-[#FFD25E] flex-shrink-0 mt-1"
                           aria-hidden="true"
                         />
                         <span>{point}</span>
@@ -413,17 +413,17 @@ export default function AboutPage() {
             </StaggerContainer>
 
             {/* Goals Card */}
-            <ScrollReveal variant="fade-up" delay={0.1} className="rounded-[32px] bg-white border border-slate-200/90 p-8 sm:p-10 shadow-[0_4px_24px_rgba(10,17,24,0.03)] space-y-6">
+            <ScrollReveal variant="fade-up" delay={0.1} className="rounded-[32px] bg-white border border-slate-200/90 p-6 sm:p-7 shadow-[0_4px_24px_rgba(0,21,61,0.03)] space-y-6">
               <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-200/80 pb-5">
                 <div>
-                  <span className="text-xs font-black uppercase tracking-widest text-[#1E6DEB]">
+                  <span className="text-xs font-black uppercase tracking-widest text-[#022653]">
                     STRATEGIC COMMITMENTS
                   </span>
                   <h3 className="text-2xl sm:text-3xl font-black text-slate-950 tracking-tight mt-1">
                     Goals
                   </h3>
                 </div>
-                <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#D4F85A] text-[#0A1118] text-xs font-black self-start sm:self-auto">
+                <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#FFD25E] text-[#00153D] text-xs font-black self-start sm:self-auto">
                   Aligned With UK Standards
                 </span>
               </div>
@@ -432,9 +432,9 @@ export default function AboutPage() {
                 {ACADEMY_GOALS.map((goal, idx) => (
                   <div
                     key={idx}
-                    className="flex items-start gap-3 rounded-2xl bg-[#F8FAFC] p-5 border border-slate-200/80 shadow-xs"
+                    className="flex items-start gap-3 rounded-2xl bg-[#FAF9FD] p-5 border border-slate-200/80 shadow-xs"
                   >
-                    <div className="w-6 h-6 rounded-full bg-[#D4F85A] text-[#0A1118] flex items-center justify-center flex-shrink-0 mt-0.5">
+                    <div className="w-6 h-6 rounded-full bg-[#FFD25E] text-[#00153D] flex items-center justify-center flex-shrink-0 mt-0.5">
                       <CheckCircle2 className="w-4 h-4" aria-hidden="true" />
                     </div>
                     <span className="text-sm font-bold text-slate-800 leading-snug">
@@ -448,11 +448,11 @@ export default function AboutPage() {
         </section>
 
         {/* 4. What is CTH? / CTH Accreditation */}
-        <section className="py-10 sm:py-16 md:py-24 bg-white border-b border-slate-200/80">
+        <section className="py-10 sm:py-14 bg-white border-b border-slate-200/80">
           <div className="max-w-7xl mx-auto px-4 sm:px-8 space-y-6 sm:space-y-10 md:space-y-12">
             {/* Section Header */}
-            <ScrollReveal variant="fade-up" className="max-w-4xl mx-auto text-center space-y-3 sm:space-y-5">
-              <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3.5 sm:px-4 py-1 sm:py-1.5 rounded-full bg-[#F0F6FE] border border-[#1E6DEB]/20 text-[11px] sm:text-xs font-black text-[#1E6DEB] shadow-xs">
+            <ScrollReveal variant="fade-up" className="max-w-6xl mx-auto text-center space-y-3 sm:space-y-5">
+              <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3.5 sm:px-4 py-1 sm:py-1.5 rounded-full bg-[#EEF2F9] border border-[#022653]/20 text-[11px] sm:text-xs font-black text-[#022653] shadow-xs">
                 <Award className="w-3 h-3 sm:w-3.5 sm:h-3.5" aria-hidden="true" />
                 <span>CTH ACCREDITATION</span>
               </div>
@@ -494,12 +494,12 @@ export default function AboutPage() {
                 return (
                   <StaggerItem
                     key={pillar.number}
-                    className={`${spanClass} bg-[#F8FAFC] rounded-[20px] sm:rounded-[28px] p-4.5 sm:p-6 border border-slate-200/90 shadow-[0_4px_20px_rgba(10,17,24,0.03)] hover:shadow-[0_16px_36px_rgba(30,109,235,0.08)] hover:border-[#1E6DEB]/40 transition-all flex flex-col justify-between group`}
+                    className={`${spanClass} bg-[#FAF9FD] rounded-[20px] sm:rounded-[28px] p-4.5 sm:p-6 border border-slate-200/90 shadow-[0_4px_20px_rgba(0,21,61,0.03)] hover:shadow-[0_16px_36px_rgba(2,38,83,0.08)] hover:border-[#022653]/40 transition-all flex flex-col justify-between group`}
                   >
                     <div className="space-y-2.5 sm:space-y-3">
                       <div className="flex items-center justify-between gap-3">
                         <div className="flex items-center gap-3 min-w-0">
-                          <div className="w-10 h-10 sm:w-11 sm:h-11 rounded-xl sm:rounded-2xl bg-[#D4F85A] text-[#0A1118] flex items-center justify-center shrink-0 shadow-sm group-hover:scale-105 transition-transform">
+                          <div className="w-10 h-10 sm:w-11 sm:h-11 rounded-xl sm:rounded-2xl bg-[#FFD25E] text-[#00153D] flex items-center justify-center shrink-0 shadow-sm group-hover:scale-105 transition-transform">
                             <Icon className="w-5 h-5" aria-hidden="true" />
                           </div>
                           <h3 className="text-base sm:text-lg font-black text-slate-950 tracking-tight leading-snug">
@@ -523,10 +523,10 @@ export default function AboutPage() {
         </section>
 
         {/* 5. Excellence Education Academy Gallery (commented out)
-        <section className="py-16 sm:py-24 bg-[#F8FAFC] border-b border-slate-200/80">
+        <section className="py-10 sm:py-14 bg-[#FAF9FD] border-b border-slate-200/80">
           <div className="max-w-7xl mx-auto px-4 sm:px-8 space-y-12">
-            <ScrollReveal variant="fade-up" className="max-w-3xl mx-auto text-center space-y-4">
-              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-slate-200 text-xs font-black text-[#1E6DEB] shadow-xs">
+            <ScrollReveal variant="fade-up" className="max-w-5xl mx-auto text-center space-y-4">
+              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-slate-200 text-xs font-black text-[#022653] shadow-xs">
                 <Sparkles className="w-3.5 h-3.5" aria-hidden="true" />
                 <span>INFRASTRUCTURE &amp; SHOWROOM FACILITIES</span>
               </div>
@@ -535,7 +535,7 @@ export default function AboutPage() {
                 Excellence Education Academy Gallery
               </h2>
 
-              <p className="text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl mx-auto font-normal">
+              <p className="text-base sm:text-lg text-slate-600 leading-relaxed max-w-4xl mx-auto font-normal">
                 Explore our culinary prep counters, commercial ovens, kitchen
                 workstations, academy reception, and practical training labs.
               </p>
@@ -545,7 +545,7 @@ export default function AboutPage() {
               {EEA_GALLERY.map((item) => (
                 <StaggerItem
                   key={item.title}
-                  className="group relative rounded-[32px] overflow-hidden border border-slate-200/90 bg-white shadow-[0_4px_24px_rgba(10,17,24,0.05)] hover:shadow-xl transition-all duration-300"
+                  className="group relative rounded-[32px] overflow-hidden border border-slate-200/90 bg-white shadow-[0_4px_24px_rgba(0,21,61,0.05)] hover:shadow-xl transition-all duration-300"
                 >
                   <div className="relative aspect-[4/3] w-full overflow-hidden bg-slate-100">
                     <Image
@@ -555,9 +555,9 @@ export default function AboutPage() {
                       className="object-cover group-hover:scale-105 transition-transform duration-500"
                       sizes="(max-width: 768px) 100vw, 50vw"
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-[#0A1118]/85 via-[#0A1118]/20 to-transparent opacity-85 group-hover:opacity-95 transition-opacity" />
+                    <div className="absolute inset-0 bg-gradient-to-t from-[#00153D]/85 via-[#00153D]/20 to-transparent opacity-85 group-hover:opacity-95 transition-opacity" />
                     <div className="absolute top-4 left-4">
-                      <span className="inline-block bg-[#D4F85A] text-[#0A1118] text-[10px] font-black uppercase tracking-wider px-3.5 py-1 rounded-full shadow-sm">
+                      <span className="inline-block bg-[#FFD25E] text-[#00153D] text-[10px] font-black uppercase tracking-wider px-3.5 py-1 rounded-full shadow-sm">
                         {item.tag}
                       </span>
                     </div>
@@ -578,10 +578,10 @@ export default function AboutPage() {
         */}
 
         {/* 6. Course Mentors / Instructional Advisors */}
-        <section className="py-16 sm:py-24 bg-white border-b border-slate-200/80">
+        <section className="py-10 sm:py-14 bg-white border-b border-slate-200/80">
           <div className="max-w-7xl mx-auto px-4 sm:px-8 space-y-12">
-            <ScrollReveal variant="fade-up" className="max-w-3xl mx-auto text-center space-y-4">
-              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#F0F6FE] border border-[#1E6DEB]/20 text-xs font-black text-[#1E6DEB]">
+            <ScrollReveal variant="fade-up" className="max-w-5xl mx-auto text-center space-y-4">
+              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#EEF2F9] border border-[#022653]/20 text-xs font-black text-[#022653]">
                 <ChefHat className="w-3.5 h-3.5" aria-hidden="true" />
                 <span>FACULTY &amp; COURSE MENTORS</span>
               </div>
@@ -590,7 +590,7 @@ export default function AboutPage() {
                 Faculty &amp; Instructional Advisors
               </h2>
 
-              <p className="text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl mx-auto font-normal">
+              <p className="text-base sm:text-lg text-slate-600 leading-relaxed max-w-4xl mx-auto font-normal">
                 Dedicated academic and culinary leadership mentoring students to
                 international CTH hospitality standards.
               </p>
@@ -602,7 +602,7 @@ export default function AboutPage() {
             >
               {INSTRUCTIONAL_ADVISORS.map((advisor) => (
                 <StaggerItem key={advisor.name}>
-                  <article className="group bg-[#F8FAFC] rounded-[28px] p-3.5 border border-slate-200/90 shadow-[0_4px_24px_rgba(10,17,24,0.04)] hover:shadow-[0_20px_48px_rgba(30,109,235,0.12)] hover:border-[#1E6DEB]/40 transition-all duration-300 h-full flex flex-col">
+                  <article className="group bg-[#FAF9FD] rounded-[28px] p-3.5 border border-slate-200/90 shadow-[0_4px_24px_rgba(0,21,61,0.04)] hover:shadow-[0_20px_48px_rgba(2,38,83,0.12)] hover:border-[#022653]/40 transition-all duration-300 h-full flex flex-col">
                     <div className="relative aspect-[4/5] w-full rounded-[22px] overflow-hidden bg-white border border-slate-100">
                       <Image
                         src={advisor.image}
@@ -611,9 +611,9 @@ export default function AboutPage() {
                         className="object-cover object-top group-hover:scale-105 transition-transform duration-500"
                         sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
                       />
-                      <div className="absolute inset-0 bg-gradient-to-t from-[#0A1118]/65 via-transparent to-transparent pointer-events-none" />
+                      <div className="absolute inset-0 bg-gradient-to-t from-[#00153D]/65 via-transparent to-transparent pointer-events-none" />
                       <div className="absolute bottom-3.5 left-3.5 right-3.5 flex items-center justify-between">
-                        <span className="inline-flex items-center gap-1.5 bg-[#D4F85A] text-[#0A1118] text-[10px] font-black uppercase tracking-wider px-2.5 py-1 rounded-full shadow-sm">
+                        <span className="inline-flex items-center gap-1.5 bg-[#FFD25E] text-[#00153D] text-[10px] font-black uppercase tracking-wider px-2.5 py-1 rounded-full shadow-sm">
                           <GraduationCap className="w-3 h-3" aria-hidden="true" />
                           <span>{advisor.badge}</span>
                         </span>
@@ -624,7 +624,7 @@ export default function AboutPage() {
                       <h3 className="text-lg sm:text-xl font-black text-slate-950 tracking-tight">
                         {advisor.name}
                       </h3>
-                      <p className="text-xs sm:text-sm font-bold text-[#1E6DEB]">
+                      <p className="text-xs sm:text-sm font-bold text-[#022653]">
                         {advisor.role}
                       </p>
                     </div>

@@ -169,9 +169,9 @@ export default function PrivacyPolicyPage() {
                 return (
                   <div
                     key={item.title}
-                    className="rounded-2xl sm:rounded-3xl bg-[#F8FAFC] border border-slate-200/90 p-5 sm:p-6 flex items-start gap-3.5"
+                    className="rounded-2xl sm:rounded-3xl bg-[#FAF9FD] border border-slate-200/90 p-5 sm:p-6 flex items-start gap-3.5"
                   >
-                    <div className="w-10 h-10 rounded-xl bg-[#D4F85A] text-[#0A1118] flex items-center justify-center shrink-0">
+                    <div className="w-10 h-10 rounded-xl bg-[#FFD25E] text-[#00153D] flex items-center justify-center shrink-0">
                       <Icon className="w-5 h-5" aria-hidden="true" />
                     </div>
                     <div className="space-y-1">
@@ -190,7 +190,7 @@ export default function PrivacyPolicyPage() {
         </section>
 
         {/* Main Document Content + Sticky Index */}
-        <section className="py-10 sm:py-16 bg-[#F8FAFC] border-b border-slate-200/80">
+        <section className="py-10 sm:py-16 bg-[#FAF9FD] border-b border-slate-200/80">
           <div className="max-w-7xl mx-auto px-4 sm:px-8">
             {/* Mobile Quick Jump Pills */}
             <nav
@@ -202,7 +202,7 @@ export default function PrivacyPolicyPage() {
                   <a
                     key={sec.id}
                     href={`#${sec.id}`}
-                    className="px-3.5 py-2 rounded-full bg-white border border-slate-200 text-xs font-bold text-slate-700 hover:border-[#1E6DEB] hover:text-[#1E6DEB] whitespace-nowrap shadow-2xs"
+                    className="px-3.5 py-2 rounded-full bg-white border border-slate-200 text-xs font-bold text-slate-700 hover:border-[#022653] hover:text-[#022653] whitespace-nowrap shadow-2xs"
                   >
                     {sec.number}. {sec.title}
                   </a>
@@ -213,9 +213,9 @@ export default function PrivacyPolicyPage() {
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-start">
               {/* Left Sidebar (Desktop) */}
               <aside className="lg:col-span-4 space-y-5 lg:sticky lg:top-24">
-                <div className="hidden lg:block bg-white rounded-[28px] p-6 border border-slate-200/90 shadow-[0_4px_24px_rgba(10,17,24,0.04)] space-y-4">
+                <div className="hidden lg:block bg-white rounded-[28px] p-6 border border-slate-200/90 shadow-[0_4px_24px_rgba(0,21,61,0.04)] space-y-4">
                   <div className="flex items-center justify-between gap-2 pb-3 border-b border-slate-100">
-                    <span className="text-[11px] font-black uppercase tracking-widest text-[#1E6DEB]">
+                    <span className="text-[11px] font-black uppercase tracking-widest text-[#022653]">
                       On This Page
                     </span>
                     <span className="text-[11px] font-bold text-slate-400">
@@ -228,9 +228,9 @@ export default function PrivacyPolicyPage() {
                         <li key={sec.id}>
                           <a
                             href={`#${sec.id}`}
-                            className="flex items-center gap-2.5 px-3 py-2 rounded-xl text-slate-600 hover:bg-[#F0F6FE] hover:text-[#1E6DEB] transition-colors"
+                            className="flex items-center gap-2.5 px-3 py-2 rounded-xl text-slate-600 hover:bg-[#EEF2F9] hover:text-[#022653] transition-colors"
                           >
-                            <span className="text-[10px] font-black text-[#1E6DEB] bg-[#F0F6FE] px-1.5 py-0.5 rounded-md">
+                            <span className="text-[10px] font-black text-[#022653] bg-[#EEF2F9] px-1.5 py-0.5 rounded-md">
                               {sec.number}
                             </span>
                             <span className="truncate">{sec.title}</span>
@@ -242,9 +242,9 @@ export default function PrivacyPolicyPage() {
                 </div>
 
                 {/* Privacy Office Contact Card */}
-                <div className="bg-[#0A1118] text-white rounded-3xl sm:rounded-[28px] p-5 sm:p-6 space-y-4 shadow-xl">
+                <div className="bg-[#00153D] text-white rounded-3xl sm:rounded-[28px] p-5 sm:p-6 space-y-4 shadow-xl">
                   <div className="space-y-1">
-                    <span className="text-[10px] font-black uppercase tracking-widest text-[#D4F85A]">
+                    <span className="text-[10px] font-black uppercase tracking-widest text-[#FFD25E]">
                       Admissions &amp; Privacy Desk
                     </span>
                     <h2 className="text-lg font-black tracking-tight">
@@ -255,7 +255,7 @@ export default function PrivacyPolicyPage() {
                   <div className="space-y-2.5 text-xs text-slate-300">
                     <p className="flex items-start gap-2.5">
                       <MapPin
-                        className="w-4 h-4 text-[#D4F85A] shrink-0 mt-0.5"
+                        className="w-4 h-4 text-[#FFD25E] shrink-0 mt-0.5"
                         aria-hidden="true"
                       />
                       <span>
@@ -264,31 +264,31 @@ export default function PrivacyPolicyPage() {
                     </p>
                     <p className="flex items-center gap-2.5">
                       <Phone
-                        className="w-4 h-4 text-[#D4F85A] shrink-0"
+                        className="w-4 h-4 text-[#FFD25E] shrink-0"
                         aria-hidden="true"
                       />
                       <a
                         href="tel:+918329208271"
-                        className="font-bold text-white hover:text-[#D4F85A]"
+                        className="font-bold text-white hover:text-[#FFD25E]"
                       >
                         +91 8329208271
                       </a>
                     </p>
                     <p className="flex items-center gap-2.5">
                       <Mail
-                        className="w-4 h-4 text-[#D4F85A] shrink-0"
+                        className="w-4 h-4 text-[#FFD25E] shrink-0"
                         aria-hidden="true"
                       />
                       <a
                         href="mailto:contact@exceleduacademy.com"
-                        className="font-bold text-white hover:text-[#D4F85A] break-all"
+                        className="font-bold text-white hover:text-[#FFD25E] break-all"
                       >
                         contact@exceleduacademy.com
                       </a>
                     </p>
                     <p className="flex items-center gap-2.5">
                       <Clock
-                        className="w-4 h-4 text-[#D4F85A] shrink-0"
+                        className="w-4 h-4 text-[#FFD25E] shrink-0"
                         aria-hidden="true"
                       />
                       <span>Mon – Sat: 10:00 AM – 5:00 PM</span>
@@ -301,14 +301,14 @@ export default function PrivacyPolicyPage() {
                       className="w-full inline-flex items-center justify-between gap-2 px-4 py-2.5 rounded-full bg-white/10 hover:bg-white/15 text-white font-bold text-xs transition-colors"
                     >
                       <span className="inline-flex items-center gap-2">
-                        <FileText className="w-3.5 h-3.5 text-[#D4F85A]" aria-hidden="true" />
+                        <FileText className="w-3.5 h-3.5 text-[#FFD25E]" aria-hidden="true" />
                         <span>Read Terms of Admission</span>
                       </span>
                       <AnimatedArrow size={14} boxClassName="h-4 w-4" />
                     </Link>
                     <Link
                       href="/enroll"
-                      className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-full bg-[#D4F85A] hover:bg-[#c7f445] text-[#0A1118] font-black text-xs transition-colors"
+                      className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-full bg-[#FFD25E] hover:bg-[#EDC14F] text-[#00153D] font-black text-xs transition-colors"
                     >
                       <span>Apply for a Program</span>
                       <AnimatedArrow size={14} boxClassName="h-4 w-4" />
@@ -323,10 +323,10 @@ export default function PrivacyPolicyPage() {
                   <article
                     key={sec.id}
                     id={sec.id}
-                    className="scroll-mt-24 sm:scroll-mt-28 bg-white rounded-2xl sm:rounded-[28px] p-5 sm:p-8 border border-slate-200/90 shadow-[0_4px_20px_rgba(10,17,24,0.04)] space-y-3 sm:space-y-4"
+                    className="scroll-mt-24 sm:scroll-mt-28 bg-white rounded-2xl sm:rounded-[28px] p-5 sm:p-8 border border-slate-200/90 shadow-[0_4px_20px_rgba(0,21,61,0.04)] space-y-3 sm:space-y-4"
                   >
                     <div className="flex items-center gap-3">
-                      <span className="inline-flex items-center justify-center px-2.5 py-1 rounded-full bg-[#D4F85A] text-[#0A1118] text-[11px] font-black">
+                      <span className="inline-flex items-center justify-center px-2.5 py-1 rounded-full bg-[#FFD25E] text-[#00153D] text-[11px] font-black">
                         {sec.number}
                       </span>
                       <h2 className="text-lg sm:text-2xl font-black text-slate-950 tracking-tight">
@@ -345,7 +345,7 @@ export default function PrivacyPolicyPage() {
                         {sec.bullets.map((bullet, bIdx) => (
                           <li key={bIdx} className="flex items-start gap-2.5">
                             <CheckCircle2
-                              className="w-4 h-4 text-[#1E6DEB] shrink-0 mt-0.5"
+                              className="w-4 h-4 text-[#022653] shrink-0 mt-0.5"
                               aria-hidden="true"
                             />
                             <span>{bullet}</span>

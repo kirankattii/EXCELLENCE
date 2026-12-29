@@ -103,7 +103,7 @@ export default function CoursesPage() {
 
       <main className="flex-grow">
         {/* 1. Hero Section */}
-        <section className="relative pt-28 sm:pt-36 pb-20 sm:pb-24 overflow-hidden text-white bg-gradient-to-b from-[#1351C7] via-[#1E6DEB] to-[#4F94FA]">
+        <section className="relative pt-28 sm:pt-36 pb-20 sm:pb-24 overflow-hidden text-white bg-gradient-to-b from-[#00153D] via-[#022653] to-[#2B4775]">
           {/* Faded White Globe, UK Flag & Cruise Ship Atmosphere */}
           <HeroAtmosphere />
           <div className="max-w-7xl mx-auto px-4 sm:px-8 relative z-10 text-center space-y-6">
@@ -114,29 +114,29 @@ export default function CoursesPage() {
             >
               <Link
                 href="/"
-                className="hover:text-[#D4F85A] transition-colors"
+                className="hover:text-[#FFD25E] transition-colors"
               >
                 Home
               </Link>
               <ChevronRight
-                className="w-3.5 h-3.5 text-[#D4F85A]"
+                className="w-3.5 h-3.5 text-[#FFD25E]"
                 aria-hidden="true"
               />
-              <span className="text-[#D4F85A] font-black">Courses</span>
+              <span className="text-[#FFD25E] font-black">Courses</span>
             </nav>
 
-            <div className="space-y-4 max-w-4xl mx-auto">
-              <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#0A1118]/30 border border-white/25 backdrop-blur-md text-[11px] font-black uppercase tracking-widest text-[#D4F85A]">
+            <div className="space-y-4 max-w-6xl mx-auto">
+              <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#00153D]/30 border border-white/25 backdrop-blur-md text-[11px] font-black uppercase tracking-widest text-[#FFD25E]">
                 <Sparkles className="w-3.5 h-3.5" aria-hidden="true" />
                 <span>CTH-UK ACCREDITED CULINARY &amp; HOSPITALITY PROGRAMS</span>
               </div>
 
               <h1 className="text-4xl sm:text-6xl lg:text-7xl font-black tracking-tight text-white leading-[1.05] drop-shadow-[0_4px_24px_rgba(0,0,0,0.3)]">
                 Courses to Build Your{" "}
-                <span className="text-[#D4F85A]">Global Culinary Career</span>
+                <span className="text-[#FFD25E]">Global Culinary Career</span>
               </h1>
 
-              <p className="text-base sm:text-xl text-white/95 max-w-3xl mx-auto font-medium leading-relaxed">
+              <p className="text-base sm:text-xl text-white/95 max-w-4xl mx-auto font-medium leading-relaxed">
                 Internationally Accredited Programs Designed for Aspiring Chefs
                 and Hospitality Professionals
               </p>
@@ -157,11 +157,11 @@ export default function CoursesPage() {
                 </span>
               </div>
               <span className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-white/15 border border-white/25 backdrop-blur-md text-xs font-extrabold">
-                <CheckCircle2 className="w-3.5 h-3.5 text-[#D4F85A]" aria-hidden="true" />
+                <CheckCircle2 className="w-3.5 h-3.5 text-[#FFD25E]" aria-hidden="true" />
                 <span>10th Pass or Equivalent</span>
               </span>
               <span className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-white/15 border border-white/25 backdrop-blur-md text-xs font-extrabold">
-                <CheckCircle2 className="w-3.5 h-3.5 text-[#D4F85A]" aria-hidden="true" />
+                <CheckCircle2 className="w-3.5 h-3.5 text-[#FFD25E]" aria-hidden="true" />
                 <span>Practical Training &amp; Assessments</span>
               </span>
             </div>
@@ -177,7 +177,7 @@ export default function CoursesPage() {
         <CoursesOffered />
 
         {/* 3. Interactive Course Catalog */}
-        <section className="py-16 sm:py-24 bg-white border-b border-slate-200/80">
+        <section className="py-10 sm:py-14 bg-white border-b border-slate-200/80">
           <div className="max-w-7xl mx-auto px-4 sm:px-8">
             <CoursesCatalog />
           </div>

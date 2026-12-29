@@ -50,11 +50,11 @@ export default function FeaturedCourses() {
   ];
 
   return (
-    <section className="py-20 sm:py-28 bg-[#F8FAFC] border-b border-slate-200/80">
+    <section className="py-10 sm:py-14 bg-[#FAF9FD] border-b border-slate-200/80">
       <div className="max-w-7xl mx-auto px-4 sm:px-8 space-y-8 sm:space-y-14">
         {/* Section Header */}
-        <div className="max-w-3xl mx-auto text-center space-y-4">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-slate-200 text-xs font-black text-[#1E6DEB] shadow-xs">
+        <div className="max-w-5xl mx-auto text-center space-y-4">
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-slate-200 text-xs font-black text-[#022653] shadow-xs">
             <Sparkles className="w-3.5 h-3.5" />
             <span>FEATURED DIPLOMAS</span>
           </div>
@@ -63,7 +63,7 @@ export default function FeaturedCourses() {
             Begin Your Learning Adventure
           </h2>
 
-          <p className="text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl mx-auto font-normal">
+          <p className="text-base sm:text-lg text-slate-600 leading-relaxed max-w-4xl mx-auto font-normal">
             Join Goa&apos;s premier Culinary &amp; Bakery Academy with globally
             recognized certification.
           </p>
@@ -74,7 +74,7 @@ export default function FeaturedCourses() {
           {featured.map((card, idx) => (
             <div
               key={idx}
-              className="bg-white rounded-[32px] overflow-hidden border border-slate-200/90 shadow-[0_4px_24px_rgba(10,17,24,0.04)] hover:shadow-[0_20px_48px_rgba(30,109,235,0.12)] hover:border-[#1E6DEB]/50 transition-all duration-300 flex flex-col justify-between group"
+              className="bg-white rounded-[32px] overflow-hidden border border-slate-200/90 shadow-[0_4px_24px_rgba(0,21,61,0.04)] hover:shadow-[0_20px_48px_rgba(2,38,83,0.12)] hover:border-[#022653]/50 transition-all duration-300 flex flex-col justify-between group"
             >
               <div>
                 {/* Image */}
@@ -88,7 +88,7 @@ export default function FeaturedCourses() {
                     fill
                     className="object-cover group-hover:scale-105 transition-transform duration-500"
                   />
-                  <div className="absolute top-4 left-4 bg-[#D4F85A] text-[#0A1118] px-3.5 py-1 rounded-full text-xs font-black shadow-sm">
+                  <div className="absolute top-4 left-4 bg-[#FFD25E] text-[#00153D] px-3.5 py-1 rounded-full text-xs font-black shadow-sm">
                     {card.tag}
                   </div>
                 </Link>
@@ -99,13 +99,13 @@ export default function FeaturedCourses() {
                     <span className="text-xs font-semibold text-slate-500">
                       {card.category}
                     </span>
-                    <span className="text-xs font-black text-[#1E6DEB] bg-[#F0F6FE] border border-[#1E6DEB]/20 px-3 py-1 rounded-full">
+                    <span className="text-xs font-black text-[#022653] bg-[#EEF2F9] border border-[#022653]/20 px-3 py-1 rounded-full">
                       {card.duration}
                     </span>
                   </div>
 
                   <Link href={card.detailsLink} className="block hover:underline">
-                    <h3 className="text-xl font-black text-slate-950 tracking-tight leading-snug group-hover:text-[#1E6DEB] transition-colors">
+                    <h3 className="text-xl font-black text-slate-950 tracking-tight leading-snug group-hover:text-[#022653] transition-colors">
                       {card.title}
                     </h3>
                   </Link>
@@ -119,7 +119,7 @@ export default function FeaturedCourses() {
                     {card.bullets.map((b, i) => (
                       <li key={i} className="flex items-start gap-2">
                         <CheckCircle2
-                          className="w-4 h-4 text-[#1E6DEB] flex-shrink-0 mt-0.5"
+                          className="w-4 h-4 text-[#022653] flex-shrink-0 mt-0.5"
                           aria-hidden="true"
                         />
                         <span>{b}</span>
@@ -133,13 +133,13 @@ export default function FeaturedCourses() {
               <div className="p-4 sm:p-7 pt-0">
                 <Link
                   href={card.link}
-                  className="w-full inline-flex items-center justify-center gap-2 bg-[#0A1118] hover:bg-black text-white font-black text-xs sm:text-sm py-4 px-6 rounded-full shadow-md transition-all duration-200 active:scale-95 group-hover:bg-[#1E6DEB]"
+                  className="w-full inline-flex items-center justify-center gap-2 bg-[#00153D] hover:bg-black text-white font-black text-xs sm:text-sm py-4 px-6 rounded-full shadow-md transition-all duration-200 active:scale-95 group-hover:bg-[#022653]"
                 >
                   <span>Enroll Now</span>
                   <AnimatedArrow
                     direction="right"
                     size={15}
-                    className="text-[#D4F85A] group-hover:text-white"
+                    className="text-[#FFD25E] group-hover:text-white"
                   />
                 </Link>
               </div>
@@ -150,7 +150,7 @@ export default function FeaturedCourses() {
         <div className="text-center pt-2">
           <Link
             href="/courses"
-            className="inline-flex items-center gap-2 bg-white hover:bg-[#F0F6FE] text-[#1E6DEB] font-black text-sm px-8 py-3.5 rounded-full border border-[#1E6DEB]/25 shadow-xs transition-colors"
+            className="inline-flex items-center gap-2 bg-white hover:bg-[#EEF2F9] text-[#022653] font-black text-sm px-8 py-3.5 rounded-full border border-[#022653]/25 shadow-xs transition-colors"
           >
             <span>More Courses</span>
             <AnimatedArrow direction="right" size={16} />

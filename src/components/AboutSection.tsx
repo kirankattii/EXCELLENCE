@@ -12,7 +12,7 @@ export default function AboutSection() {
   ];
 
   return (
-    <section id="about" className="py-20 sm:py-28 bg-white border-b border-slate-200/80">
+    <section id="about" className="py-10 sm:py-14 bg-white border-b border-slate-200/80">
       <div className="max-w-7xl mx-auto px-4 sm:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-center">
           {/* Left Visuals: Clean Modern Photo Collage */}
@@ -24,8 +24,8 @@ export default function AboutSection() {
                 fill
                 className="object-cover"
               />
-              <div className="absolute top-4 left-4 bg-[#0A1118]/90 text-[#D4F85A] border border-white/20 backdrop-blur-md px-4 py-1.5 rounded-full text-xs font-black shadow-md flex items-center gap-1.5">
-                <Sparkles className="w-3.5 h-3.5 text-[#D4F85A]" />
+              <div className="absolute top-4 left-4 bg-[#00153D]/90 text-[#FFD25E] border border-white/20 backdrop-blur-md px-4 py-1.5 rounded-full text-xs font-black shadow-md flex items-center gap-1.5">
+                <Sparkles className="w-3.5 h-3.5 text-[#FFD25E]" />
                 <span>Goa Campus &amp; Training Labs</span>
               </div>
             </div>
@@ -52,8 +52,8 @@ export default function AboutSection() {
 
           {/* Right Column: About Us Narrative */}
           <div className="lg:col-span-6 space-y-6">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#F0F6FE] border border-[#1E6DEB]/20 text-xs font-black text-[#1E6DEB] shadow-xs">
-              <ChefHat className="w-3.5 h-3.5 text-[#1E6DEB]" aria-hidden="true" />
+            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#EEF2F9] border border-[#022653]/20 text-xs font-black text-[#022653] shadow-xs">
+              <ChefHat className="w-3.5 h-3.5 text-[#022653]" aria-hidden="true" />
               <span>INSTITUTION PROFILE</span>
             </div>
 
@@ -82,7 +82,7 @@ export default function AboutSection() {
             <div className="space-y-3 pt-2">
               {bullets.map((b, i) => (
                 <div key={i} className="flex items-start gap-3 text-sm text-slate-700 font-medium">
-                  <div className="w-5 h-5 rounded-full bg-[#D4F85A] text-[#0A1118] flex items-center justify-center flex-shrink-0 mt-0.5">
+                  <div className="w-5 h-5 rounded-full bg-[#FFD25E] text-[#00153D] flex items-center justify-center flex-shrink-0 mt-0.5">
                     <CheckCircle2 className="w-3.5 h-3.5" aria-hidden="true" />
                   </div>
                   <span>{b}</span>
@@ -93,14 +93,14 @@ export default function AboutSection() {
             <div className="pt-2 sm:pt-3 flex flex-wrap items-center gap-2.5 sm:gap-4">
               <Link
                 href="#contact"
-                className="inline-flex items-center gap-1.5 sm:gap-2 bg-[#0A1118] hover:bg-black text-white font-black text-xs sm:text-sm px-4 sm:px-8 py-2.5 sm:py-4 rounded-full shadow-lg transition-all hover:-translate-y-0.5 active:scale-95"
+                className="inline-flex items-center gap-1.5 sm:gap-2 bg-[#00153D] hover:bg-black text-white font-black text-xs sm:text-sm px-4 sm:px-8 py-2.5 sm:py-4 rounded-full shadow-lg transition-all hover:-translate-y-0.5 active:scale-95"
               >
                 <span>Visit Our Goa Campus</span>
-                <AnimatedArrow size={15} className="text-[#D4F85A]" />
+                <AnimatedArrow size={15} className="text-[#FFD25E]" />
               </Link>
               <Link
                 href="/about"
-                className="inline-flex items-center gap-1.5 sm:gap-2 bg-[#F0F6FE] hover:bg-[#e1edfe] text-[#1E6DEB] font-black text-xs sm:text-sm px-4 sm:px-7 py-2.5 sm:py-4 rounded-full border border-[#1E6DEB]/20 transition-colors"
+                className="inline-flex items-center gap-1.5 sm:gap-2 bg-[#EEF2F9] hover:bg-[#D7E2FF] text-[#022653] font-black text-xs sm:text-sm px-4 sm:px-7 py-2.5 sm:py-4 rounded-full border border-[#022653]/20 transition-colors"
               >
                 <span>Read Full About Us</span>
                 <AnimatedArrow size={15} />

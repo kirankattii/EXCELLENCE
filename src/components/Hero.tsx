@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { Phone, MessageSquare, CheckCircle2 } from "lucide-react";
+import { Phone, MessageSquare } from "lucide-react";
 import { AnimatedArrow } from "@/components/ui/AnimatedArrow";
 import { CurvedMobileMarquee } from "@/components/ui/curved-mobile-marquee";
 import { HeroAtmosphere } from "@/components/ui/HeroAtmosphere";
@@ -75,7 +75,7 @@ export default function Hero() {
 
   return (
     <>
-      <section className="relative pt-20 sm:pt-36 overflow-hidden text-white bg-gradient-to-b from-[#1351C7] via-[#1E6DEB] to-[#4F94FA]">
+      <section className="relative pt-20 sm:pt-36 overflow-hidden text-white bg-gradient-to-b from-[#00153D] via-[#022653] to-[#10305D]">
         {/* Faded White Globe, UK Flag & Cruise Ship Atmosphere */}
         <HeroAtmosphere variant="home" />
         {/* Floating Side Action Icons (Right Edge on Desktop, Bottom Right on Mobile) */}
@@ -85,7 +85,7 @@ export default function Hero() {
         >
           <a
             href="tel:+918329208271"
-            className="w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-[#0A1118] hover:bg-[#162436] text-[#D4F85A] flex items-center justify-center shadow-2xl hover:scale-110 transition-all focus-visible:outline-2 focus-visible:outline-[#D4F85A]"
+            className="w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-[#00153D] hover:bg-[#10305D] text-[#FFD25E] flex items-center justify-center shadow-2xl hover:scale-110 transition-all focus-visible:outline-2 focus-visible:outline-[#FFD25E]"
             aria-label="Call Admissions Directly"
             title="Call Admissions: +91 8329208271"
           >
@@ -106,15 +106,15 @@ export default function Hero() {
         <div className="max-w-7xl mx-auto px-1 sm:px-8 relative z-10 text-center space-y-7 pt-4">
           {/* Eyebrow Pill */}
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/20 border border-white/35 backdrop-blur-md text-xs font-black text-white shadow-md">
-            <span className="w-2 h-2 rounded-full bg-[#D4F85A] animate-pulse" />
+            <span className="w-2 h-2 rounded-full bg-[#FFD25E] animate-pulse" />
             <span>EXCELLENCE EDUCATION ACADEMY • GOA</span>
           </div>
 
           {/* Main Central Heading matching Reference */}
-          <div className="space-y-4 max-w-4xl mx-auto">
+          <div className="space-y-4 max-w-6xl mx-auto">
             <h1 className="text-4xl sm:text-6xl lg:text-7xl font-black tracking-tight text-white leading-[1.08] drop-shadow-[0_4px_24px_rgba(0,0,0,0.35)]">
               Craft Your Skills.{" "}
-              <span className="text-[#D4F85A] drop-shadow-[0_4px_28px_rgba(212,248,90,0.45)] underline decoration-white/40 decoration-wavy decoration-1 underline-offset-8">
+              <span className="text-[#FFD25E] drop-shadow-[0_4px_28px_rgba(255,210,94,0.45)] underline decoration-white/40 decoration-wavy decoration-1 underline-offset-8">
                 Shape Your Future.
               </span>
             </h1>
@@ -123,7 +123,7 @@ export default function Hero() {
               International Culinary &amp; Hospitality Education in Goa
             </p>
 
-            <p className="text-base sm:text-xl text-white max-w-2xl mx-auto font-medium leading-relaxed drop-shadow-[0_2px_12px_rgba(0,0,0,0.4)]">
+            <p className="text-base sm:text-xl text-white max-w-4xl mx-auto font-medium leading-relaxed drop-shadow-[0_2px_12px_rgba(0,0,0,0.4)]">
               Train with industry-focused practical learning at Excellence
               Education Academy, an approved centre of the Confederation of
               Tourism &amp; Hospitality (CTH), UK.
@@ -134,14 +134,14 @@ export default function Hero() {
           <div className="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 pt-1 w-full max-w-[280px] mx-auto sm:max-w-none sm:w-auto">
             <Link
               href="/courses"
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-[#D4F85A] hover:bg-[#c7f445] text-[#0A1118] font-black text-sm sm:text-base py-3 px-6 sm:py-4 sm:px-8 rounded-full shadow-[0_8px_24px_rgba(212,248,90,0.5)] hover:shadow-[0_16px_40px_rgba(212,248,90,0.7)] transition-all duration-200 hover:-translate-y-0.5 active:scale-95 hover:scale-105"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-[#FFD25E] hover:bg-[#EDC14F] text-[#00153D] font-black text-sm sm:text-base py-3 px-6 sm:py-4 sm:px-8 rounded-full shadow-[0_8px_24px_rgba(255,210,94,0.5)] hover:shadow-[0_16px_40px_rgba(255,210,94,0.7)] transition-all duration-200 hover:-translate-y-0.5 active:scale-95 hover:scale-105"
             >
               <span>Explore Our Courses</span>
-              <div className="w-4 h-4 sm:w-5 sm:h-5 rounded-full bg-[#0A1118] flex items-center justify-center overflow-hidden">
+              <div className="w-4 h-4 sm:w-5 sm:h-5 rounded-full bg-[#00153D] flex items-center justify-center overflow-hidden">
                 <AnimatedArrow
                   size={12}
                   boxClassName="h-3.5 w-3.5"
-                  className="text-[#D4F85A]"
+                  className="text-[#FFD25E]"
                 />
               </div>
             </Link>
@@ -154,25 +154,26 @@ export default function Hero() {
             </Link>
           </div>
 
-          {/* Trust Badges */}
+          {/* Trust Badges (hidden)
           <div className="flex flex-wrap items-center justify-center gap-5 sm:gap-6 pt-1 text-xs text-white font-extrabold drop-shadow-[0_1px_6px_rgba(0,0,0,0.4)]">
             <span className="flex items-center gap-1.5">
-              <CheckCircle2 className="w-4 h-4 text-[#D4F85A]" />
+              <CheckCircle2 className="w-4 h-4 text-[#FFD25E]" />
               <span>40+ Years Trusted UK Awarding Body</span>
             </span>
             <span className="flex items-center gap-1.5">
-              <CheckCircle2 className="w-4 h-4 text-[#D4F85A]" />
+              <CheckCircle2 className="w-4 h-4 text-[#FFD25E]" />
               <span>100+ Countries Global Reach</span>
             </span>
             <span className="flex items-center gap-1.5">
-              <CheckCircle2 className="w-4 h-4 text-[#D4F85A]" />
+              <CheckCircle2 className="w-4 h-4 text-[#FFD25E]" />
               <span>100% CTH-UK Certification</span>
             </span>
             <span className="flex items-center gap-1.5">
-              <CheckCircle2 className="w-4 h-4 text-[#D4F85A]" />
+              <CheckCircle2 className="w-4 h-4 text-[#FFD25E]" />
               <span>100+ Partner Institutions</span>
             </span>
           </div>
+          */}
 
           {/* Curved Movement Carousel (Mobile & Desktop) */}
           <div className="pt-4 sm:pt-7 pb-2 w-full overflow-hidden">
@@ -208,7 +209,7 @@ export default function Hero() {
               {[...partners, ...partners].map((p, idx) => (
                 <div
                   key={`p1-${idx}`}
-                  className="flex items-center gap-2 px-4 py-2 rounded-full bg-slate-50 border border-slate-200/90 text-xs font-bold text-slate-700 hover:border-[#1E6DEB]/50 hover:bg-[#F0F6FE] transition-colors whitespace-nowrap shadow-xs shrink-0 cursor-pointer"
+                  className="flex items-center gap-2 px-4 py-2 rounded-full bg-slate-50 border border-slate-200/90 text-xs font-bold text-slate-700 hover:border-[#022653]/50 hover:bg-[#EEF2F9] transition-colors whitespace-nowrap shadow-xs shrink-0 cursor-pointer"
                 >
                   {p.name === "CTH UK" ? (
                     <Image
@@ -220,7 +221,7 @@ export default function Hero() {
                     />
                   ) : (
                     <>
-                      <span className="w-1.5 h-1.5 rounded-full bg-[#1E6DEB]" />
+                      <span className="w-1.5 h-1.5 rounded-full bg-[#022653]" />
                       <span className="text-slate-900 font-extrabold">
                         {p.name}
                       </span>
@@ -241,7 +242,7 @@ export default function Hero() {
               {[...partners, ...partners].map((p, idx) => (
                 <div
                   key={`p2-${idx}`}
-                  className="flex items-center gap-2 px-4 py-2 rounded-full bg-slate-50 border border-slate-200/90 text-xs font-bold text-slate-700 hover:border-[#1E6DEB]/50 hover:bg-[#F0F6FE] transition-colors whitespace-nowrap shadow-xs shrink-0 cursor-pointer"
+                  className="flex items-center gap-2 px-4 py-2 rounded-full bg-slate-50 border border-slate-200/90 text-xs font-bold text-slate-700 hover:border-[#022653]/50 hover:bg-[#EEF2F9] transition-colors whitespace-nowrap shadow-xs shrink-0 cursor-pointer"
                 >
                   {p.name === "CTH UK" ? (
                     <Image
@@ -253,7 +254,7 @@ export default function Hero() {
                     />
                   ) : (
                     <>
-                      <span className="w-1.5 h-1.5 rounded-full bg-[#1E6DEB]" />
+                      <span className="w-1.5 h-1.5 rounded-full bg-[#022653]" />
                       <span className="text-slate-900 font-extrabold">
                         {p.name}
                       </span>

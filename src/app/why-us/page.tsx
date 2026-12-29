@@ -1,3 +1,10 @@
+import { notFound } from "next/navigation";
+
+export default function WhyUsPage() {
+  notFound();
+}
+
+/* Commented out Why Us page
 import type { Metadata } from "next";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -49,3 +56,4 @@ export default function WhyUsPage() {
     </div>
   );
 }
+*/

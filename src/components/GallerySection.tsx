@@ -338,12 +338,12 @@ export default function GallerySection({
   return (
     <section
       id="gallery"
-      className="py-12 sm:py-24 bg-white border-b border-slate-200/80"
+      className="py-10 sm:py-14 bg-white border-b border-slate-200/80"
     >
-      <div className="w-full max-w-[1400px] mx-auto px-4 sm:px-8 lg:px-12 space-y-6 sm:space-y-12">
+      <div className="w-full max-w-[1400px] mx-auto px-4 sm:px-8 lg:px-12 space-y-6 sm:space-y-8">
         {/* Section Header */}
         <div className="w-full text-center space-y-2.5 sm:space-y-4">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#F0F6FE] border border-[#1E6DEB]/20 text-xs font-black text-[#1E6DEB] shadow-xs">
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#EEF2F9] border border-[#022653]/20 text-xs font-black text-[#022653] shadow-xs">
             <Sparkles className="w-3.5 h-3.5" aria-hidden="true" />
             <span>CAMPUS LIFE, KITCHENS &amp; MILESTONES</span>
           </div>
@@ -374,7 +374,7 @@ export default function GallerySection({
                   onClick={() => handleFilterChange(tab.id)}
                   className={`inline-flex items-center justify-center gap-1 sm:gap-2 text-[10.5px] sm:text-xs font-black px-2 sm:px-4 py-1.5 sm:py-2 rounded-full whitespace-nowrap transition-all duration-200 cursor-pointer ${
                     isActive
-                      ? "bg-[#D4F85A] text-[#0A1118] shadow-md sm:scale-[1.03]"
+                      ? "bg-[#FFD25E] text-[#00153D] shadow-md sm:scale-[1.03]"
                       : "bg-white text-slate-700 border border-slate-200 hover:border-slate-300 hover:text-slate-950"
                   }`}
                 >
@@ -382,7 +382,7 @@ export default function GallerySection({
                   <span
                     className={`px-1.5 py-0.5 rounded-full text-[9px] sm:text-[10px] tabular-nums shrink-0 ${
                       isActive
-                        ? "bg-[#0A1118]/12 text-[#0A1118]"
+                        ? "bg-[#00153D]/12 text-[#00153D]"
                         : "bg-slate-100 text-slate-500"
                     }`}
                   >
@@ -397,7 +397,7 @@ export default function GallerySection({
         {/* 1. Interactive Spotlight Cinema Stage & Story Rail */}
         {activePhoto && (
           <div
-            className="rounded-[24px] sm:rounded-[32px] bg-[#0A1118] p-2.5 sm:p-5 border border-slate-800/90 shadow-[0_24px_60px_rgba(10,17,24,0.16)]"
+            className="rounded-[24px] sm:rounded-[32px] bg-[#00153D] p-2.5 sm:p-5 border border-slate-800/90 shadow-[0_24px_60px_rgba(0,21,61,0.16)]"
             onMouseEnter={() => setIsStageInteracting(true)}
             onMouseLeave={() => setIsStageInteracting(false)}
             onFocusCapture={() => setIsStageInteracting(true)}
@@ -409,7 +409,7 @@ export default function GallerySection({
           >
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-2.5 sm:gap-4 lg:gap-6 items-stretch">
               {/* Main Featured Viewport */}
-              <div className="lg:col-span-8 relative aspect-[16/10] sm:aspect-[3/2] rounded-[18px] sm:rounded-[24px] overflow-hidden bg-[#121D2B]">
+              <div className="lg:col-span-8 relative aspect-[16/10] sm:aspect-[3/2] rounded-[18px] sm:rounded-[24px] overflow-hidden bg-[#00122E]">
                 <AnimatePresence mode="wait" initial={false}>
                   <motion.div
                     key={activePhoto.id}
@@ -433,17 +433,17 @@ export default function GallerySection({
                       sizes="(max-width: 1024px) 100vw, 62vw"
                       className={`object-cover ${getObjectPositionClass(activePhoto)}`}
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-[#0A1118]/70 via-transparent to-[#0A1118]/25 pointer-events-none" />
+                    <div className="absolute inset-0 bg-gradient-to-t from-[#00153D]/70 via-transparent to-[#00153D]/25 pointer-events-none" />
                   </motion.div>
                 </AnimatePresence>
 
                 {/* Top Overlay Badges */}
                 <div className="absolute top-3.5 left-3.5 right-3.5 flex items-center justify-between gap-2 z-10">
                   <div className="flex items-center gap-2">
-                    <span className="inline-flex items-center bg-[#D4F85A] text-[#0A1118] text-[10px] font-black uppercase tracking-wider px-3 py-1 rounded-full shadow-sm">
+                    <span className="inline-flex items-center bg-[#FFD25E] text-[#00153D] text-[10px] font-black uppercase tracking-wider px-3 py-1 rounded-full shadow-sm">
                       {activePhoto.tag}
                     </span>
-                    <span className="hidden sm:inline-flex items-center bg-[#0A1118]/70 backdrop-blur-md text-white/90 text-[10px] font-bold px-3 py-1 rounded-full border border-white/15">
+                    <span className="hidden sm:inline-flex items-center bg-[#00153D]/70 backdrop-blur-md text-white/90 text-[10px] font-bold px-3 py-1 rounded-full border border-white/15">
                       {activePhoto.categoryLabel}
                     </span>
                   </div>
@@ -452,7 +452,7 @@ export default function GallerySection({
                     type="button"
                     onClick={() => openLightbox(safeSpotlightIndex)}
                     aria-label={`Open fullscreen view of ${activePhoto.title}`}
-                    className="inline-flex items-center gap-1.5 bg-[#0A1118]/75 hover:bg-[#1E6DEB] text-white text-xs font-bold px-3 py-1.5 rounded-full backdrop-blur-md border border-white/15 transition-colors cursor-pointer"
+                    className="inline-flex items-center gap-1.5 bg-[#00153D]/75 hover:bg-[#022653] text-white text-xs font-bold px-3 py-1.5 rounded-full backdrop-blur-md border border-white/15 transition-colors cursor-pointer"
                   >
                     <Expand className="w-3.5 h-3.5" aria-hidden="true" />
                     <span className="hidden sm:inline">Fullscreen</span>
@@ -471,7 +471,7 @@ export default function GallerySection({
                 {/* Prev / Next Overlay Controls */}
                 {filteredPhotos.length > 1 && (
                   <div className="absolute inset-x-3.5 bottom-3.5 flex items-center justify-between pointer-events-none z-10">
-                    <span className="bg-[#0A1118]/75 backdrop-blur-md text-white text-xs font-black tabular-nums px-3 py-1.5 rounded-full border border-white/15">
+                    <span className="bg-[#00153D]/75 backdrop-blur-md text-white text-xs font-black tabular-nums px-3 py-1.5 rounded-full border border-white/15">
                       {String(safeSpotlightIndex + 1).padStart(2, "0")} /{" "}
                       {String(filteredPhotos.length).padStart(2, "0")}
                     </span>
@@ -481,7 +481,7 @@ export default function GallerySection({
                         type="button"
                         onClick={() => stepSpotlight(-1)}
                         aria-label="Previous featured photo"
-                        className="w-10 h-10 rounded-full bg-[#0A1118]/80 hover:bg-[#1E6DEB] text-white flex items-center justify-center backdrop-blur-md border border-white/15 transition-colors cursor-pointer"
+                        className="w-10 h-10 rounded-full bg-[#00153D]/80 hover:bg-[#022653] text-white flex items-center justify-center backdrop-blur-md border border-white/15 transition-colors cursor-pointer"
                       >
                         <ChevronLeft className="w-5 h-5" aria-hidden="true" />
                       </button>
@@ -489,7 +489,7 @@ export default function GallerySection({
                         type="button"
                         onClick={() => stepSpotlight(1)}
                         aria-label="Next featured photo"
-                        className="w-10 h-10 rounded-full bg-[#0A1118]/80 hover:bg-[#1E6DEB] text-white flex items-center justify-center backdrop-blur-md border border-white/15 transition-colors cursor-pointer"
+                        className="w-10 h-10 rounded-full bg-[#00153D]/80 hover:bg-[#022653] text-white flex items-center justify-center backdrop-blur-md border border-white/15 transition-colors cursor-pointer"
                       >
                         <ChevronRight className="w-5 h-5" aria-hidden="true" />
                       </button>
@@ -502,7 +502,7 @@ export default function GallerySection({
               <div className="lg:col-span-4 flex flex-col justify-between px-1.5 py-1 sm:p-4 text-white space-y-2.5 sm:space-y-6">
                 <div className="space-y-1.5 sm:space-y-4">
                   <div className="flex items-center justify-between gap-2">
-                    <span className="text-[10px] sm:text-[11px] font-black uppercase tracking-widest text-[#D4F85A]">
+                    <span className="text-[10px] sm:text-[11px] font-black uppercase tracking-widest text-[#FFD25E]">
                       Spotlight Tour
                     </span>
 
@@ -540,7 +540,7 @@ export default function GallerySection({
                     <button
                       type="button"
                       onClick={() => openLightbox(safeSpotlightIndex)}
-                      className="inline-flex items-center gap-1.5 sm:gap-2 bg-[#D4F85A] hover:bg-[#E2FA84] text-[#0A1118] text-[11px] sm:text-xs font-black px-3.5 py-2 sm:px-4 sm:py-2.5 rounded-full shadow-md transition-colors cursor-pointer"
+                      className="inline-flex items-center gap-1.5 sm:gap-2 bg-[#FFD25E] hover:bg-[#EDC14F] text-[#00153D] text-[11px] sm:text-xs font-black px-3.5 py-2 sm:px-4 sm:py-2.5 rounded-full shadow-md transition-colors cursor-pointer"
                     >
                       <Expand className="w-3.5 h-3.5" aria-hidden="true" />
                       <span>Inspect High-Res Photo</span>
@@ -572,7 +572,7 @@ export default function GallerySection({
                             />
                           </div>
                           <div className="min-w-0">
-                            <span className="block text-[10px] font-bold text-[#D4F85A] truncate">
+                            <span className="block text-[10px] font-bold text-[#FFD25E] truncate">
                               {item.tag}
                             </span>
                             <span className="block text-xs font-bold text-white truncate">
@@ -620,7 +620,7 @@ export default function GallerySection({
                         aria-current={isCurrent ? "true" : undefined}
                         className={`group relative w-14 sm:w-24 md:w-28 aspect-[3/2] rounded-lg sm:rounded-xl overflow-hidden shrink-0 snap-center transition-all duration-200 cursor-pointer ${
                           isCurrent
-                            ? "ring-2 ring-[#D4F85A] ring-offset-1 sm:ring-offset-2 ring-offset-[#0A1118] scale-[1.03]"
+                            ? "ring-2 ring-[#FFD25E] ring-offset-1 sm:ring-offset-2 ring-offset-[#00153D] scale-[1.03]"
                             : "opacity-75 hover:opacity-100 ring-1 ring-white/15"
                         }`}
                       >
@@ -633,7 +633,7 @@ export default function GallerySection({
                         />
                         {isCurrent && (
                           <span
-                            className="absolute bottom-1.5 right-1.5 w-2 h-2 rounded-full bg-[#D4F85A] shadow-sm"
+                            className="absolute bottom-1.5 right-1.5 w-2 h-2 rounded-full bg-[#FFD25E] shadow-sm"
                             aria-hidden="true"
                           />
                         )}
@@ -660,7 +660,7 @@ export default function GallerySection({
           <div className="space-y-6">
             <div className="flex flex-wrap items-center justify-between gap-3">
               <div className="flex items-center gap-2.5">
-                <span className="inline-flex items-center justify-center w-8 h-8 rounded-full bg-[#F0F6FE] text-[#1E6DEB]">
+                <span className="inline-flex items-center justify-center w-8 h-8 rounded-full bg-[#EEF2F9] text-[#022653]">
                   <Images className="w-4 h-4" aria-hidden="true" />
                 </span>
                 <div>
@@ -686,7 +686,7 @@ export default function GallerySection({
                   type="button"
                   onClick={() => openLightbox(index)}
                   aria-label={`Open ${photo.title} in fullscreen gallery`}
-                  className={`group relative text-left rounded-[28px] overflow-hidden border border-slate-200/90 shadow-[0_4px_20px_rgba(10,17,24,0.04)] hover:shadow-xl hover:border-[#1E6DEB]/40 transition-all duration-300 bg-slate-100 cursor-pointer ${getBentoLayoutClass(
+                  className={`group relative text-left rounded-[28px] overflow-hidden border border-slate-200/90 shadow-[0_4px_20px_rgba(0,21,61,0.04)] hover:shadow-xl hover:border-[#022653]/40 transition-all duration-300 bg-slate-100 cursor-pointer ${getBentoLayoutClass(
                     index,
                     visibleBentoPhotos.length,
                   )}`}
@@ -703,18 +703,18 @@ export default function GallerySection({
 
                   {/* Top Tag & Expand Indicator */}
                   <div className="absolute top-4 left-4 right-4 flex items-center justify-between gap-2 z-10">
-                    <span className="inline-block bg-[#D4F85A] text-[#0A1118] text-[10px] font-black uppercase tracking-wider px-3 py-1 rounded-full shadow-sm">
+                    <span className="inline-block bg-[#FFD25E] text-[#00153D] text-[10px] font-black uppercase tracking-wider px-3 py-1 rounded-full shadow-sm">
                       {photo.tag}
                     </span>
 
-                    <span className="w-8 h-8 rounded-full bg-[#0A1118]/75 text-white flex items-center justify-center opacity-0 translate-y-1 group-hover:opacity-100 group-hover:translate-y-0 group-focus-visible:opacity-100 group-focus-visible:translate-y-0 transition-all duration-200 backdrop-blur-sm">
+                    <span className="w-8 h-8 rounded-full bg-[#00153D]/75 text-white flex items-center justify-center opacity-0 translate-y-1 group-hover:opacity-100 group-hover:translate-y-0 group-focus-visible:opacity-100 group-focus-visible:translate-y-0 transition-all duration-200 backdrop-blur-sm">
                       <Expand className="w-3.5 h-3.5" aria-hidden="true" />
                     </span>
                   </div>
 
                   {/* Gradient Overlay & Caption */}
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#0A1118]/90 via-[#0A1118]/25 to-transparent opacity-85 group-hover:opacity-95 transition-opacity flex flex-col justify-end p-5 sm:p-6 text-white">
-                    <span className="text-[10px] font-black text-[#D4F85A] uppercase tracking-wider mb-1">
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#00153D]/90 via-[#00153D]/25 to-transparent opacity-85 group-hover:opacity-95 transition-opacity flex flex-col justify-end p-5 sm:p-6 text-white">
+                    <span className="text-[10px] font-black text-[#FFD25E] uppercase tracking-wider mb-1">
                       {photo.categoryLabel}
                     </span>
                     <h4 className="text-base sm:text-lg font-black tracking-tight text-white leading-snug">
@@ -734,7 +734,7 @@ export default function GallerySection({
                 <button
                   type="button"
                   onClick={() => setShowAll((prev) => !prev)}
-                  className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-slate-950 hover:bg-[#1E6DEB] text-white text-xs font-black tracking-wide shadow-md transition-colors cursor-pointer"
+                  className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-slate-950 hover:bg-[#022653] text-white text-xs font-black tracking-wide shadow-md transition-colors cursor-pointer"
                 >
                   <Images className="w-4 h-4" aria-hidden="true" />
                   <span>
@@ -750,7 +750,7 @@ export default function GallerySection({
           <div className="flex justify-center">
             <Link
               href="/gallery"
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-slate-950 hover:bg-[#1E6DEB] text-white text-xs font-black tracking-wide shadow-md transition-colors"
+              className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-slate-950 hover:bg-[#022653] text-white text-xs font-black tracking-wide shadow-md transition-colors"
             >
               <Images className="w-4 h-4" aria-hidden="true" />
               <span>View Full {GALLERY_ITEMS.length}-Photo Gallery</span>
@@ -778,14 +778,14 @@ export default function GallerySection({
             stepLightbox(1);
           }
         }}
-        className="gallery-lightbox m-auto w-[min(94vw,calc(62dvh*1.5),1020px)] max-w-none rounded-[28px] bg-[#0A1118] text-white border border-white/15 shadow-2xl p-0 overflow-hidden"
+        className="gallery-lightbox m-auto w-[min(94vw,calc(62dvh*1.5),1020px)] max-w-none rounded-[28px] bg-[#00153D] text-white border border-white/15 shadow-2xl p-0 overflow-hidden"
       >
         {lightboxPhoto && lightboxIndex !== null && (
           <div className="flex flex-col max-h-[92dvh]">
             {/* Lightbox Header */}
             <div className="flex items-center justify-between gap-4 px-4 sm:px-5 py-3.5 border-b border-white/10 shrink-0">
               <div className="flex items-center gap-3 min-w-0">
-                <span className="inline-block bg-[#D4F85A] text-[#0A1118] text-[10px] font-black uppercase tracking-wider px-3 py-1 rounded-full shrink-0">
+                <span className="inline-block bg-[#FFD25E] text-[#00153D] text-[10px] font-black uppercase tracking-wider px-3 py-1 rounded-full shrink-0">
                   {lightboxPhoto.tag}
                 </span>
                 <span className="text-xs font-black text-slate-400 tabular-nums shrink-0">
@@ -812,7 +812,7 @@ export default function GallerySection({
             </div>
 
             {/* Lightbox Image Stage (matched 3:2 cinema ratio) */}
-            <div className="relative w-full aspect-[3/2] bg-[#061122] shrink-0 overflow-hidden">
+            <div className="relative w-full aspect-[3/2] bg-[#00122E] shrink-0 overflow-hidden">
               <Image
                 src={lightboxPhoto.src}
                 alt={lightboxPhoto.title}
@@ -828,7 +828,7 @@ export default function GallerySection({
                     type="button"
                     onClick={() => stepLightbox(-1)}
                     aria-label="Previous photo"
-                    className="absolute left-3 sm:left-5 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-[#0A1118]/80 hover:bg-[#1E6DEB] text-white flex items-center justify-center border border-white/15 backdrop-blur-md transition-colors cursor-pointer"
+                    className="absolute left-3 sm:left-5 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-[#00153D]/80 hover:bg-[#022653] text-white flex items-center justify-center border border-white/15 backdrop-blur-md transition-colors cursor-pointer"
                   >
                     <ChevronLeft className="w-5 h-5" aria-hidden="true" />
                   </button>
@@ -836,7 +836,7 @@ export default function GallerySection({
                     type="button"
                     onClick={() => stepLightbox(1)}
                     aria-label="Next photo"
-                    className="absolute right-3 sm:right-5 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-[#0A1118]/80 hover:bg-[#1E6DEB] text-white flex items-center justify-center border border-white/15 backdrop-blur-md transition-colors cursor-pointer"
+                    className="absolute right-3 sm:right-5 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-[#00153D]/80 hover:bg-[#022653] text-white flex items-center justify-center border border-white/15 backdrop-blur-md transition-colors cursor-pointer"
                   >
                     <ChevronRight className="w-5 h-5" aria-hidden="true" />
                   </button>
@@ -845,7 +845,7 @@ export default function GallerySection({
             </div>
 
             {/* Lightbox Caption & Quick Strip */}
-            <div className="px-5 py-4 border-t border-white/10 bg-[#0A1118] space-y-3">
+            <div className="px-5 py-4 border-t border-white/10 bg-[#00153D] space-y-3">
               <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
                 {lightboxPhoto.caption}
               </p>
@@ -861,7 +861,7 @@ export default function GallerySection({
                       aria-current={idx === lightboxIndex ? "true" : undefined}
                       className={`relative w-16 aspect-[3/2] rounded-lg overflow-hidden shrink-0 transition-all cursor-pointer ${
                         idx === lightboxIndex
-                          ? "ring-2 ring-[#D4F85A] opacity-100"
+                          ? "ring-2 ring-[#FFD25E] opacity-100"
                           : "opacity-50 hover:opacity-90"
                       }`}
                     >

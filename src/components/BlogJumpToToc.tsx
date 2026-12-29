@@ -31,9 +31,9 @@ export default function BlogJumpToToc() {
       });
 
       // Subtle pulse feedback on the target
-      target.classList.add("ring-2", "ring-[#1E6DEB]", "transition-all", "duration-300");
+      target.classList.add("ring-2", "ring-[#022653]", "transition-all", "duration-300");
       setTimeout(() => {
-        target.classList.remove("ring-2", "ring-[#1E6DEB]");
+        target.classList.remove("ring-2", "ring-[#022653]");
       }, 1800);
     }
   };
@@ -43,7 +43,7 @@ export default function BlogJumpToToc() {
       type="button"
       onClick={handleClick}
       aria-label="Scroll to Table of Contents"
-      className="inline-flex items-center gap-1.5 text-xs font-black text-[#D4F85A] hover:text-white px-3.5 py-1.5 rounded-full bg-white/5 border border-white/10 hover:bg-white/15 transition-all cursor-pointer"
+      className="inline-flex items-center gap-1.5 text-xs font-black text-[#FFD25E] hover:text-white px-3.5 py-1.5 rounded-full bg-white/5 border border-white/10 hover:bg-white/15 transition-all cursor-pointer"
     >
       <List className="w-3.5 h-3.5" />
       <span>Jump to Contents</span>

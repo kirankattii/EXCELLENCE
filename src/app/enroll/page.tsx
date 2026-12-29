@@ -22,7 +22,7 @@ export const metadata: Metadata = buildPageMetadata({
 
 function EnrollSkeleton() {
   return (
-    <section className="pt-5 pb-12 sm:pt-12 sm:pb-20 bg-[#F8FAFC] border-b border-slate-200/80">
+    <section className="pt-5 pb-12 sm:pt-12 sm:pb-20 bg-[#FAF9FD] border-b border-slate-200/80">
       <div className="max-w-7xl mx-auto px-4 sm:px-8 grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10">
         <div className="lg:col-span-7 bg-white rounded-3xl sm:rounded-[32px] p-6 sm:p-8 border border-slate-200/90 h-[560px] animate-pulse" />
         <div className="lg:col-span-5 bg-white rounded-3xl sm:rounded-[32px] p-6 sm:p-8 border border-slate-200/90 h-[420px] animate-pulse" />

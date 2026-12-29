@@ -15,17 +15,17 @@ export default function ExamsCovered() {
   ];
 
   return (
-    <section className="py-20 sm:py-28 bg-white border-b border-zinc-200/70 overflow-hidden">
+    <section className="py-10 sm:py-14 bg-white border-b border-zinc-200/70 overflow-hidden">
       <div className="max-w-6xl mx-auto px-4 sm:px-8 space-y-14 text-center">
         {/* Section Header */}
-        <div className="max-w-3xl mx-auto space-y-4">
+        <div className="max-w-5xl mx-auto space-y-4">
           <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-zinc-100 border border-zinc-200 text-xs font-medium text-zinc-700">
             <span>• Examination Mastery •</span>
           </div>
           <h2 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-zinc-950">
             Master the examinations that matter most
           </h2>
-          <p className="text-base sm:text-lg text-zinc-600 leading-relaxed max-w-2xl mx-auto">
+          <p className="text-base sm:text-lg text-zinc-600 leading-relaxed max-w-4xl mx-auto">
             Comprehensive curriculum integration for national competitive entrance tests and premier state & central schooling boards in Goa.
           </p>
 
@@ -46,7 +46,7 @@ export default function ExamsCovered() {
         <div className="relative pt-8 pb-4 max-w-4xl mx-auto">
           {/* Subtle Ambient Arc Background */}
           <div
-            className="absolute inset-x-0 top-0 h-48 bg-gradient-to-b from-[#BB9331]/5 to-transparent rounded-full blur-2xl pointer-events-none"
+            className="absolute inset-x-0 top-0 h-48 bg-gradient-to-b from-[#DAB040]/5 to-transparent rounded-full blur-2xl pointer-events-none"
             aria-hidden="true"
           />
 

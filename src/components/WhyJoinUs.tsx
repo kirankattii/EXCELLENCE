@@ -41,15 +41,15 @@ export default function WhyJoinUs() {
   return (
     <section
       id="why-join-us"
-      className="py-12 sm:py-20 md:py-28 bg-[#F8FAFC] border-b border-slate-200/80"
+      className="py-10 sm:py-14 bg-[#FAF9FD] border-b border-slate-200/80"
     >
-      <div className="max-w-7xl mx-auto px-4 sm:px-8 space-y-8 sm:space-y-12 md:space-y-16">
+      <div className="max-w-7xl mx-auto px-4 sm:px-8 space-y-6 sm:space-y-8">
         {/* Section Header */}
         <ScrollReveal
           variant="fade-up"
-          className="max-w-4xl mx-auto text-center space-y-3 sm:space-y-4"
+          className="max-w-6xl mx-auto text-center space-y-3 sm:space-y-4"
         >
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-slate-200 text-xs font-black text-[#1E6DEB] shadow-xs">
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-slate-200 text-xs font-black text-[#022653] shadow-xs">
             <span>• THE EXCELLENCE ADVANTAGE •</span>
           </div>
 
@@ -57,7 +57,7 @@ export default function WhyJoinUs() {
             Top Reasons to Join Goa&apos;s Leading Culinary Academy
           </h2>
 
-          <p className="text-sm sm:text-base md:text-lg text-slate-600 leading-relaxed max-w-3xl mx-auto font-normal">
+          <p className="text-sm sm:text-base md:text-lg text-slate-600 leading-relaxed max-w-4xl mx-auto font-normal">
             Goa&apos;s booming hospitality sector makes it an ideal place to
             train for a culinary career. Excellence Education Academy combines
             this advantage with state-of-the-art facilities, expert instructors,
@@ -75,12 +75,12 @@ export default function WhyJoinUs() {
             return (
               <StaggerItem
                 key={idx}
-                className="w-[82vw] sm:w-[340px] md:w-auto shrink-0 md:shrink snap-start bg-white rounded-[22px] sm:rounded-[28px] p-5 sm:p-6 sm:px-7 border border-slate-200/90 shadow-[0_4px_20px_rgba(10,17,24,0.03)] hover:shadow-[0_16px_36px_rgba(30,109,235,0.08)] hover:border-[#1E6DEB]/40 transition-all flex flex-col justify-between group cursor-default"
+                className="w-[82vw] sm:w-[340px] md:w-auto shrink-0 md:shrink snap-start bg-white rounded-[22px] sm:rounded-[28px] p-5 sm:p-6 sm:px-7 border border-slate-200/90 shadow-[0_4px_20px_rgba(0,21,61,0.03)] hover:shadow-[0_16px_36px_rgba(2,38,83,0.08)] hover:border-[#022653]/40 transition-all flex flex-col justify-between group cursor-default"
               >
                 <div className="space-y-3 sm:space-y-3.5">
                   <div className="flex items-center gap-3.5">
                     {/* Electric Lime Square Badge */}
-                    <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-2xl bg-[#D4F85A] text-[#0A1118] flex items-center justify-center shrink-0 font-black shadow-sm group-hover:scale-105 transition-transform">
+                    <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-2xl bg-[#FFD25E] text-[#00153D] flex items-center justify-center shrink-0 font-black shadow-sm group-hover:scale-105 transition-transform">
                       <Icon className="w-5 h-5 sm:w-6 sm:h-6" />
                     </div>
                     <h3 className="text-lg sm:text-xl font-black text-slate-950 tracking-tight leading-snug">
@@ -117,11 +117,11 @@ export default function WhyJoinUs() {
           <ScrollReveal
             variant="fade-up"
             delay={0.1}
-            className="bg-white rounded-[22px] sm:rounded-[32px] p-5 sm:p-8  border border-slate-200/90 shadow-[0_4px_24px_rgba(10,17,24,0.04)] hover:shadow-[0_16px_40px_rgba(30,109,235,0.08)] hover:border-[#1E6DEB]/40 transition-all duration-300 flex flex-col justify-between space-y-5 sm:space-y-8"
+            className="bg-white rounded-[22px] sm:rounded-[32px] p-5 sm:p-8  border border-slate-200/90 shadow-[0_4px_24px_rgba(0,21,61,0.04)] hover:shadow-[0_16px_40px_rgba(2,38,83,0.08)] hover:border-[#022653]/40 transition-all duration-300 flex flex-col justify-between space-y-5 sm:space-y-8"
           >
             <div className="space-y-3.5 sm:space-y-4">
               <div className="flex items-center gap-3.5 sm:gap-4">
-                <div className="w-11 h-11 sm:w-12 sm:h-12 shrink-0 rounded-2xl bg-[#F0F6FE] border border-[#1E6DEB]/20 text-[#1E6DEB] flex items-center justify-center shadow-xs">
+                <div className="w-11 h-11 sm:w-12 sm:h-12 shrink-0 rounded-2xl bg-[#EEF2F9] border border-[#022653]/20 text-[#022653] flex items-center justify-center shadow-xs">
                   <Flame className="w-5 h-5 sm:w-6 sm:h-6" aria-hidden="true" />
                 </div>
 
@@ -141,7 +141,7 @@ export default function WhyJoinUs() {
               <div className="space-y-2 pt-2">
                 <div className="flex items-center gap-2 text-xs font-semibold text-slate-700">
                   <CheckCircle2
-                    className="w-4 h-4 text-[#1E6DEB]"
+                    className="w-4 h-4 text-[#022653]"
                     aria-hidden="true"
                   />
                   <span>
@@ -150,7 +150,7 @@ export default function WhyJoinUs() {
                 </div>
                 <div className="flex items-center gap-2 text-xs font-semibold text-slate-700">
                   <CheckCircle2
-                    className="w-4 h-4 text-[#1E6DEB]"
+                    className="w-4 h-4 text-[#022653]"
                     aria-hidden="true"
                   />
                   <span>
@@ -159,7 +159,7 @@ export default function WhyJoinUs() {
                 </div>
                 <div className="flex items-center gap-2 text-xs font-semibold text-slate-700">
                   <CheckCircle2
-                    className="w-4 h-4 text-[#1E6DEB]"
+                    className="w-4 h-4 text-[#022653]"
                     aria-hidden="true"
                   />
                   <span>Simulated real restaurant and hotel environments</span>
@@ -181,11 +181,11 @@ export default function WhyJoinUs() {
           <ScrollReveal
             variant="fade-up"
             delay={0.2}
-            className="bg-white rounded-[22px] sm:rounded-[32px] p-5 sm:p-8 md:p-10 border border-slate-200/90 shadow-[0_4px_24px_rgba(10,17,24,0.04)] hover:shadow-[0_16px_40px_rgba(30,109,235,0.08)] hover:border-[#1E6DEB]/40 transition-all duration-300 flex flex-col justify-between space-y-5 sm:space-y-8"
+            className="bg-white rounded-[22px] sm:rounded-[32px] p-5 sm:p-6 md:p-7 border border-slate-200/90 shadow-[0_4px_24px_rgba(0,21,61,0.04)] hover:shadow-[0_16px_40px_rgba(2,38,83,0.08)] hover:border-[#022653]/40 transition-all duration-300 flex flex-col justify-between space-y-5 sm:space-y-8"
           >
             <div className="space-y-3.5 sm:space-y-4">
               <div className="flex items-center gap-3.5 sm:gap-4">
-                <div className="w-11 h-11 sm:w-12 sm:h-12 shrink-0 rounded-2xl bg-[#D4F85A] text-[#0A1118] flex items-center justify-center shadow-xs">
+                <div className="w-11 h-11 sm:w-12 sm:h-12 shrink-0 rounded-2xl bg-[#FFD25E] text-[#00153D] flex items-center justify-center shadow-xs">
                   <Globe2 className="w-5 h-5 sm:w-6 sm:h-6" aria-hidden="true" />
                 </div>
 
@@ -204,7 +204,7 @@ export default function WhyJoinUs() {
               <div className="space-y-2 pt-2">
                 <div className="flex items-center gap-2 text-xs font-semibold text-slate-700">
                   <CheckCircle2
-                    className="w-4 h-4 text-[#1E6DEB]"
+                    className="w-4 h-4 text-[#022653]"
                     aria-hidden="true"
                   />
                   <span>
@@ -213,7 +213,7 @@ export default function WhyJoinUs() {
                 </div>
                 <div className="flex items-center gap-2 text-xs font-semibold text-slate-700">
                   <CheckCircle2
-                    className="w-4 h-4 text-[#1E6DEB]"
+                    className="w-4 h-4 text-[#022653]"
                     aria-hidden="true"
                   />
                   <span>
@@ -223,7 +223,7 @@ export default function WhyJoinUs() {
                 </div>
                 <div className="flex items-center gap-2 text-xs font-semibold text-slate-700">
                   <CheckCircle2
-                    className="w-4 h-4 text-[#1E6DEB]"
+                    className="w-4 h-4 text-[#022653]"
                     aria-hidden="true"
                   />
                   <span>

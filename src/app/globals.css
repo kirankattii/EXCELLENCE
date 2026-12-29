@@ -1,36 +1,38 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #091322;
-  --sky: #1E6DEB;
-  --sky-light: #4F93FA;
-  --sky-dark: #175CD3;
-  --sky-subtle: #F0F6FE;
-  --lime: #D4F85A;
-  --lime-light: #E2FA84;
-  --lime-dark: #8BAE16;
-  --lime-subtle: #F7FDE8;
-  --navy: #0A1118;
-  --navy-dark: #061122;
-  --navy-light: #162436;
-  --navy-subtle: #F4F7FD;
-  --brand-color: #1E6DEB;
+  --background: #FAF9FD;
+  --foreground: #1A1B1F;
+  --sky: #022653;
+  --sky-light: #2B4775;
+  --sky-dark: #00153D;
+  --sky-subtle: #D7E2FF;
+  --lime: #FFD25E;
+  --lime-light: #FFDF96;
+  --lime-dark: #DAB040;
+  --lime-subtle: #FFF8E6;
+  --navy: #00122E;
+  --navy-dark: #00153D;
+  --navy-light: #10305D;
+  --navy-subtle: #FAF9FD;
+  --brand-color: #022653;
 }
 
 @theme {
-  --color-sky: #1E6DEB;
-  --color-sky-light: #4F93FA;
-  --color-sky-dark: #175CD3;
-  --color-sky-subtle: #F0F6FE;
-  --color-lime: #D4F85A;
-  --color-lime-light: #E2FA84;
-  --color-lime-dark: #8BAE16;
-  --color-lime-subtle: #F7FDE8;
-  --color-navy: #0A1118;
-  --color-navy-dark: #061122;
-  --color-navy-light: #162436;
-  --color-navy-subtle: #F4F7FD;
+  --color-sky: #022653;
+  --color-sky-light: #2B4775;
+  --color-sky-dark: #00153D;
+  --color-sky-subtle: #D7E2FF;
+  --color-lime: #FFD25E;
+  --color-lime-light: #FFDF96;
+  --color-lime-dark: #DAB040;
+  --color-lime-subtle: #FFF8E6;
+  --color-navy: #00122E;
+  --color-navy-dark: #00153D;
+  --color-navy-light: #10305D;
+  --color-navy-subtle: #FAF9FD;
+  --font-sans: var(--font-inter), system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
   --container-7xl: clamp(80rem, 92vw, 112.5rem);
   --animate-meteor: meteor 5s linear infinite;
   --animate-marquee: marquee 45s linear infinite;
@@ -73,14 +75,14 @@
 }
 
 html {
-  background-color: #ffffff;
+  background-color: #FAF9FD;
 }
 
 body {
-  background-color: #ffffff;
-  color: #091322;
-  accent-color: #1E6DEB;
-  font-family: var(--font-geist-sans), system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: #FAF9FD;
+  color: #1A1B1F;
+  accent-color: #022653;
+  font-family: var(--font-inter), system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -106,17 +108,17 @@ select:disabled {
 
 /* Accessible focus ring complying with modern-web-guidance */
 :focus-visible {
-  outline: 2px solid #1E6DEB;
+  outline: 2px solid #022653;
   outline-offset: 2px;
 }
 
 /* Clean modern card shadows from reference design */
 .card-shadow {
-  box-shadow: 0 4px 20px -2px rgba(10, 17, 24, 0.05), 0 2px 6px -1px rgba(10, 17, 24, 0.03);
+  box-shadow: 0 4px 20px -2px rgba(0, 21, 61, 0.05), 0 2px 6px -1px rgba(0, 21, 61, 0.03);
 }
 
 .card-hover:hover {
-  box-shadow: 0 20px 40px -4px rgba(30, 109, 235, 0.12), 0 8px 16px -2px rgba(10, 17, 24, 0.04);
+  box-shadow: 0 20px 40px -4px rgba(2, 38, 83, 0.12), 0 8px 16px -2px rgba(0, 21, 61, 0.04);
 }
 
 /* Native top-layer <dialog> lightbox containment & animations (modern-web-guidance) */
@@ -244,7 +246,7 @@ dialog.gallery-lightbox:is([open]):where(:not([data-closing]))::backdrop {
       border-radius: 1.25rem;
       border: 1px solid #cbd5e1;
       background-color: #ffffff;
-      box-shadow: 0 20px 50px rgba(10, 17, 24, 0.16);
+      box-shadow: 0 20px 50px rgba(0, 21, 61, 0.16);
       max-height: 22rem;
     }
 
@@ -258,18 +260,18 @@ dialog.gallery-lightbox:is([open]):where(:not([data-closing]))::backdrop {
 
     .enroll-select option:hover,
     .enroll-select option:focus {
-      background-color: #f0f6fe;
-      color: #1e6deb;
+      background-color: #EEF2F9;
+      color: #022653;
     }
 
     .enroll-select option:checked {
-      background-color: #f0f6fe;
-      color: #1e6deb;
+      background-color: #EEF2F9;
+      color: #022653;
       font-weight: 800;
     }
 
     .enroll-select option::checkmark {
-      color: #1e6deb;
+      color: #022653;
       font-weight: 900;
     }
 

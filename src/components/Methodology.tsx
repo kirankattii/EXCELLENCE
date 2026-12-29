@@ -37,7 +37,7 @@ export default function Methodology() {
   ];
 
   return (
-    <section id="methodology" className="py-20 sm:py-28 bg-[#fafbfc]">
+    <section id="methodology" className="py-10 sm:py-14 bg-[#fafbfc]">
       <div className="max-w-6xl mx-auto px-4 sm:px-8 space-y-14">
         {/* Section Header */}
         <div className="max-w-3xl space-y-4">
@@ -66,7 +66,7 @@ export default function Methodology() {
                     <span className="text-2xl font-black text-[#19364f] tracking-tight">
                       {item.step}
                     </span>
-                    <div className="w-10 h-10 rounded-2xl bg-zinc-100 text-[#BB9331] flex items-center justify-center">
+                    <div className="w-10 h-10 rounded-2xl bg-zinc-100 text-[#DAB040] flex items-center justify-center">
                       <Icon className="w-5 h-5" aria-hidden="true" />
                     </div>
                   </div>
@@ -74,7 +74,7 @@ export default function Methodology() {
                   <h3 className="text-lg font-bold text-zinc-950 tracking-tight mb-1">
                     {item.title}
                   </h3>
-                  <div className="text-xs font-semibold text-[#BB9331] mb-3">
+                  <div className="text-xs font-semibold text-[#DAB040] mb-3">
                     {item.subtitle}
                   </div>
                   <p className="text-xs sm:text-sm text-zinc-600 leading-relaxed">

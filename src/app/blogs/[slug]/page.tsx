@@ -204,18 +204,18 @@ export default async function BlogPostDetailPage({ params }: PageProps) {
 
       <main className="flex-grow">
         {/* Distinctive Cinematic Editorial Masterclass Hero */}
-        <section className="relative pt-28 sm:pt-36 pb-12 sm:pb-16 overflow-hidden bg-[#070B10] text-white border-b border-slate-800">
+        <section className="relative pt-28 sm:pt-36 pb-12 sm:pb-16 overflow-hidden bg-[#00122E] text-white border-b border-slate-800">
           {/* Subtle Ambient Studio Vignette */}
           <div
             className="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-7xl h-96 bg-gradient-to-b from-blue-900/15 via-transparent to-transparent pointer-events-none"
             aria-hidden="true"
           />
           <div
-            className="absolute top-20 right-10 w-80 h-80 rounded-full bg-[#D4F85A]/5 blur-[120px] pointer-events-none"
+            className="absolute top-20 right-10 w-80 h-80 rounded-full bg-[#FFD25E]/5 blur-[120px] pointer-events-none"
             aria-hidden="true"
           />
 
-          <div className="max-w-5xl mx-auto px-4 sm:px-8 relative z-10 space-y-8">
+          <div className="max-w-6xl mx-auto px-4 sm:px-8 relative z-10 space-y-8">
             {/* Minimalist Top Navigation & Category Bar */}
             <div className="flex flex-wrap items-center justify-between gap-4">
               <nav
@@ -230,15 +230,15 @@ export default async function BlogPostDetailPage({ params }: PageProps) {
                   Journal
                 </Link>
                 <ChevronRight className="w-3.5 h-3.5 text-slate-600" />
-                <span className="text-[#D4F85A] font-black">{post.category}</span>
+                <span className="text-[#FFD25E] font-black">{post.category}</span>
               </nav>
 
               <div className="flex items-center gap-2 text-xs font-bold">
-                <span className="bg-[#D4F85A] text-[#0A1118] px-3 py-1 rounded-full text-[11px] font-black uppercase tracking-wider shadow-sm">
+                <span className="bg-[#FFD25E] text-[#00153D] px-3 py-1 rounded-full text-[11px] font-black uppercase tracking-wider shadow-sm">
                   {post.category}
                 </span>
                 <span className="px-3 py-1 rounded-full bg-white/10 text-slate-300 font-semibold text-[11px] flex items-center gap-1.5">
-                  <Clock className="w-3 h-3 text-[#D4F85A]" />
+                  <Clock className="w-3 h-3 text-[#FFD25E]" />
                   <span>{post.readTime}</span>
                 </span>
                 <span className="hidden sm:flex px-3 py-1 rounded-full bg-white/10 text-slate-300 font-semibold text-[11px] items-center gap-1.5">
@@ -254,7 +254,7 @@ export default async function BlogPostDetailPage({ params }: PageProps) {
                 {post.title}
               </h1>
 
-              <p className="text-base sm:text-xl text-slate-300 font-normal leading-relaxed max-w-3xl">
+              <p className="text-base sm:text-xl text-slate-300 font-normal leading-relaxed max-w-5xl">
                 {post.excerpt}
               </p>
             </div>
@@ -275,8 +275,8 @@ export default async function BlogPostDetailPage({ params }: PageProps) {
                     <p className="font-black text-white text-sm sm:text-base leading-tight">
                       {post.author.name}
                     </p>
-                    <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-[#1E6DEB]/30 border border-[#1E6DEB]/50 text-[10px] font-black text-blue-200 uppercase tracking-wider">
-                      <ShieldCheck className="w-3 h-3 text-[#D4F85A]" />
+                    <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-[#022653]/30 border border-[#022653]/50 text-[10px] font-black text-blue-200 uppercase tracking-wider">
+                      <ShieldCheck className="w-3 h-3 text-[#FFD25E]" />
                       <span>CTH Lead Chef</span>
                     </span>
                   </div>
@@ -311,7 +311,7 @@ export default async function BlogPostDetailPage({ params }: PageProps) {
                 {relatedCourse && (
                   <Link
                     href={`/courses/${relatedCourse.slug}`}
-                    className="self-start sm:self-auto inline-flex items-center gap-1.5 bg-[#D4F85A] text-[#0A1118] px-3.5 py-1.5 rounded-full text-xs font-black shadow-lg hover:bg-white transition-colors shrink-0"
+                    className="self-start sm:self-auto inline-flex items-center gap-1.5 bg-[#FFD25E] text-[#00153D] px-3.5 py-1.5 rounded-full text-xs font-black shadow-lg hover:bg-white transition-colors shrink-0"
                   >
                     <span>Course: {relatedCourse.shortTitle}</span>
                     <ChevronRight className="w-3.5 h-3.5" />
@@ -330,8 +330,8 @@ export default async function BlogPostDetailPage({ params }: PageProps) {
               {/* Left Column (Main Article Body) */}
               <article className="lg:col-span-8 space-y-10">
                 {/* Key Takeaways Highlight Card */}
-                <div className="bg-gradient-to-br from-[#F0F6FE] via-white to-[#F8FAFC] rounded-3xl p-6 sm:p-8 border-2 border-[#1E6DEB]/20 shadow-sm space-y-4">
-                  <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#1E6DEB]">
+                <div className="bg-gradient-to-br from-[#EEF2F9] via-white to-[#FAF9FD] rounded-3xl p-6 sm:p-8 border-2 border-[#022653]/20 shadow-sm space-y-4">
+                  <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#022653]">
                     <Sparkles className="w-4 h-4" aria-hidden="true" />
                     <span>Executive Key Takeaways</span>
                   </div>
@@ -339,7 +339,7 @@ export default async function BlogPostDetailPage({ params }: PageProps) {
                   <ul className="space-y-3">
                     {post.keyTakeaways.map((takeaway, idx) => (
                       <li key={idx} className="flex items-start gap-3 text-sm text-slate-800 font-medium leading-relaxed">
-                        <CheckCircle2 className="w-5 h-5 text-[#1E6DEB] shrink-0 mt-0.5" aria-hidden="true" />
+                        <CheckCircle2 className="w-5 h-5 text-[#022653] shrink-0 mt-0.5" aria-hidden="true" />
                         <span>{takeaway}</span>
                       </li>
                     ))}
@@ -366,7 +366,7 @@ export default async function BlogPostDetailPage({ params }: PageProps) {
                           {section.heading}
                         </h2>
                         {section.subheading && (
-                          <p className="text-xs sm:text-sm font-bold uppercase tracking-wider text-[#1E6DEB]">
+                          <p className="text-xs sm:text-sm font-bold uppercase tracking-wider text-[#022653]">
                             {section.subheading}
                           </p>
                         )}
@@ -390,7 +390,7 @@ export default async function BlogPostDetailPage({ params }: PageProps) {
                               key={lIdx}
                               className="flex items-start gap-2.5 text-sm sm:text-base text-slate-700 font-medium leading-relaxed"
                             >
-                              <span className="w-2 h-2 rounded-full bg-[#1E6DEB] shrink-0 mt-2.5" />
+                              <span className="w-2 h-2 rounded-full bg-[#022653] shrink-0 mt-2.5" />
                               <span>{item}</span>
                             </li>
                           ))}
@@ -401,7 +401,7 @@ export default async function BlogPostDetailPage({ params }: PageProps) {
                       {section.table && (
                         <div className="my-6 overflow-x-auto rounded-2xl border border-slate-200 shadow-xs">
                           <table className="w-full text-left text-sm text-slate-700 border-collapse">
-                            <thead className="bg-[#0A1118] text-white uppercase text-xs font-black tracking-wider">
+                            <thead className="bg-[#00153D] text-white uppercase text-xs font-black tracking-wider">
                               <tr>
                                 {section.table.headers.map((h, hIdx) => (
                                   <th key={hIdx} className="py-3.5 px-4 sm:px-6">
@@ -435,11 +435,11 @@ export default async function BlogPostDetailPage({ params }: PageProps) {
 
                       {/* Quote Box */}
                       {section.quote && (
-                        <blockquote className="my-6 p-6 sm:p-7 rounded-2xl bg-gradient-to-r from-[#F0F6FE] to-white border-l-4 border-[#1E6DEB] shadow-xs">
+                        <blockquote className="my-6 p-6 sm:p-7 rounded-2xl bg-gradient-to-r from-[#EEF2F9] to-white border-l-4 border-[#022653] shadow-xs">
                           <p className="text-base sm:text-lg font-bold text-slate-900 italic leading-relaxed">
                             &ldquo;{section.quote}&rdquo;
                           </p>
-                          <footer className="mt-2 text-xs font-black text-[#1E6DEB] uppercase tracking-wider">
+                          <footer className="mt-2 text-xs font-black text-[#022653] uppercase tracking-wider">
                             — Chef Vernon Da Silva, Excellence Education Academy
                           </footer>
                         </blockquote>
@@ -450,19 +450,19 @@ export default async function BlogPostDetailPage({ params }: PageProps) {
                         <div
                           className={`my-6 p-6 rounded-2xl border flex items-start gap-4 ${
                             section.callout.type === "highlight"
-                              ? "bg-[#D4F85A]/15 border-[#D4F85A]/80 text-slate-900"
+                              ? "bg-[#FFD25E]/15 border-[#FFD25E]/80 text-slate-900"
                               : section.callout.type === "tip"
                               ? "bg-amber-50/70 border-amber-300 text-slate-900"
-                              : "bg-[#F0F6FE] border-[#1E6DEB]/30 text-slate-900"
+                              : "bg-[#EEF2F9] border-[#022653]/30 text-slate-900"
                           }`}
                         >
                           <div className="p-2 rounded-xl bg-white shadow-xs shrink-0 mt-0.5">
                             {section.callout.type === "highlight" ? (
-                              <Sparkles className="w-5 h-5 text-[#0A1118]" />
+                              <Sparkles className="w-5 h-5 text-[#00153D]" />
                             ) : section.callout.type === "tip" ? (
                               <Lightbulb className="w-5 h-5 text-amber-600" />
                             ) : (
-                              <Info className="w-5 h-5 text-[#1E6DEB]" />
+                              <Info className="w-5 h-5 text-[#022653]" />
                             )}
                           </div>
                           <div className="space-y-1">
@@ -508,7 +508,7 @@ export default async function BlogPostDetailPage({ params }: PageProps) {
                     />
                   </div>
                   <div className="space-y-2 text-center sm:text-left">
-                    <span className="inline-block text-[11px] font-black uppercase tracking-wider text-[#1E6DEB] bg-[#F0F6FE] px-2.5 py-0.5 rounded-md">
+                    <span className="inline-block text-[11px] font-black uppercase tracking-wider text-[#022653] bg-[#EEF2F9] px-2.5 py-0.5 rounded-md">
                       Article Author &amp; Mentor
                     </span>
                     <h3 className="text-lg font-black text-slate-950">{post.author.name}</h3>
@@ -522,7 +522,7 @@ export default async function BlogPostDetailPage({ params }: PageProps) {
                 {/* Frequently Asked Questions Section */}
                 {post.faqs.length > 0 && (
                   <div className="pt-8 border-t border-slate-200 space-y-6">
-                    <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#1E6DEB]">
+                    <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#022653]">
                       <HelpCircle className="w-4 h-4" />
                       <span>Frequently Asked Questions</span>
                     </div>
@@ -538,7 +538,7 @@ export default async function BlogPostDetailPage({ params }: PageProps) {
                           className="bg-white rounded-2xl p-6 border border-slate-200/90 shadow-xs space-y-2"
                         >
                           <h4 className="text-base font-black text-slate-900 flex items-start gap-2.5">
-                            <span className="text-[#1E6DEB] font-black">Q{idx + 1}.</span>
+                            <span className="text-[#022653] font-black">Q{idx + 1}.</span>
                             <span>{faq.question}</span>
                           </h4>
                           <p className="text-sm text-slate-600 pl-6 leading-relaxed font-normal">
@@ -555,13 +555,13 @@ export default async function BlogPostDetailPage({ params }: PageProps) {
                   {prevPost ? (
                     <Link
                       href={`/blogs/${prevPost.slug}`}
-                      className="group p-5 rounded-2xl border border-slate-200 hover:border-[#1E6DEB] hover:shadow-md transition-all flex flex-col justify-between space-y-2 bg-white"
+                      className="group p-5 rounded-2xl border border-slate-200 hover:border-[#022653] hover:shadow-md transition-all flex flex-col justify-between space-y-2 bg-white"
                     >
-                      <div className="flex items-center gap-1.5 text-xs font-bold text-slate-400 group-hover:text-[#1E6DEB] transition-colors">
+                      <div className="flex items-center gap-1.5 text-xs font-bold text-slate-400 group-hover:text-[#022653] transition-colors">
                         <ChevronLeft className="w-4 h-4" />
                         <span>Previous Article</span>
                       </div>
-                      <p className="text-sm font-black text-slate-900 group-hover:text-[#1E6DEB] transition-colors line-clamp-2">
+                      <p className="text-sm font-black text-slate-900 group-hover:text-[#022653] transition-colors line-clamp-2">
                         {prevPost.title}
                       </p>
                     </Link>
@@ -570,13 +570,13 @@ export default async function BlogPostDetailPage({ params }: PageProps) {
                   {nextPost ? (
                     <Link
                       href={`/blogs/${nextPost.slug}`}
-                      className="group p-5 rounded-2xl border border-slate-200 hover:border-[#1E6DEB] hover:shadow-md transition-all flex flex-col justify-between space-y-2 text-right bg-white"
+                      className="group p-5 rounded-2xl border border-slate-200 hover:border-[#022653] hover:shadow-md transition-all flex flex-col justify-between space-y-2 text-right bg-white"
                     >
-                      <div className="flex items-center justify-end gap-1.5 text-xs font-bold text-slate-400 group-hover:text-[#1E6DEB] transition-colors">
+                      <div className="flex items-center justify-end gap-1.5 text-xs font-bold text-slate-400 group-hover:text-[#022653] transition-colors">
                         <span>Next Article</span>
                         <ChevronRight className="w-4 h-4" />
                       </div>
-                      <p className="text-sm font-black text-slate-900 group-hover:text-[#1E6DEB] transition-colors line-clamp-2">
+                      <p className="text-sm font-black text-slate-900 group-hover:text-[#022653] transition-colors line-clamp-2">
                         {nextPost.title}
                       </p>
                     </Link>
@@ -592,9 +592,9 @@ export default async function BlogPostDetailPage({ params }: PageProps) {
 
                   {/* Related Course Card */}
                   {relatedCourse && (
-                    <div className="bg-gradient-to-br from-[#0A1118] via-[#101C2B] to-[#1E6DEB] rounded-3xl p-6 text-white space-y-4 shadow-lg border border-slate-800">
+                    <div className="bg-gradient-to-br from-[#00153D] via-[#10305D] to-[#022653] rounded-3xl p-6 text-white space-y-4 shadow-lg border border-slate-800">
                       <div className="flex items-center justify-between">
-                        <span className="text-[11px] font-black uppercase tracking-wider text-[#D4F85A] bg-[#D4F85A]/15 px-2.5 py-1 rounded-full border border-[#D4F85A]/30">
+                        <span className="text-[11px] font-black uppercase tracking-wider text-[#FFD25E] bg-[#FFD25E]/15 px-2.5 py-1 rounded-full border border-[#FFD25E]/30">
                           {relatedCourse.level}
                         </span>
                         <span className="text-xs text-slate-300 font-semibold">
@@ -618,7 +618,7 @@ export default async function BlogPostDetailPage({ params }: PageProps) {
                       <div className="space-y-2 pt-2 border-t border-white/10">
                         <Link
                           href={`/enroll?course=${relatedCourse.id}`}
-                          className="w-full inline-flex items-center justify-center gap-2 bg-[#D4F85A] text-[#0A1118] hover:bg-white font-black text-xs py-3 px-4 rounded-full shadow-sm transition-all"
+                          className="w-full inline-flex items-center justify-center gap-2 bg-[#FFD25E] text-[#00153D] hover:bg-white font-black text-xs py-3 px-4 rounded-full shadow-sm transition-all"
                         >
                           <span>Apply for This Course</span>
                           <AnimatedArrow size={12} />
@@ -637,7 +637,7 @@ export default async function BlogPostDetailPage({ params }: PageProps) {
                   {/* Campus Visit & Career Counseling Card */}
                   <div className="bg-slate-50 rounded-3xl p-6 border border-slate-200/90 space-y-4">
                     <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-slate-900">
-                      <Phone className="w-4 h-4 text-[#1E6DEB]" />
+                      <Phone className="w-4 h-4 text-[#022653]" />
                       <span>Culinary Career Advice</span>
                     </div>
 
@@ -648,7 +648,7 @@ export default async function BlogPostDetailPage({ params }: PageProps) {
                     <div className="space-y-2 pt-1">
                       <a
                         href="tel:+919607622999"
-                        className="w-full flex items-center justify-center gap-2 bg-[#1E6DEB] hover:bg-[#175CD3] text-white text-xs font-black py-3 px-4 rounded-full shadow-xs transition-colors"
+                        className="w-full flex items-center justify-center gap-2 bg-[#022653] hover:bg-[#001B3F] text-white text-xs font-black py-3 px-4 rounded-full shadow-xs transition-colors"
                       >
                         <Phone className="w-3.5 h-3.5" />
                         <span>Call +91 96076 22999</span>
@@ -666,7 +666,7 @@ export default async function BlogPostDetailPage({ params }: PageProps) {
                     </div>
 
                     <div className="flex items-center gap-2 text-[11px] text-slate-500 pt-2 border-t border-slate-200">
-                      <MapPin className="w-3.5 h-3.5 text-[#1E6DEB] shrink-0" />
+                      <MapPin className="w-3.5 h-3.5 text-[#022653] shrink-0" />
                       <span>Alto Porvorim, Goa, India</span>
                     </div>
                   </div>
@@ -677,14 +677,14 @@ export default async function BlogPostDetailPage({ params }: PageProps) {
         </section>
 
         {/* 3. Related Other Articles Section */}
-        <section className="py-16 sm:py-24 bg-slate-50 border-t border-slate-200">
+        <section className="py-10 sm:py-14 bg-slate-50 border-t border-slate-200">
           <div className="max-w-7xl mx-auto px-4 sm:px-8 space-y-10">
             <ScrollReveal
               variant="fade-up"
               className="flex flex-col sm:flex-row sm:items-end justify-between gap-4"
             >
               <div>
-                <span className="text-xs font-black uppercase tracking-widest text-[#1E6DEB]">
+                <span className="text-xs font-black uppercase tracking-widest text-[#022653]">
                   MORE INSIGHTS &amp; GUIDES
                 </span>
                 <h2 className="text-2xl sm:text-4xl font-black text-slate-950 tracking-tight mt-1">
@@ -694,7 +694,7 @@ export default async function BlogPostDetailPage({ params }: PageProps) {
 
               <Link
                 href="/blogs"
-                className="inline-flex items-center gap-1.5 text-sm font-black text-[#1E6DEB] hover:text-[#175CD3] transition-colors"
+                className="inline-flex items-center gap-1.5 text-sm font-black text-[#022653] hover:text-[#001B3F] transition-colors"
               >
                 <span>View All 10 Articles</span>
                 <AnimatedArrow size={14} />
@@ -705,7 +705,7 @@ export default async function BlogPostDetailPage({ params }: PageProps) {
               {relatedPosts.map((rel) => (
                 <StaggerItem
                   key={rel.id}
-                  className="bg-white rounded-3xl overflow-hidden border border-slate-200/90 shadow-xs hover:shadow-lg hover:border-[#1E6DEB]/50 transition-all duration-300 flex flex-col justify-between group"
+                  className="bg-white rounded-3xl overflow-hidden border border-slate-200/90 shadow-xs hover:shadow-lg hover:border-[#022653]/50 transition-all duration-300 flex flex-col justify-between group"
                 >
                   <Link href={`/blogs/${rel.slug}`} className="block">
                     <div className="relative w-full aspect-[16/10] bg-slate-100 overflow-hidden">
@@ -716,7 +716,7 @@ export default async function BlogPostDetailPage({ params }: PageProps) {
                         className="object-cover group-hover:scale-105 transition-transform duration-500"
                         sizes="(max-width: 768px) 100vw, 33vw"
                       />
-                      <div className="absolute top-3 left-3 bg-[#D4F85A] text-[#0A1118] px-3 py-0.5 rounded-full text-[11px] font-black shadow-sm">
+                      <div className="absolute top-3 left-3 bg-[#FFD25E] text-[#00153D] px-3 py-0.5 rounded-full text-[11px] font-black shadow-sm">
                         {rel.category}
                       </div>
                     </div>
@@ -728,7 +728,7 @@ export default async function BlogPostDetailPage({ params }: PageProps) {
                         <span>{rel.readTime}</span>
                       </div>
 
-                      <h3 className="text-lg font-black text-slate-950 tracking-tight group-hover:text-[#1E6DEB] transition-colors leading-snug line-clamp-2">
+                      <h3 className="text-lg font-black text-slate-950 tracking-tight group-hover:text-[#022653] transition-colors leading-snug line-clamp-2">
                         {rel.title}
                       </h3>
                       <p className="text-xs sm:text-sm text-slate-600 line-clamp-2 leading-relaxed">
@@ -737,14 +737,14 @@ export default async function BlogPostDetailPage({ params }: PageProps) {
                     </div>
                   </Link>
 
-                  <div className="p-6 pt-0 border-t border-slate-100 mt-2 flex items-center justify-between text-xs font-black text-[#1E6DEB]">
+                  <div className="p-6 pt-0 border-t border-slate-100 mt-2 flex items-center justify-between text-xs font-black text-[#022653]">
                     <Link href={`/blogs/${rel.slug}`} className="hover:underline">
                       <span>Read {rel.category} Guide</span>
                     </Link>
                     <Link
                       href={`/blogs/${rel.slug}`}
                       aria-label={`Read ${rel.title}`}
-                      className="w-7 h-7 rounded-full bg-[#F0F6FE] flex items-center justify-center group-hover:bg-[#D4F85A] group-hover:text-[#0A1118] transition-colors"
+                      className="w-7 h-7 rounded-full bg-[#EEF2F9] flex items-center justify-center group-hover:bg-[#FFD25E] group-hover:text-[#00153D] transition-colors"
                     >
                       <AnimatedArrow size={12} />
                     </Link>

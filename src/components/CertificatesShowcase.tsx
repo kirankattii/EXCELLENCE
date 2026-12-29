@@ -221,21 +221,21 @@ export default function CertificatesShowcase({
     <section
       id="certificates"
       aria-labelledby={titleId}
-      className="py-20 sm:py-28 bg-white border-b border-slate-200/80 relative overflow-hidden"
+      className="py-10 sm:py-14 bg-white border-b border-slate-200/80 relative overflow-hidden"
     >
       {/* Subtle Background Accent */}
       <div
-        className="absolute top-0 left-1/2 -translate-x-1/2 w-[720px] h-[320px] bg-[#1E6DEB]/[0.04] rounded-full blur-3xl pointer-events-none"
+        className="absolute top-0 left-1/2 -translate-x-1/2 w-[720px] h-[320px] bg-[#022653]/[0.04] rounded-full blur-3xl pointer-events-none"
         aria-hidden="true"
       />
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-8 relative z-10 space-y-12 sm:space-y-14">
+      <div className="max-w-7xl mx-auto px-4 sm:px-8 relative z-10 space-y-7 sm:space-y-9">
         {/* Section Header */}
         <ScrollReveal
           variant="fade-up"
-          className="max-w-3xl mx-auto text-center space-y-4"
+          className="max-w-5xl mx-auto text-center space-y-4"
         >
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#F0F6FE] border border-[#1E6DEB]/20 text-xs font-black text-[#1E6DEB] shadow-xs">
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#EEF2F9] border border-[#022653]/20 text-xs font-black text-[#022653] shadow-xs">
             <Award className="w-3.5 h-3.5" aria-hidden="true" />
             <span>OFFICIAL UK DIPLOMAS AWARDED</span>
           </div>
@@ -245,10 +245,10 @@ export default function CertificatesShowcase({
             className="text-3xl sm:text-5xl font-black tracking-tight text-slate-950"
           >
             Real CTH (UK) Diplomas.{" "}
-            <span className="text-[#1E6DEB]">Verified Globally.</span>
+            <span className="text-[#022653]">Verified Globally.</span>
           </h2>
 
-          <p className="text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl mx-auto font-normal">
+          <p className="text-base sm:text-lg text-slate-600 leading-relaxed max-w-4xl mx-auto font-normal">
             Every graduate from our Goa campus receives an authentic,
             Ofqual-regulated diploma issued directly by the Confederation of
             Tourism &amp; Hospitality (UK) with AuthentiQual QR verification.
@@ -284,7 +284,7 @@ export default function CertificatesShowcase({
                       onClick={() => setActiveFilter(tab.value)}
                       className={`inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs font-bold transition-all ${
                         isActive
-                          ? "bg-[#1E6DEB] text-white shadow-[0_6px_18px_rgba(30,109,235,0.28)]"
+                          ? "bg-[#022653] text-white shadow-[0_6px_18px_rgba(2,38,83,0.28)]"
                           : "bg-slate-100 text-slate-700 hover:bg-slate-200/80"
                       }`}
                     >
@@ -309,13 +309,13 @@ export default function CertificatesShowcase({
               {filteredCertificates.map((cert, index) => (
                 <article
                   key={cert.id}
-                  className="group bg-[#F8FAFC] rounded-[28px] p-3.5 border border-slate-200/90 card-shadow card-hover hover:border-[#1E6DEB]/35 transition-all duration-300 flex flex-col justify-between gap-4"
+                  className="group bg-[#FAF9FD] rounded-[28px] p-3.5 border border-slate-200/90 card-shadow card-hover hover:border-[#022653]/35 transition-all duration-300 flex flex-col justify-between gap-4"
                 >
                   {/* Uncropped A4 Diploma Preview */}
                   <button
                     type="button"
                     onClick={() => setLightbox({ kind: "certificate", index })}
-                    className="relative w-full aspect-[1/1.414] rounded-[20px] overflow-hidden bg-white border border-slate-200/80 shadow-xs text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1E6DEB]"
+                    className="relative w-full aspect-[1/1.414] rounded-[20px] overflow-hidden bg-white border border-slate-200/80 shadow-xs text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#022653]"
                     aria-label={`Inspect ${cert.qualification} awarded to ${cert.studentName}`}
                   >
                     <Image
@@ -327,10 +327,10 @@ export default function CertificatesShowcase({
                     />
 
                     {/* Hover Overlay Pill */}
-                    <div className="absolute inset-0 bg-[#0A1118]/0 group-hover:bg-[#0A1118]/20 transition-colors duration-300 flex items-center justify-center">
+                    <div className="absolute inset-0 bg-[#00153D]/0 group-hover:bg-[#00153D]/20 transition-colors duration-300 flex items-center justify-center">
                       <span className="opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 translate-y-2 group-hover:translate-y-0 transition-all duration-200 inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-white text-slate-950 text-xs font-black shadow-lg">
                         <Expand
-                          className="w-3.5 h-3.5 text-[#1E6DEB]"
+                          className="w-3.5 h-3.5 text-[#022653]"
                           aria-hidden="true"
                         />
                         <span>Inspect Diploma</span>
@@ -352,7 +352,7 @@ export default function CertificatesShowcase({
                     <div className="pt-2.5 border-t border-slate-200/80 flex items-center justify-between text-[11px] font-semibold text-slate-500">
                       <span className="inline-flex items-center gap-1">
                         <Calendar
-                          className="w-3 h-3 text-[#1E6DEB]"
+                          className="w-3 h-3 text-[#022653]"
                           aria-hidden="true"
                         />
                         {cert.awardedDate}
@@ -378,12 +378,12 @@ export default function CertificatesShowcase({
         ref={dialogRef}
         closedby="any"
         aria-labelledby={dialogTitleId}
-        className="gallery-lightbox m-auto w-[min(94vw,1060px)] max-h-[92vh] rounded-[28px] bg-[#0A1118] text-white border border-white/15 shadow-2xl p-0 overflow-hidden"
+        className="gallery-lightbox m-auto w-[min(94vw,1060px)] max-h-[92vh] rounded-[28px] bg-[#00153D] text-white border border-white/15 shadow-2xl p-0 overflow-hidden"
       >
         {lightbox && activeCertificate && (
           <div className="grid grid-cols-1 lg:grid-cols-12 max-h-[92vh]">
             {/* Left: Certificate Image Stage */}
-            <div className="lg:col-span-7 relative bg-[#061122] flex items-center justify-center p-4 sm:p-6 min-h-[340px] sm:min-h-[480px] lg:min-h-[620px]">
+            <div className="lg:col-span-7 relative bg-[#00122E] flex items-center justify-center p-4 sm:p-6 min-h-[340px] sm:min-h-[480px] lg:min-h-[620px]">
               <Image
                 src={activeCertificate.src}
                 alt={activeCertificate.alt}
@@ -399,7 +399,7 @@ export default function CertificatesShowcase({
                       type="button"
                       onClick={() => stepLightbox(-1)}
                       aria-label="Previous certificate"
-                      className="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-[#0A1118]/80 hover:bg-[#1E6DEB] text-white border border-white/20 flex items-center justify-center backdrop-blur-md transition-colors"
+                      className="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-[#00153D]/80 hover:bg-[#022653] text-white border border-white/20 flex items-center justify-center backdrop-blur-md transition-colors"
                     >
                       <ChevronLeft className="w-5 h-5" aria-hidden="true" />
                     </button>
@@ -407,7 +407,7 @@ export default function CertificatesShowcase({
                       type="button"
                       onClick={() => stepLightbox(1)}
                       aria-label="Next certificate"
-                      className="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-[#0A1118]/80 hover:bg-[#1E6DEB] text-white border border-white/20 flex items-center justify-center backdrop-blur-md transition-colors"
+                      className="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-[#00153D]/80 hover:bg-[#022653] text-white border border-white/20 flex items-center justify-center backdrop-blur-md transition-colors"
                     >
                       <ChevronRight className="w-5 h-5" aria-hidden="true" />
                     </button>
@@ -416,10 +416,10 @@ export default function CertificatesShowcase({
             </div>
 
             {/* Right: Verification Details Panel */}
-            <div className="lg:col-span-5 p-6 sm:p-8 flex flex-col justify-between gap-6 overflow-y-auto bg-[#0A1118]">
+            <div className="lg:col-span-5 p-6 sm:p-8 flex flex-col justify-between gap-6 overflow-y-auto bg-[#00153D]">
               <div className="space-y-5">
                 <div className="flex items-start justify-between gap-4">
-                  <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#D4F85A]/15 border border-[#D4F85A]/30 text-[11px] font-black text-[#D4F85A]">
+                  <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#FFD25E]/15 border border-[#FFD25E]/30 text-[11px] font-black text-[#FFD25E]">
                     <ShieldCheck className="w-3.5 h-3.5" aria-hidden="true" />
                     <span>Ofqual Regulated • UK</span>
                   </div>
@@ -437,7 +437,7 @@ export default function CertificatesShowcase({
 
                 <div className="space-y-4">
                   <div>
-                    <p className="text-xs font-bold text-[#D4F85A] uppercase tracking-wider">
+                    <p className="text-xs font-bold text-[#FFD25E] uppercase tracking-wider">
                       {activeCertificate.categoryLabel}
                     </p>
                     <h2
@@ -458,7 +458,7 @@ export default function CertificatesShowcase({
                       </dt>
                       <dd className="text-white font-bold mt-0.5 inline-flex items-center gap-1">
                         <Hash
-                          className="w-3 h-3 text-[#D4F85A]"
+                          className="w-3 h-3 text-[#FFD25E]"
                           aria-hidden="true"
                         />
                         {activeCertificate.certificateNumber}
@@ -490,9 +490,9 @@ export default function CertificatesShowcase({
                     </div>
                   </dl>
 
-                  <div className="flex items-start gap-2.5 text-xs text-slate-300 bg-[#1E6DEB]/15 border border-[#1E6DEB]/30 rounded-xl p-3.5">
+                  <div className="flex items-start gap-2.5 text-xs text-slate-300 bg-[#022653]/15 border border-[#022653]/30 rounded-xl p-3.5">
                     <QrCode
-                      className="w-4 h-4 text-[#D4F85A] shrink-0 mt-0.5"
+                      className="w-4 h-4 text-[#FFD25E] shrink-0 mt-0.5"
                       aria-hidden="true"
                     />
                     <span>
@@ -514,14 +514,14 @@ export default function CertificatesShowcase({
                       : "/courses"
                   }
                   onClick={closeLightbox}
-                  className="group inline-flex items-center gap-2 bg-[#D4F85A] hover:bg-[#cbf544] text-[#0A1118] font-black text-xs sm:text-sm px-5 py-2.5 rounded-full transition-colors"
+                  className="group inline-flex items-center gap-2 bg-[#FFD25E] hover:bg-[#EDC14F] text-[#00153D] font-black text-xs sm:text-sm px-5 py-2.5 rounded-full transition-colors"
                 >
                   <span>
                     {activeCertificate
                       ? "Explore This Program"
                       : "Explore All Programs"}
                   </span>
-                  <AnimatedArrow size={14} className="text-[#0A1118]" />
+                  <AnimatedArrow size={14} className="text-[#00153D]" />
                 </Link>
 
                 {lightbox.kind === "certificate" && (

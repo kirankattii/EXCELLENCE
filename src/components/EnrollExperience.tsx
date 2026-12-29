@@ -359,7 +359,7 @@ function EnrollForm({
   };
 
   return (
-    <section className="pt-5 pb-12 sm:pt-12 sm:pb-20 bg-[#F8FAFC] border-b border-slate-200/80">
+    <section className="pt-5 pb-12 sm:pt-12 sm:pb-20 bg-[#FAF9FD] border-b border-slate-200/80">
       {/* Single polite live region for field validation feedback */}
       <div aria-live="polite" className="visually-hidden">
         {liveAnnouncement}
@@ -374,15 +374,15 @@ function EnrollForm({
                 aria-current={!step1Done ? "step" : undefined}
                 className={`flex flex-col sm:flex-row items-center justify-center sm:justify-start text-center sm:text-left gap-1.5 sm:gap-2.5 px-2 sm:px-3.5 py-2 sm:py-2.5 rounded-2xl border text-[11px] sm:text-xs font-bold transition-colors ${
                   step1Done
-                    ? "bg-[#F0F6FE] border-[#1E6DEB]/30 text-[#1E6DEB]"
+                    ? "bg-[#EEF2F9] border-[#022653]/30 text-[#022653]"
                     : "bg-white border-slate-200 text-slate-900 shadow-xs"
                 }`}
               >
                 <span
                   className={`w-6 h-6 rounded-full flex items-center justify-center text-[11px] font-black shrink-0 ${
                     step1Done
-                      ? "bg-[#1E6DEB] text-white"
-                      : "bg-[#D4F85A] text-[#0A1118]"
+                      ? "bg-[#022653] text-white"
+                      : "bg-[#FFD25E] text-[#00153D]"
                   }`}
                 >
                   {step1Done ? (
@@ -399,18 +399,18 @@ function EnrollForm({
                 aria-current={step1Done && !step2Done ? "step" : undefined}
                 className={`flex flex-col sm:flex-row items-center justify-center sm:justify-start text-center sm:text-left gap-1.5 sm:gap-2.5 px-2 sm:px-3.5 py-2 sm:py-2.5 rounded-2xl border text-[11px] sm:text-xs font-bold transition-colors ${
                   step2Done
-                    ? "bg-[#F0F6FE] border-[#1E6DEB]/30 text-[#1E6DEB]"
+                    ? "bg-[#EEF2F9] border-[#022653]/30 text-[#022653]"
                     : step1Done
-                      ? "bg-white border-[#1E6DEB]/40 text-slate-950 shadow-xs"
+                      ? "bg-white border-[#022653]/40 text-slate-950 shadow-xs"
                       : "bg-white/70 border-slate-200 text-slate-500"
                 }`}
               >
                 <span
                   className={`w-6 h-6 rounded-full flex items-center justify-center text-[11px] font-black shrink-0 ${
                     step2Done
-                      ? "bg-[#1E6DEB] text-white"
+                      ? "bg-[#022653] text-white"
                       : step1Done
-                        ? "bg-[#D4F85A] text-[#0A1118]"
+                        ? "bg-[#FFD25E] text-[#00153D]"
                         : "bg-slate-100 text-slate-500"
                   }`}
                 >
@@ -428,14 +428,14 @@ function EnrollForm({
                 aria-current={step1Done && step2Done ? "step" : undefined}
                 className={`flex flex-col sm:flex-row items-center justify-center sm:justify-start text-center sm:text-left gap-1.5 sm:gap-2.5 px-2 sm:px-3.5 py-2 sm:py-2.5 rounded-2xl border text-[11px] sm:text-xs font-bold transition-colors ${
                   step1Done && step2Done
-                    ? "bg-white border-[#1E6DEB]/40 text-slate-950 shadow-xs"
+                    ? "bg-white border-[#022653]/40 text-slate-950 shadow-xs"
                     : "bg-white/70 border-slate-200 text-slate-500"
                 }`}
               >
                 <span
                   className={`w-6 h-6 rounded-full flex items-center justify-center text-[11px] font-black shrink-0 ${
                     step1Done && step2Done
-                      ? "bg-[#D4F85A] text-[#0A1118]"
+                      ? "bg-[#FFD25E] text-[#00153D]"
                       : "bg-slate-100 text-slate-500"
                   }`}
                 >
@@ -462,7 +462,7 @@ function EnrollForm({
             </div>
             <div className="min-w-0 flex-1">
               <div className="flex items-center gap-1.5">
-                <span className="inline-block bg-[#D4F85A] text-[#0A1118] text-[9px] font-black uppercase tracking-wider px-2 py-0.5 rounded-full">
+                <span className="inline-block bg-[#FFD25E] text-[#00153D] text-[9px] font-black uppercase tracking-wider px-2 py-0.5 rounded-full">
                   {selectedCourse.level}
                 </span>
                 <span className="text-[10px] font-bold text-slate-500 truncate">
@@ -475,7 +475,7 @@ function EnrollForm({
             </div>
             <a
               href="#program-preview"
-              className="shrink-0 text-[11px] font-bold text-[#1E6DEB] hover:underline px-2 py-1"
+              className="shrink-0 text-[11px] font-bold text-[#022653] hover:underline px-2 py-1"
             >
               Details
             </a>
@@ -485,19 +485,19 @@ function EnrollForm({
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-start">
           {/* Left Column: Enrollment Application Form */}
           <div className="lg:col-span-7">
-            <div className="bg-white rounded-3xl sm:rounded-[32px] p-4 sm:p-10 border border-slate-200/90 shadow-[0_8px_36px_rgba(10,17,24,0.05)]">
+            <div className="bg-white rounded-3xl sm:rounded-[32px] p-4 sm:p-10 border border-slate-200/90 shadow-[0_8px_36px_rgba(0,21,61,0.05)]">
               {submittedData ? (
                 <div
                   role="status"
                   aria-live="polite"
                   className="py-4 text-center space-y-6"
                 >
-                  <div className="w-16 h-16 rounded-full bg-[#D4F85A] text-[#0A1118] flex items-center justify-center mx-auto shadow-md">
+                  <div className="w-16 h-16 rounded-full bg-[#FFD25E] text-[#00153D] flex items-center justify-center mx-auto shadow-md">
                     <CheckCircle2 className="w-8 h-8" aria-hidden="true" />
                   </div>
 
                   <div className="space-y-2">
-                    <span className="inline-block bg-[#F0F6FE] text-[#1E6DEB] border border-[#1E6DEB]/20 text-[11px] font-black uppercase tracking-widest px-3.5 py-1 rounded-full">
+                    <span className="inline-block bg-[#EEF2F9] text-[#022653] border border-[#022653]/20 text-[11px] font-black uppercase tracking-widest px-3.5 py-1 rounded-full">
                       Ref: {submittedData.referenceId}
                     </span>
                     <h2 className="text-2xl sm:text-3xl font-black text-slate-950 tracking-tight">
@@ -516,7 +516,7 @@ function EnrollForm({
                     </p>
                   </div>
 
-                  <div className="bg-[#F8FAFC] rounded-2xl p-4 sm:p-5 border border-slate-200/80 text-left max-w-md mx-auto space-y-2 text-xs">
+                  <div className="bg-[#FAF9FD] rounded-2xl p-4 sm:p-5 border border-slate-200/80 text-left max-w-md mx-auto space-y-2 text-xs">
                     <div className="flex justify-between gap-4">
                       <span className="text-slate-500 font-semibold">
                         Program
@@ -542,7 +542,7 @@ function EnrollForm({
                       )}`}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-[#D4F85A] hover:bg-[#c7f445] text-[#0A1118] font-black text-xs px-6 py-3.5 rounded-full shadow-md transition-colors"
+                      className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-[#FFD25E] hover:bg-[#EDC14F] text-[#00153D] font-black text-xs px-6 py-3.5 rounded-full shadow-md transition-colors"
                     >
                       <MessageCircle className="w-4 h-4" aria-hidden="true" />
                       <span>Fast-Track on WhatsApp</span>
@@ -551,7 +551,7 @@ function EnrollForm({
                     <button
                       type="button"
                       onClick={resetForAnother}
-                      className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-slate-950 hover:bg-[#1E6DEB] text-white font-black text-xs px-6 py-3.5 rounded-full transition-colors cursor-pointer"
+                      className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-slate-950 hover:bg-[#022653] text-white font-black text-xs px-6 py-3.5 rounded-full transition-colors cursor-pointer"
                     >
                       <span>Apply for Another Program</span>
                     </button>
@@ -579,7 +579,7 @@ function EnrollForm({
                         required. Takes under 60 seconds.
                       </p>
                     </div>
-                    <span className="inline-flex items-center gap-1.5 text-[11px] font-black text-[#1E6DEB] bg-[#F0F6FE] border border-[#1E6DEB]/20 px-3 py-1 rounded-full self-start shrink-0">
+                    <span className="inline-flex items-center gap-1.5 text-[11px] font-black text-[#022653] bg-[#EEF2F9] border border-[#022653]/20 px-3 py-1 rounded-full self-start shrink-0">
                       <ShieldCheck className="w-3.5 h-3.5" aria-hidden="true" />
                       <span>No Application Fee</span>
                     </span>
@@ -600,7 +600,7 @@ function EnrollForm({
 
                   {/* Step 1: Program Dropdown Selection */}
                   <fieldset className="space-y-3">
-                    <legend className="text-xs font-black uppercase tracking-widest text-[#1E6DEB] mb-1">
+                    <legend className="text-xs font-black uppercase tracking-widest text-[#022653] mb-1">
                       1. Program Selection
                     </legend>
 
@@ -617,7 +617,7 @@ function EnrollForm({
                         </label>
 
                         {wasAutoSelected && selectedCourse && (
-                          <span className="inline-flex items-center gap-1 bg-[#D4F85A] text-[#0A1118] text-[10px] font-black px-2.5 py-0.5 rounded-full">
+                          <span className="inline-flex items-center gap-1 bg-[#FFD25E] text-[#00153D] text-[10px] font-black px-2.5 py-0.5 rounded-full">
                             <Sparkles className="w-3 h-3" aria-hidden="true" />
                             <span>Pre-selected for you</span>
                           </span>
@@ -642,7 +642,7 @@ function EnrollForm({
                             setSelectedCourseId(e.target.value);
                             setWasAutoSelected(false);
                           }}
-                          className="enroll-select appearance-none w-full bg-slate-50 hover:bg-white text-slate-950 font-semibold text-xs sm:text-sm px-3.5 sm:px-4 pr-10 sm:pr-11 py-2 sm:py-3.5 rounded-xl sm:rounded-2xl border border-slate-200 focus:border-[#1E6DEB] focus:ring-2 focus:ring-[#1E6DEB]/15 focus:bg-white focus:outline-none transition-all min-h-[40px] sm:min-h-[50px] cursor-pointer truncate"
+                          className="enroll-select appearance-none w-full bg-slate-50 hover:bg-white text-slate-950 font-semibold text-xs sm:text-sm px-3.5 sm:px-4 pr-10 sm:pr-11 py-2 sm:py-3.5 rounded-xl sm:rounded-2xl border border-slate-200 focus:border-[#022653] focus:ring-2 focus:ring-[#022653]/15 focus:bg-white focus:outline-none transition-all min-h-[40px] sm:min-h-[50px] cursor-pointer truncate"
                         >
                           <option value="" disabled>
                             Choose a CTH-UK hospitality course...
@@ -693,7 +693,7 @@ function EnrollForm({
 
                   {/* Step 2: Applicant Details */}
                   <fieldset className="space-y-3 sm:space-y-4">
-                    <legend className="text-xs font-black uppercase tracking-widest text-[#1E6DEB] mb-1">
+                    <legend className="text-xs font-black uppercase tracking-widest text-[#022653] mb-1">
                       2. Applicant Details
                     </legend>
 
@@ -719,7 +719,7 @@ function EnrollForm({
                         onChange={(e) => setFullName(e.target.value)}
                         data-error={nameErrorId}
                         placeholder="e.g. Rohan Naik"
-                        className="w-full bg-slate-50 text-slate-950 text-sm px-3.5 sm:px-4 py-2 sm:py-3 rounded-xl sm:rounded-2xl border border-slate-200 focus:border-[#1E6DEB] focus:ring-2 focus:ring-[#1E6DEB]/15 focus:bg-white focus:outline-none transition-all placeholder:text-slate-400 min-h-[40px] sm:min-h-[48px]"
+                        className="w-full bg-slate-50 text-slate-950 text-sm px-3.5 sm:px-4 py-2 sm:py-3 rounded-xl sm:rounded-2xl border border-slate-200 focus:border-[#022653] focus:ring-2 focus:ring-[#022653]/15 focus:bg-white focus:outline-none transition-all placeholder:text-slate-400 min-h-[40px] sm:min-h-[48px]"
                       />
                       <div
                         id={nameErrorId}
@@ -767,7 +767,7 @@ function EnrollForm({
                           aria-describedby={emailHintId}
                           data-error={emailErrorId}
                           placeholder="you@example.com"
-                          className="w-full bg-slate-50 text-slate-950 text-sm px-3.5 sm:px-4 py-2 sm:py-3 rounded-xl sm:rounded-2xl border border-slate-200 focus:border-[#1E6DEB] focus:ring-2 focus:ring-[#1E6DEB]/15 focus:bg-white focus:outline-none transition-all placeholder:text-slate-400 min-h-[40px] sm:min-h-[48px]"
+                          className="w-full bg-slate-50 text-slate-950 text-sm px-3.5 sm:px-4 py-2 sm:py-3 rounded-xl sm:rounded-2xl border border-slate-200 focus:border-[#022653] focus:ring-2 focus:ring-[#022653]/15 focus:bg-white focus:outline-none transition-all placeholder:text-slate-400 min-h-[40px] sm:min-h-[48px]"
                         />
                         <div
                           id={emailErrorId}
@@ -814,7 +814,7 @@ function EnrollForm({
                           aria-describedby={phoneHintId}
                           data-error={phoneErrorId}
                           placeholder="+91 98765 43210"
-                          className="w-full bg-slate-50 text-slate-950 text-sm px-3.5 sm:px-4 py-2 sm:py-3 rounded-xl sm:rounded-2xl border border-slate-200 focus:border-[#1E6DEB] focus:ring-2 focus:ring-[#1E6DEB]/15 focus:bg-white focus:outline-none transition-all placeholder:text-slate-400 min-h-[40px] sm:min-h-[48px]"
+                          className="w-full bg-slate-50 text-slate-950 text-sm px-3.5 sm:px-4 py-2 sm:py-3 rounded-xl sm:rounded-2xl border border-slate-200 focus:border-[#022653] focus:ring-2 focus:ring-[#022653]/15 focus:bg-white focus:outline-none transition-all placeholder:text-slate-400 min-h-[40px] sm:min-h-[48px]"
                         />
                         <div
                           id={phoneErrorId}
@@ -847,7 +847,7 @@ function EnrollForm({
                         value={city}
                         onChange={(e) => setCity(e.target.value)}
                         placeholder="e.g. Mapusa / Panaji, Goa"
-                        className="w-full bg-slate-50 text-slate-950 text-sm px-3.5 sm:px-4 py-2 sm:py-3 rounded-xl sm:rounded-2xl border border-slate-200 focus:border-[#1E6DEB] focus:ring-2 focus:ring-[#1E6DEB]/15 focus:bg-white focus:outline-none transition-all placeholder:text-slate-400 min-h-[40px] sm:min-h-[48px]"
+                        className="w-full bg-slate-50 text-slate-950 text-sm px-3.5 sm:px-4 py-2 sm:py-3 rounded-xl sm:rounded-2xl border border-slate-200 focus:border-[#022653] focus:ring-2 focus:ring-[#022653]/15 focus:bg-white focus:outline-none transition-all placeholder:text-slate-400 min-h-[40px] sm:min-h-[48px]"
                       />
                     </div>
                   </fieldset>
@@ -855,7 +855,7 @@ function EnrollForm({
                   {/* Step 3: Background & Career Goals */}
                   <div className="space-y-4 sm:space-y-5">
                     <fieldset className="space-y-2">
-                      <legend className="text-xs font-black uppercase tracking-widest text-[#1E6DEB] mb-1">
+                      <legend className="text-xs font-black uppercase tracking-widest text-[#022653] mb-1">
                         3. Education &amp; Background
                       </legend>
                       <p className="text-xs font-bold text-slate-800">
@@ -869,9 +869,9 @@ function EnrollForm({
                             <label
                               key={lvl.id}
                               htmlFor={inputId}
-                              className={`flex items-center justify-center gap-1.5 px-2.5 sm:px-3 py-1.5 sm:py-2.5 rounded-xl border text-xs font-bold cursor-pointer transition-all min-h-[38px] sm:min-h-[44px] whitespace-nowrap has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-[#1E6DEB] has-[:focus-visible]:outline-offset-2 ${
+                              className={`flex items-center justify-center gap-1.5 px-2.5 sm:px-3 py-1.5 sm:py-2.5 rounded-xl border text-xs font-bold cursor-pointer transition-all min-h-[38px] sm:min-h-[44px] whitespace-nowrap has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-[#022653] has-[:focus-visible]:outline-offset-2 ${
                                 checked
-                                  ? "bg-[#0A1118] border-[#0A1118] text-[#D4F85A] shadow-xs"
+                                  ? "bg-[#00153D] border-[#00153D] text-[#FFD25E] shadow-xs"
                                   : "bg-slate-50 border-slate-200 text-slate-700 hover:border-slate-300"
                               }`}
                             >
@@ -905,7 +905,7 @@ function EnrollForm({
                         value={queries}
                         onChange={(e) => setQueries(e.target.value)}
                         placeholder="Tell us about your interest in culinary arts, cruise hospitality, or campus tour preferences..."
-                        className="w-full bg-slate-50 text-slate-950 text-sm px-3.5 sm:px-4 py-2 sm:py-3 rounded-xl sm:rounded-2xl border border-slate-200 focus:border-[#1E6DEB] focus:ring-2 focus:ring-[#1E6DEB]/15 focus:bg-white focus:outline-none transition-all placeholder:text-slate-400 min-h-[68px] sm:min-h-[88px]"
+                        className="w-full bg-slate-50 text-slate-950 text-sm px-3.5 sm:px-4 py-2 sm:py-3 rounded-xl sm:rounded-2xl border border-slate-200 focus:border-[#022653] focus:ring-2 focus:ring-[#022653]/15 focus:bg-white focus:outline-none transition-all placeholder:text-slate-400 min-h-[68px] sm:min-h-[88px]"
                       />
                     </div>
                   </div>
@@ -915,7 +915,7 @@ function EnrollForm({
                     <button
                       type="submit"
                       disabled={submitting}
-                      className="w-full inline-flex items-center justify-center gap-2 bg-[#D4F85A] hover:bg-[#c7f445] disabled:opacity-70 text-[#0A1118] font-black text-sm sm:text-base py-3 sm:py-4 px-5 sm:px-6 rounded-full shadow-[0_8px_24px_rgba(212,248,90,0.4)] hover:shadow-[0_12px_30px_rgba(212,248,90,0.5)] transition-all min-h-[44px] sm:min-h-[52px] active:scale-95 cursor-pointer"
+                      className="w-full inline-flex items-center justify-center gap-2 bg-[#FFD25E] hover:bg-[#EDC14F] disabled:opacity-70 text-[#00153D] font-black text-sm sm:text-base py-3 sm:py-4 px-5 sm:px-6 rounded-full shadow-[0_8px_24px_rgba(255,210,94,0.4)] hover:shadow-[0_12px_30px_rgba(255,210,94,0.5)] transition-all min-h-[44px] sm:min-h-[52px] active:scale-95 cursor-pointer"
                     >
                       {submitting ? (
                         <span>Submitting Application...</span>
@@ -926,7 +926,7 @@ function EnrollForm({
                               ? `Apply for ${selectedCourse.shortTitle}`
                               : "Submit Course Application"}
                           </span>
-                          <AnimatedArrow size={15} className="text-[#0A1118]" />
+                          <AnimatedArrow size={15} className="text-[#00153D]" />
                         </>
                       )}
                     </button>
@@ -935,7 +935,7 @@ function EnrollForm({
                       <Link
                         href="/privacy-policy"
                         target="_blank"
-                        className="text-[#1E6DEB] font-bold underline hover:text-[#1351C7] transition-colors"
+                        className="text-[#022653] font-bold underline hover:text-[#00153D] transition-colors"
                       >
                         Privacy Policy
                       </Link>{" "}
@@ -943,7 +943,7 @@ function EnrollForm({
                       <Link
                         href="/terms-of-admission"
                         target="_blank"
-                        className="text-[#1E6DEB] font-bold underline hover:text-[#1351C7] transition-colors"
+                        className="text-[#022653] font-bold underline hover:text-[#00153D] transition-colors"
                       >
                         Terms &amp; Conditions
                       </Link>
@@ -969,7 +969,7 @@ function EnrollForm({
                   animate={{ opacity: 1, y: 0 }}
                   exit={reduceMotion ? { opacity: 0 } : { opacity: 0, y: -6 }}
                   transition={{ duration: reduceMotion ? 0.1 : 0.22 }}
-                  className="bg-white rounded-3xl sm:rounded-[32px] overflow-hidden border border-slate-200/90 shadow-[0_8px_36px_rgba(10,17,24,0.06)]"
+                  className="bg-white rounded-3xl sm:rounded-[32px] overflow-hidden border border-slate-200/90 shadow-[0_8px_36px_rgba(0,21,61,0.06)]"
                 >
                   <div className="relative aspect-[16/10] w-full bg-slate-100 overflow-hidden">
                     <Image
@@ -979,20 +979,20 @@ function EnrollForm({
                       sizes="(max-width: 1024px) 100vw, 40vw"
                       className="object-cover"
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-[#0A1118]/80 via-[#0A1118]/20 to-transparent" />
+                    <div className="absolute inset-0 bg-gradient-to-t from-[#00153D]/80 via-[#00153D]/20 to-transparent" />
 
                     <div className="absolute top-4 left-4 right-4 flex items-center justify-between gap-2">
-                      <span className="inline-flex items-center gap-1.5 bg-[#D4F85A] text-[#0A1118] text-[10px] font-black uppercase tracking-wider px-3 py-1 rounded-full shadow-sm">
+                      <span className="inline-flex items-center gap-1.5 bg-[#FFD25E] text-[#00153D] text-[10px] font-black uppercase tracking-wider px-3 py-1 rounded-full shadow-sm">
                         <Award className="w-3 h-3" aria-hidden="true" />
                         <span>{selectedCourse.level}</span>
                       </span>
-                      <span className="bg-[#0A1118]/80 backdrop-blur-md text-white text-[10px] font-black px-3 py-1 rounded-full border border-white/15">
+                      <span className="bg-[#00153D]/80 backdrop-blur-md text-white text-[10px] font-black px-3 py-1 rounded-full border border-white/15">
                         {selectedCourse.shortDuration}
                       </span>
                     </div>
 
                     <div className="absolute inset-x-0 bottom-0 p-5 text-white">
-                      <span className="text-[10px] font-black uppercase tracking-widest text-[#D4F85A]">
+                      <span className="text-[10px] font-black uppercase tracking-widest text-[#FFD25E]">
                         Selected Program
                       </span>
                       <h3 className="text-lg sm:text-xl font-black tracking-tight leading-snug mt-0.5">
@@ -1007,10 +1007,10 @@ function EnrollForm({
                     </p>
 
                     <div className="grid grid-cols-2 gap-3 text-xs">
-                      <div className="rounded-2xl bg-[#F8FAFC] p-3 border border-slate-200/70">
+                      <div className="rounded-2xl bg-[#FAF9FD] p-3 border border-slate-200/70">
                         <span className="flex items-center gap-1.5 text-[10px] font-black uppercase tracking-wider text-slate-400">
                           <Clock
-                            className="w-3.5 h-3.5 text-[#1E6DEB]"
+                            className="w-3.5 h-3.5 text-[#022653]"
                             aria-hidden="true"
                           />
                           <span>Duration</span>
@@ -1020,10 +1020,10 @@ function EnrollForm({
                         </span>
                       </div>
 
-                      <div className="rounded-2xl bg-[#F8FAFC] p-3 border border-slate-200/70">
+                      <div className="rounded-2xl bg-[#FAF9FD] p-3 border border-slate-200/70">
                         <span className="flex items-center gap-1.5 text-[10px] font-black uppercase tracking-wider text-slate-400">
                           <GraduationCap
-                            className="w-3.5 h-3.5 text-[#1E6DEB]"
+                            className="w-3.5 h-3.5 text-[#022653]"
                             aria-hidden="true"
                           />
                           <span>Eligibility</span>
@@ -1042,7 +1042,7 @@ function EnrollForm({
                         {selectedCourse.skills.map((skill) => (
                           <li key={skill} className="flex items-center gap-2">
                             <CheckCircle2
-                              className="w-3.5 h-3.5 text-[#1E6DEB] shrink-0"
+                              className="w-3.5 h-3.5 text-[#022653] shrink-0"
                               aria-hidden="true"
                             />
                             <span>{skill}</span>
@@ -1058,14 +1058,14 @@ function EnrollForm({
                   initial={{ opacity: 0 }}
                   animate={{ opacity: 1 }}
                   exit={{ opacity: 0 }}
-                  className="bg-white rounded-3xl sm:rounded-[32px] p-5 sm:p-7 border border-slate-200/90 shadow-[0_8px_36px_rgba(10,17,24,0.05)] space-y-4"
+                  className="bg-white rounded-3xl sm:rounded-[32px] p-5 sm:p-7 border border-slate-200/90 shadow-[0_8px_36px_rgba(0,21,61,0.05)] space-y-4"
                 >
                   <div className="flex items-center gap-3">
-                    <div className="w-11 h-11 rounded-2xl bg-[#F0F6FE] border border-[#1E6DEB]/20 text-[#1E6DEB] flex items-center justify-center shrink-0">
+                    <div className="w-11 h-11 rounded-2xl bg-[#EEF2F9] border border-[#022653]/20 text-[#022653] flex items-center justify-center shrink-0">
                       <Sparkles className="w-5 h-5" aria-hidden="true" />
                     </div>
                     <div>
-                      <span className="text-[10px] font-black uppercase tracking-widest text-[#1E6DEB]">
+                      <span className="text-[10px] font-black uppercase tracking-widest text-[#022653]">
                         Quick Program Selector
                       </span>
                       <h3 className="text-lg font-black text-slate-950 tracking-tight">
@@ -1085,10 +1085,10 @@ function EnrollForm({
                         key={course.id}
                         type="button"
                         onClick={() => handleQuickSelectCourse(course.id)}
-                        className="w-full flex items-center justify-between gap-3 p-3 rounded-2xl border border-slate-200/90 hover:border-[#1E6DEB]/50 hover:bg-[#F0F6FE]/60 text-left transition-all cursor-pointer group"
+                        className="w-full flex items-center justify-between gap-3 p-3 rounded-2xl border border-slate-200/90 hover:border-[#022653]/50 hover:bg-[#EEF2F9]/60 text-left transition-all cursor-pointer group"
                       >
                         <span className="flex items-center gap-3 min-w-0">
-                          <span className="w-9 h-9 rounded-xl bg-slate-100 group-hover:bg-[#1E6DEB] text-slate-700 group-hover:text-white flex items-center justify-center shrink-0 transition-colors">
+                          <span className="w-9 h-9 rounded-xl bg-slate-100 group-hover:bg-[#022653] text-slate-700 group-hover:text-white flex items-center justify-center shrink-0 transition-colors">
                             <ProgramIcon
                               name={course.iconName}
                               className="w-4 h-4"
@@ -1105,7 +1105,7 @@ function EnrollForm({
                         </span>
                         <AnimatedArrow
                           size={15}
-                          className="text-slate-400 group-hover:text-[#1E6DEB]"
+                          className="text-slate-400 group-hover:text-[#022653]"
                         />
                       </button>
                     ))}
@@ -1115,9 +1115,9 @@ function EnrollForm({
             </AnimatePresence>
 
             {/* What Happens Next Card */}
-            <div className="bg-[#0A1118] text-white rounded-3xl sm:rounded-[32px] p-5 sm:p-7 space-y-4 sm:space-y-5 shadow-xl">
+            <div className="bg-[#00153D] text-white rounded-3xl sm:rounded-[32px] p-5 sm:p-7 space-y-4 sm:space-y-5 shadow-xl">
               <div className="space-y-1">
-                <span className="text-[10px] font-black uppercase tracking-widest text-[#D4F85A]">
+                <span className="text-[10px] font-black uppercase tracking-widest text-[#FFD25E]">
                   Admissions Process
                 </span>
                 <h3 className="text-lg font-black tracking-tight">
@@ -1127,7 +1127,7 @@ function EnrollForm({
 
               <ol className="space-y-3.5 text-xs">
                 <li className="flex items-start gap-3">
-                  <span className="w-6 h-6 rounded-full bg-[#D4F85A] text-[#0A1118] font-black text-[11px] flex items-center justify-center shrink-0 mt-0.5">
+                  <span className="w-6 h-6 rounded-full bg-[#FFD25E] text-[#00153D] font-black text-[11px] flex items-center justify-center shrink-0 mt-0.5">
                     1
                   </span>
                   <div>
@@ -1141,7 +1141,7 @@ function EnrollForm({
                   </div>
                 </li>
                 <li className="flex items-start gap-3">
-                  <span className="w-6 h-6 rounded-full bg-white/15 text-[#D4F85A] font-black text-[11px] flex items-center justify-center shrink-0 mt-0.5">
+                  <span className="w-6 h-6 rounded-full bg-white/15 text-[#FFD25E] font-black text-[11px] flex items-center justify-center shrink-0 mt-0.5">
                     2
                   </span>
                   <div>
@@ -1155,7 +1155,7 @@ function EnrollForm({
                   </div>
                 </li>
                 <li className="flex items-start gap-3">
-                  <span className="w-6 h-6 rounded-full bg-white/15 text-[#D4F85A] font-black text-[11px] flex items-center justify-center shrink-0 mt-0.5">
+                  <span className="w-6 h-6 rounded-full bg-white/15 text-[#FFD25E] font-black text-[11px] flex items-center justify-center shrink-0 mt-0.5">
                     3
                   </span>
                   <div>
@@ -1174,14 +1174,14 @@ function EnrollForm({
                 <div className="flex flex-wrap items-center gap-3">
                   <a
                     href="tel:+918329208271"
-                    className="inline-flex items-center gap-1.5 font-bold text-[#D4F85A] hover:underline"
+                    className="inline-flex items-center gap-1.5 font-bold text-[#FFD25E] hover:underline"
                   >
                     <Phone className="w-3.5 h-3.5" aria-hidden="true" />
                     <span>+91 8329208271</span>
                   </a>
                   <a
                     href="tel:+918322418414"
-                    className="inline-flex items-center gap-1.5 font-bold text-[#D4F85A] hover:underline"
+                    className="inline-flex items-center gap-1.5 font-bold text-[#FFD25E] hover:underline"
                   >
                     <Phone className="w-3.5 h-3.5" aria-hidden="true" />
                     <span>0832 2418414</span>

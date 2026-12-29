@@ -236,7 +236,7 @@ function getSkillIcon(skill: string, idx: number) {
 function getRoleIcon(
   role: string,
   idx: number,
-  iconClass = "w-3.5 h-3.5 text-[#D4F85A] group-hover:text-[#0A1118] transition-colors",
+  iconClass = "w-3.5 h-3.5 text-[#FFD25E] group-hover:text-[#00153D] transition-colors",
 ) {
   const lower = role.toLowerCase();
   if (
@@ -372,7 +372,7 @@ export default async function CourseDetailPage({ params }: PageProps) {
 
       <main className="flex-grow">
         {/* 1. Hero Section */}
-        <section className="relative pt-28 sm:pt-36 pb-16 sm:pb-24 overflow-hidden text-white bg-gradient-to-b from-[#1351C7] via-[#1E6DEB] to-[#3982F7]">
+        <section className="relative pt-28 sm:pt-36 pb-16 sm:pb-24 overflow-hidden text-white bg-gradient-to-b from-[#00153D] via-[#022653] to-[#2B4775]">
           {/* Faded White Globe, UK Flag & Cruise Ship Atmosphere */}
           <HeroAtmosphere />
           {/* Subtle decorative glow */}
@@ -381,7 +381,7 @@ export default async function CourseDetailPage({ params }: PageProps) {
             aria-hidden="true"
           />
           <div
-            className="absolute -bottom-24 -left-20 w-96 h-96 bg-[#D4F85A]/15 rounded-full blur-3xl pointer-events-none"
+            className="absolute -bottom-24 -left-20 w-96 h-96 bg-[#FFD25E]/15 rounded-full blur-3xl pointer-events-none"
             aria-hidden="true"
           />
 
@@ -391,24 +391,24 @@ export default async function CourseDetailPage({ params }: PageProps) {
               aria-label="Breadcrumb"
               className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/15 border border-white/25 backdrop-blur-md text-xs font-bold text-white/95"
             >
-              <Link href="/" className="hover:text-[#D4F85A] transition-colors">
+              <Link href="/" className="hover:text-[#FFD25E] transition-colors">
                 Home
               </Link>
               <ChevronRight
-                className="w-3.5 h-3.5 text-[#D4F85A]"
+                className="w-3.5 h-3.5 text-[#FFD25E]"
                 aria-hidden="true"
               />
               <Link
                 href="/courses"
-                className="hover:text-[#D4F85A] transition-colors"
+                className="hover:text-[#FFD25E] transition-colors"
               >
                 Courses
               </Link>
               <ChevronRight
-                className="w-3.5 h-3.5 text-[#D4F85A]"
+                className="w-3.5 h-3.5 text-[#FFD25E]"
                 aria-hidden="true"
               />
-              <span className="text-[#D4F85A] font-black truncate max-w-[200px] sm:max-w-none">
+              <span className="text-[#FFD25E] font-black truncate max-w-[200px] sm:max-w-none">
                 {course.shortTitle}
               </span>
             </nav>
@@ -417,20 +417,20 @@ export default async function CourseDetailPage({ params }: PageProps) {
               {/* Left Column: Heading, Badges, Tagline, Actions */}
               <div className="lg:col-span-7 space-y-6">
                 <div className="flex flex-wrap items-center gap-2.5">
-                  <span className="inline-flex items-center gap-1.5 bg-[#D4F85A] text-[#0A1118] px-3.5 py-1 rounded-full text-xs font-black uppercase tracking-wider shadow-sm">
+                  <span className="inline-flex items-center gap-1.5 bg-[#FFD25E] text-[#00153D] px-3.5 py-1 rounded-full text-xs font-black uppercase tracking-wider shadow-sm">
                     <Award className="w-3.5 h-3.5" aria-hidden="true" />
                     <span>{course.level}</span>
                   </span>
                   <span className="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-white/20 border border-white/30 backdrop-blur-md text-xs font-extrabold text-white">
                     <Clock
-                      className="w-3 h-3 text-[#D4F85A]"
+                      className="w-3 h-3 text-[#FFD25E]"
                       aria-hidden="true"
                     />
                     <span>{course.shortDuration}</span>
                   </span>
                   <span className="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-black/25 border border-white/20 backdrop-blur-md text-xs font-extrabold text-white">
                     <ShieldCheck
-                      className="w-3 h-3 text-[#D4F85A]"
+                      className="w-3 h-3 text-[#FFD25E]"
                       aria-hidden="true"
                     />
                     <span>Ofqual UK Regulated</span>
@@ -441,7 +441,7 @@ export default async function CourseDetailPage({ params }: PageProps) {
                   <h1 className="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight text-white leading-[1.08] drop-shadow-[0_4px_24px_rgba(0,0,0,0.3)]">
                     {course.title}
                   </h1>
-                  <p className="text-lg sm:text-2xl text-[#D4F85A] font-extrabold tracking-tight">
+                  <p className="text-lg sm:text-2xl text-[#FFD25E] font-extrabold tracking-tight">
                     {course.tagline}
                   </p>
                 </div>
@@ -454,7 +454,7 @@ export default async function CourseDetailPage({ params }: PageProps) {
                 <div className="flex flex-wrap items-center gap-2 sm:gap-4 pt-1 sm:pt-2">
                   <Link
                     href={`/enroll?course=${course.id}`}
-                    className="inline-flex items-center gap-1.5 sm:gap-2.5 bg-[#D4F85A] hover:bg-[#c7f445] text-[#0A1118] font-black text-[11px] sm:text-base px-3.5 sm:px-8 py-2 sm:py-4 rounded-full shadow-xl transition-all duration-200 hover:-translate-y-0.5 active:scale-95"
+                    className="inline-flex items-center gap-1.5 sm:gap-2.5 bg-[#FFD25E] hover:bg-[#EDC14F] text-[#00153D] font-black text-[11px] sm:text-base px-3.5 sm:px-8 py-2 sm:py-4 rounded-full shadow-xl transition-all duration-200 hover:-translate-y-0.5 active:scale-95"
                   >
                     <span>Apply for Admission</span>
                     <AnimatedArrow
@@ -469,7 +469,7 @@ export default async function CourseDetailPage({ params }: PageProps) {
                     className="inline-flex items-center gap-1.5 sm:gap-2 px-3.5 sm:px-6 py-2 sm:py-4 rounded-full bg-white/15 hover:bg-white/25 border border-white/30 backdrop-blur-md text-[11px] sm:text-sm font-extrabold text-white transition-all hover:-translate-y-0.5 active:scale-95"
                   >
                     <Phone
-                      className="w-3 h-3 sm:w-4 sm:h-4 text-[#D4F85A]"
+                      className="w-3 h-3 sm:w-4 sm:h-4 text-[#FFD25E]"
                       aria-hidden="true"
                     />
                     <span>Speak to Counselor</span>
@@ -488,11 +488,11 @@ export default async function CourseDetailPage({ params }: PageProps) {
                     className="object-cover group-hover:scale-105 transition-transform duration-700"
                     sizes="(max-width: 1024px) 100vw, 42vw"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#0A1118]/85 via-transparent to-transparent pointer-events-none" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#00153D]/85 via-transparent to-transparent pointer-events-none" />
 
                   {/* Floating Award badge on Image */}
                   <div className="absolute top-4 left-4 right-4 flex items-center justify-between pointer-events-none">
-                    <div className="flex items-center gap-2 bg-[#0A1118]/85 backdrop-blur-md px-3.5 py-1.5 rounded-full border border-white/20">
+                    <div className="flex items-center gap-2 bg-[#00153D]/85 backdrop-blur-md px-3.5 py-1.5 rounded-full border border-white/20">
                       <Image
                         src="/cth-logo.png"
                         alt="CTH UK"
@@ -500,12 +500,12 @@ export default async function CourseDetailPage({ params }: PageProps) {
                         height={16}
                         className="h-3 w-auto object-contain brightness-0 invert"
                       />
-                      <span className="text-[10px] font-black text-[#D4F85A] uppercase tracking-wider">
+                      <span className="text-[10px] font-black text-[#FFD25E] uppercase tracking-wider">
                         UK Accredited
                       </span>
                     </div>
 
-                    <span className="bg-[#D4F85A] text-[#0A1118] px-3 py-1 rounded-full text-xs font-black shadow-sm">
+                    <span className="bg-[#FFD25E] text-[#00153D] px-3 py-1 rounded-full text-xs font-black shadow-sm">
                       {course.shortDuration}
                     </span>
                   </div>
@@ -532,11 +532,11 @@ export default async function CourseDetailPage({ params }: PageProps) {
           <div className="max-w-7xl mx-auto px-4 sm:px-8">
             <ScrollReveal
               variant="fade-up"
-              className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2 sm:gap-4 p-2 sm:p-5 rounded-2xl sm:rounded-[32px] bg-white/95 backdrop-blur-xl border border-slate-200/90 shadow-[0_20px_50px_-10px_rgba(10,17,24,0.12)]"
+              className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2 sm:gap-4 p-2 sm:p-5 rounded-2xl sm:rounded-[32px] bg-white/95 backdrop-blur-xl border border-slate-200/90 shadow-[0_20px_50px_-10px_rgba(0,21,61,0.12)]"
             >
               {/* Fact 1: Duration */}
-              <div className="flex items-center sm:items-start gap-2.5 sm:gap-3.5 p-2 sm:p-4 rounded-xl sm:rounded-2xl bg-[#F8FAFC] border border-slate-200/70 hover:border-[#1E6DEB]/40 hover:bg-[#F0F6FE]/50 transition-all duration-200 group">
-                <div className="w-8 h-8 sm:w-12 sm:h-12 rounded-lg sm:rounded-2xl bg-white border border-slate-200 text-[#1E6DEB] flex items-center justify-center flex-shrink-0 shadow-xs group-hover:bg-[#1E6DEB] group-hover:text-white transition-colors">
+              <div className="flex items-center sm:items-start gap-2.5 sm:gap-3.5 p-2 sm:p-4 rounded-xl sm:rounded-2xl bg-[#FAF9FD] border border-slate-200/70 hover:border-[#022653]/40 hover:bg-[#EEF2F9]/50 transition-all duration-200 group">
+                <div className="w-8 h-8 sm:w-12 sm:h-12 rounded-lg sm:rounded-2xl bg-white border border-slate-200 text-[#022653] flex items-center justify-center flex-shrink-0 shadow-xs group-hover:bg-[#022653] group-hover:text-white transition-colors">
                   <Clock className="w-3.5 h-3.5 sm:w-5 sm:h-5" aria-hidden="true" />
                 </div>
                 <div className="space-y-0.5 min-w-0">
@@ -553,8 +553,8 @@ export default async function CourseDetailPage({ params }: PageProps) {
               </div>
 
               {/* Fact 2: Eligibility */}
-              <div className="flex items-center sm:items-start gap-2.5 sm:gap-3.5 p-2 sm:p-4 rounded-xl sm:rounded-2xl bg-[#F8FAFC] border border-slate-200/70 hover:border-[#1E6DEB]/40 hover:bg-[#F0F6FE]/50 transition-all duration-200 group">
-                <div className="w-8 h-8 sm:w-12 sm:h-12 rounded-lg sm:rounded-2xl bg-white border border-slate-200 text-[#1E6DEB] flex items-center justify-center flex-shrink-0 shadow-xs group-hover:bg-[#1E6DEB] group-hover:text-white transition-colors">
+              <div className="flex items-center sm:items-start gap-2.5 sm:gap-3.5 p-2 sm:p-4 rounded-xl sm:rounded-2xl bg-[#FAF9FD] border border-slate-200/70 hover:border-[#022653]/40 hover:bg-[#EEF2F9]/50 transition-all duration-200 group">
+                <div className="w-8 h-8 sm:w-12 sm:h-12 rounded-lg sm:rounded-2xl bg-white border border-slate-200 text-[#022653] flex items-center justify-center flex-shrink-0 shadow-xs group-hover:bg-[#022653] group-hover:text-white transition-colors">
                   <GraduationCap
                     className="w-3.5 h-3.5 sm:w-5 sm:h-5"
                     aria-hidden="true"
@@ -582,8 +582,8 @@ export default async function CourseDetailPage({ params }: PageProps) {
               </div>
 
               {/* Fact 3: Awarding Body */}
-              <div className="flex items-center sm:items-start gap-2.5 sm:gap-3.5 p-2 sm:p-4 rounded-xl sm:rounded-2xl bg-[#F8FAFC] border border-slate-200/70 hover:border-[#1E6DEB]/40 hover:bg-[#F0F6FE]/50 transition-all duration-200 group">
-                <div className="w-8 h-8 sm:w-12 sm:h-12 rounded-lg sm:rounded-2xl bg-white border border-slate-200 text-[#1E6DEB] flex items-center justify-center flex-shrink-0 shadow-xs group-hover:bg-[#1E6DEB] group-hover:text-white transition-colors">
+              <div className="flex items-center sm:items-start gap-2.5 sm:gap-3.5 p-2 sm:p-4 rounded-xl sm:rounded-2xl bg-[#FAF9FD] border border-slate-200/70 hover:border-[#022653]/40 hover:bg-[#EEF2F9]/50 transition-all duration-200 group">
+                <div className="w-8 h-8 sm:w-12 sm:h-12 rounded-lg sm:rounded-2xl bg-white border border-slate-200 text-[#022653] flex items-center justify-center flex-shrink-0 shadow-xs group-hover:bg-[#022653] group-hover:text-white transition-colors">
                   <Award className="w-3.5 h-3.5 sm:w-5 sm:h-5" aria-hidden="true" />
                 </div>
                 <div className="space-y-0.5 min-w-0">
@@ -600,8 +600,8 @@ export default async function CourseDetailPage({ params }: PageProps) {
               </div>
 
               {/* Fact 4: Mode of Study */}
-              <div className="flex items-center sm:items-start gap-2.5 sm:gap-3.5 p-2 sm:p-4 rounded-xl sm:rounded-2xl bg-[#F8FAFC] border border-slate-200/70 hover:border-[#1E6DEB]/40 hover:bg-[#F0F6FE]/50 transition-all duration-200 group">
-                <div className="w-8 h-8 sm:w-12 sm:h-12 rounded-lg sm:rounded-2xl bg-white border border-slate-200 text-[#1E6DEB] flex items-center justify-center flex-shrink-0 shadow-xs group-hover:bg-[#1E6DEB] group-hover:text-white transition-colors">
+              <div className="flex items-center sm:items-start gap-2.5 sm:gap-3.5 p-2 sm:p-4 rounded-xl sm:rounded-2xl bg-[#FAF9FD] border border-slate-200/70 hover:border-[#022653]/40 hover:bg-[#EEF2F9]/50 transition-all duration-200 group">
+                <div className="w-8 h-8 sm:w-12 sm:h-12 rounded-lg sm:rounded-2xl bg-white border border-slate-200 text-[#022653] flex items-center justify-center flex-shrink-0 shadow-xs group-hover:bg-[#022653] group-hover:text-white transition-colors">
                   <UtensilsCrossed
                     className="w-3.5 h-3.5 sm:w-5 sm:h-5"
                     aria-hidden="true"
@@ -624,7 +624,7 @@ export default async function CourseDetailPage({ params }: PageProps) {
         </section>
 
         {/* 3. Course Overview & Program Details */}
-        <section className="py-16 sm:py-24 bg-white border-b border-slate-200/80">
+        <section className="py-10 sm:py-14 bg-white border-b border-slate-200/80">
           <div className="max-w-7xl mx-auto px-4 sm:px-8 space-y-12">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14">
               {/* Left narrative */}
@@ -632,7 +632,7 @@ export default async function CourseDetailPage({ params }: PageProps) {
                 variant="fade-up"
                 className="lg:col-span-7 space-y-5"
               >
-                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#F0F6FE] border border-[#1E6DEB]/20 text-[11px] font-black text-[#1E6DEB]">
+                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#EEF2F9] border border-[#022653]/20 text-[11px] font-black text-[#022653]">
                   <CourseIcon name={course.iconName} className="w-3.5 h-3.5" />
                   <span>PROGRAM OVERVIEW</span>
                 </div>
@@ -649,8 +649,8 @@ export default async function CourseDetailPage({ params }: PageProps) {
                 </div>
 
                 {course.practicalTraining && (
-                  <div className="rounded-2xl bg-[#F8FAFC] border border-slate-200/90 p-5 sm:p-6 space-y-2.5">
-                    <div className="flex items-center gap-2 text-[#1E6DEB]">
+                  <div className="rounded-2xl bg-[#FAF9FD] border border-slate-200/90 p-5 sm:p-6 space-y-2.5">
+                    <div className="flex items-center gap-2 text-[#022653]">
                       <UtensilsCrossed className="w-4 h-4" aria-hidden="true" />
                       <h3 className="text-base font-black text-slate-950">
                         Intensive Practical Training Focus
@@ -669,14 +669,14 @@ export default async function CourseDetailPage({ params }: PageProps) {
                 delay={0.1}
                 className="lg:col-span-5 space-y-6"
               >
-                <div className="rounded-[32px] bg-gradient-to-br from-[#0A1118] to-[#122336] text-white p-7 sm:p-9 shadow-xl relative overflow-hidden space-y-6">
+                <div className="rounded-[32px] bg-gradient-to-br from-[#00153D] to-[#10305D] text-white p-7 sm:p-9 shadow-xl relative overflow-hidden space-y-6">
                   <div
-                    className="absolute -top-16 -right-16 w-48 h-48 bg-[#1E6DEB]/30 rounded-full blur-3xl pointer-events-none"
+                    className="absolute -top-16 -right-16 w-48 h-48 bg-[#022653]/30 rounded-full blur-3xl pointer-events-none"
                     aria-hidden="true"
                   />
 
                   <div className="space-y-2 relative z-10">
-                    <span className="text-[11px] font-black uppercase tracking-widest text-[#D4F85A]">
+                    <span className="text-[11px] font-black uppercase tracking-widest text-[#FFD25E]">
                       AT A GLANCE
                     </span>
                     <h3 className="text-2xl font-black tracking-tight">
@@ -688,7 +688,7 @@ export default async function CourseDetailPage({ params }: PageProps) {
                     {course.whyChooseCourse.map((point, idx) => (
                       <li key={idx} className="flex items-start gap-2.5">
                         <CheckCircle2
-                          className="w-4 h-4 text-[#D4F85A] flex-shrink-0 mt-0.5"
+                          className="w-4 h-4 text-[#FFD25E] flex-shrink-0 mt-0.5"
                           aria-hidden="true"
                         />
                         <span className="leading-snug">{point}</span>
@@ -699,7 +699,7 @@ export default async function CourseDetailPage({ params }: PageProps) {
                   <div className="pt-4 border-t border-white/10 relative z-10">
                     <Link
                       href={`/enroll?course=${course.id}`}
-                      className="w-full inline-flex items-center justify-center gap-2 bg-[#D4F85A] hover:bg-[#c7f445] text-[#0A1118] font-black text-sm py-4 px-6 rounded-full shadow-lg transition-all active:scale-95"
+                      className="w-full inline-flex items-center justify-center gap-2 bg-[#FFD25E] hover:bg-[#EDC14F] text-[#00153D] font-black text-sm py-4 px-6 rounded-full shadow-lg transition-all active:scale-95"
                     >
                       <span>Enroll in this Course</span>
                       <AnimatedArrow size={14} />
@@ -734,13 +734,13 @@ export default async function CourseDetailPage({ params }: PageProps) {
         </section>
 
         {/* 4. Curriculum / What You Will Learn */}
-        <section className="py-16 sm:py-24 bg-[#F8FAFC] border-b border-slate-200/80">
+        <section className="py-10 sm:py-14 bg-[#FAF9FD] border-b border-slate-200/80">
           <div className="max-w-7xl mx-auto px-4 sm:px-8 space-y-12">
             <ScrollReveal
               variant="fade-up"
-              className="max-w-3xl mx-auto text-center space-y-4"
+              className="max-w-5xl mx-auto text-center space-y-4"
             >
-              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-slate-200 text-xs font-black text-[#1E6DEB] shadow-xs">
+              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-slate-200 text-xs font-black text-[#022653] shadow-xs">
                 <BookOpen className="w-3.5 h-3.5" aria-hidden="true" />
                 <span>COMPREHENSIVE SYLLABUS</span>
               </div>
@@ -749,7 +749,7 @@ export default async function CourseDetailPage({ params }: PageProps) {
                 What You Will Learn
               </h2>
 
-              <p className="text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl mx-auto font-normal">
+              <p className="text-base sm:text-lg text-slate-600 leading-relaxed max-w-4xl mx-auto font-normal">
                 Hands-on commercial competencies designed in collaboration with
                 hospitality industry leaders and CTH-UK standards.
               </p>
@@ -760,18 +760,18 @@ export default async function CourseDetailPage({ params }: PageProps) {
               {course.whatYouWillLearn.map((topic, idx) => (
                 <StaggerItem
                   key={idx}
-                  className="bg-white rounded-2xl p-3.5 sm:px-4 sm:py-3.5 border border-slate-200/90 shadow-xs hover:border-[#1E6DEB]/50 hover:bg-[#FDFEFF] transition-all duration-200 flex items-center justify-between gap-3 group"
+                  className="bg-white rounded-2xl p-3.5 sm:px-4 sm:py-3.5 border border-slate-200/90 shadow-xs hover:border-[#022653]/50 hover:bg-[#FDFEFF] transition-all duration-200 flex items-center justify-between gap-3 group"
                 >
                   <div className="flex items-center gap-3 min-w-0">
-                    <span className="w-7 h-7 sm:w-8 sm:h-8 rounded-xl bg-[#F0F6FE] border border-[#1E6DEB]/20 text-[#1E6DEB] font-black text-xs flex items-center justify-center flex-shrink-0 group-hover:bg-[#1E6DEB] group-hover:text-white transition-colors">
+                    <span className="w-7 h-7 sm:w-8 sm:h-8 rounded-xl bg-[#EEF2F9] border border-[#022653]/20 text-[#022653] font-black text-xs flex items-center justify-center flex-shrink-0 group-hover:bg-[#022653] group-hover:text-white transition-colors">
                       {String(idx + 1).padStart(2, "0")}
                     </span>
-                    <h3 className="text-xs sm:text-sm font-bold text-slate-800 group-hover:text-[#1E6DEB] transition-colors leading-snug">
+                    <h3 className="text-xs sm:text-sm font-bold text-slate-800 group-hover:text-[#022653] transition-colors leading-snug">
                       {topic}
                     </h3>
                   </div>
                   <CheckCircle2
-                    className="w-4 h-4 text-slate-300 group-hover:text-[#1E6DEB] flex-shrink-0 transition-colors"
+                    className="w-4 h-4 text-slate-300 group-hover:text-[#022653] flex-shrink-0 transition-colors"
                     aria-hidden="true"
                   />
                 </StaggerItem>
@@ -780,13 +780,13 @@ export default async function CourseDetailPage({ params }: PageProps) {
 
             {/* If Core Units are present (e.g. Front of House) */}
             {course.coreUnits && (
-              <div className="rounded-[32px] bg-white border border-slate-200 p-8 sm:p-10 space-y-6">
+              <div className="rounded-[32px] bg-white border border-slate-200 p-6 sm:p-7 space-y-6">
                 <div className="flex items-center gap-3">
-                  <div className="w-10 h-10 rounded-2xl bg-[#1E6DEB] text-white flex items-center justify-center">
+                  <div className="w-10 h-10 rounded-2xl bg-[#022653] text-white flex items-center justify-center">
                     <Layers className="w-5 h-5" aria-hidden="true" />
                   </div>
                   <div>
-                    <span className="text-[11px] font-black uppercase tracking-wider text-[#1E6DEB]">
+                    <span className="text-[11px] font-black uppercase tracking-wider text-[#022653]">
                       MANDATORY CTH CURRICULUM
                     </span>
                     <h3 className="text-xl sm:text-2xl font-black text-slate-950">
@@ -802,7 +802,7 @@ export default async function CourseDetailPage({ params }: PageProps) {
                       className="p-4 rounded-2xl bg-slate-50 border border-slate-200 text-xs sm:text-sm font-bold text-slate-800 flex items-center gap-2.5"
                     >
                       <CheckCircle2
-                        className="w-4 h-4 text-[#1E6DEB] flex-shrink-0"
+                        className="w-4 h-4 text-[#022653] flex-shrink-0"
                         aria-hidden="true"
                       />
                       <span>{unit}</span>
@@ -814,13 +814,13 @@ export default async function CourseDetailPage({ params }: PageProps) {
 
             {/* If Assessment Methods are present (e.g. Basic Cookery) */}
             {course.assessmentMethods && (
-              <div className="rounded-[32px] bg-white border border-slate-200 p-8 sm:p-10 space-y-6">
+              <div className="rounded-[32px] bg-white border border-slate-200 p-6 sm:p-7 space-y-6">
                 <div className="flex items-center gap-3">
-                  <div className="w-10 h-10 rounded-2xl bg-[#D4F85A] text-[#0A1118] flex items-center justify-center">
+                  <div className="w-10 h-10 rounded-2xl bg-[#FFD25E] text-[#00153D] flex items-center justify-center">
                     <CheckCircle2 className="w-5 h-5" aria-hidden="true" />
                   </div>
                   <div>
-                    <span className="text-[11px] font-black uppercase tracking-wider text-[#1E6DEB]">
+                    <span className="text-[11px] font-black uppercase tracking-wider text-[#022653]">
                       EXAMINATION &amp; EVALUATION
                     </span>
                     <h3 className="text-xl sm:text-2xl font-black text-slate-950">
@@ -836,7 +836,7 @@ export default async function CourseDetailPage({ params }: PageProps) {
                       className="p-5 rounded-2xl bg-slate-50 border border-slate-200 text-xs sm:text-sm font-bold text-slate-800 flex items-center gap-3"
                     >
                       <Sparkles
-                        className="w-4 h-4 text-[#1E6DEB] flex-shrink-0"
+                        className="w-4 h-4 text-[#022653] flex-shrink-0"
                         aria-hidden="true"
                       />
                       <span>{method}</span>
@@ -850,13 +850,13 @@ export default async function CourseDetailPage({ params }: PageProps) {
 
         {/* 5. Skills You Will Develop */}
         {course.skillsDeveloped && (
-          <section className="py-16 sm:py-24 bg-white border-b border-slate-200/80">
+          <section className="py-10 sm:py-14 bg-white border-b border-slate-200/80">
             <div className="max-w-7xl mx-auto px-4 sm:px-8 space-y-12">
               <ScrollReveal
                 variant="fade-up"
-                className="max-w-3xl mx-auto text-center space-y-4"
+                className="max-w-5xl mx-auto text-center space-y-4"
               >
-                <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#F0F6FE] border border-[#1E6DEB]/20 text-xs font-black text-[#1E6DEB]">
+                <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#EEF2F9] border border-[#022653]/20 text-xs font-black text-[#022653]">
                   <Sparkles className="w-3.5 h-3.5" aria-hidden="true" />
                   <span>INDUSTRY COMPETENCIES</span>
                 </div>
@@ -865,7 +865,7 @@ export default async function CourseDetailPage({ params }: PageProps) {
                   Skills You Will Develop
                 </h2>
 
-                <p className="text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl mx-auto font-normal">
+                <p className="text-base sm:text-lg text-slate-600 leading-relaxed max-w-4xl mx-auto font-normal">
                   Beyond recipes and drills, you develop professional attitude,
                   commercial speed, and international hospitality standards.
                 </p>
@@ -875,16 +875,16 @@ export default async function CourseDetailPage({ params }: PageProps) {
                 {course.skillsDeveloped.map((skill, idx) => (
                   <StaggerItem
                     key={idx}
-                    className="p-4 sm:p-4.5 rounded-2xl bg-[#F8FAFC] hover:bg-white border border-slate-200/90 hover:border-[#1E6DEB]/40 hover:shadow-sm transition-all duration-200 flex items-start gap-3.5 group"
+                    className="p-4 sm:p-4.5 rounded-2xl bg-[#FAF9FD] hover:bg-white border border-slate-200/90 hover:border-[#022653]/40 hover:shadow-sm transition-all duration-200 flex items-start gap-3.5 group"
                   >
-                    <div className="w-10 h-10 rounded-xl bg-white border border-slate-200 text-[#1E6DEB] flex items-center justify-center flex-shrink-0 group-hover:bg-[#1E6DEB] group-hover:text-white group-hover:border-[#1E6DEB] transition-colors shadow-xs">
+                    <div className="w-10 h-10 rounded-xl bg-white border border-slate-200 text-[#022653] flex items-center justify-center flex-shrink-0 group-hover:bg-[#022653] group-hover:text-white group-hover:border-[#022653] transition-colors shadow-xs">
                       {getSkillIcon(skill, idx)}
                     </div>
                     <div className="space-y-0.5 min-w-0">
-                      <span className="text-[10px] font-black uppercase tracking-wider text-[#1E6DEB]">
+                      <span className="text-[10px] font-black uppercase tracking-wider text-[#022653]">
                         Competency {String(idx + 1).padStart(2, "0")}
                       </span>
-                      <h3 className="text-xs sm:text-sm font-bold text-slate-900 group-hover:text-[#1E6DEB] transition-colors leading-snug">
+                      <h3 className="text-xs sm:text-sm font-bold text-slate-900 group-hover:text-[#022653] transition-colors leading-snug">
                         {skill}
                       </h3>
                     </div>
@@ -896,22 +896,22 @@ export default async function CourseDetailPage({ params }: PageProps) {
         )}
 
         {/* 6. Career Opportunities & Progression */}
-        <section className="py-16 sm:py-24 bg-[#0A1118] text-white relative overflow-hidden">
+        <section className="py-10 sm:py-14 bg-[#00153D] text-white relative overflow-hidden">
           <div
-            className="absolute top-0 right-10 w-[500px] h-[500px] bg-[#1E6DEB]/20 rounded-full blur-3xl pointer-events-none"
+            className="absolute top-0 right-10 w-[500px] h-[500px] bg-[#022653]/20 rounded-full blur-3xl pointer-events-none"
             aria-hidden="true"
           />
           <div
-            className="absolute bottom-0 left-10 w-[500px] h-[500px] bg-[#D4F85A]/10 rounded-full blur-3xl pointer-events-none"
+            className="absolute bottom-0 left-10 w-[500px] h-[500px] bg-[#FFD25E]/10 rounded-full blur-3xl pointer-events-none"
             aria-hidden="true"
           />
 
           <div className="max-w-7xl mx-auto px-4 sm:px-8 space-y-12 relative z-10">
             <ScrollReveal
               variant="fade-up"
-              className="max-w-3xl mx-auto text-center space-y-4"
+              className="max-w-5xl mx-auto text-center space-y-4"
             >
-              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/20 text-xs font-black text-[#D4F85A]">
+              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/20 text-xs font-black text-[#FFD25E]">
                 <Briefcase className="w-3.5 h-3.5" aria-hidden="true" />
                 <span>EMPLOYMENT &amp; GLOBAL PLACEMENT</span>
               </div>
@@ -920,7 +920,7 @@ export default async function CourseDetailPage({ params }: PageProps) {
                 Career Opportunities
               </h2>
 
-              <p className="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl mx-auto font-normal">
+              <p className="text-base sm:text-lg text-slate-300 leading-relaxed max-w-4xl mx-auto font-normal">
                 Graduates of this programme are employment-ready for prestigious
                 establishments in India and across the world.
               </p>
@@ -931,19 +931,19 @@ export default async function CourseDetailPage({ params }: PageProps) {
               {course.careerOpportunities.map((role, idx) => (
                 <StaggerItem
                   key={idx}
-                  className="group relative rounded-2xl bg-white/[0.06] hover:bg-white/[0.12] border border-white/10 hover:border-[#D4F85A]/50 p-3.5 sm:p-4 flex flex-col justify-between gap-2.5 transition-all duration-200 hover:-translate-y-0.5"
+                  className="group relative rounded-2xl bg-white/[0.06] hover:bg-white/[0.12] border border-white/10 hover:border-[#FFD25E]/50 p-3.5 sm:p-4 flex flex-col justify-between gap-2.5 transition-all duration-200 hover:-translate-y-0.5"
                 >
                   <div className="flex items-center justify-between">
-                    <div className="w-7 h-7 rounded-lg bg-[#D4F85A]/15 border border-[#D4F85A]/25 flex items-center justify-center group-hover:bg-[#D4F85A] group-hover:text-[#0A1118] transition-colors">
+                    <div className="w-7 h-7 rounded-lg bg-[#FFD25E]/15 border border-[#FFD25E]/25 flex items-center justify-center group-hover:bg-[#FFD25E] group-hover:text-[#00153D] transition-colors">
                       {getRoleIcon(role, idx)}
                     </div>
-                    <span className="text-[10px] font-bold text-white/40 group-hover:text-[#D4F85A] transition-colors">
+                    <span className="text-[10px] font-bold text-white/40 group-hover:text-[#FFD25E] transition-colors">
                       #{String(idx + 1).padStart(2, "0")}
                     </span>
                   </div>
 
                   <div>
-                    <h3 className="text-xs sm:text-sm font-bold text-white group-hover:text-[#D4F85A] transition-colors leading-snug">
+                    <h3 className="text-xs sm:text-sm font-bold text-white group-hover:text-[#FFD25E] transition-colors leading-snug">
                       {role}
                     </h3>
                     <span className="text-[10px] text-white/50 block mt-0.5">
@@ -959,10 +959,10 @@ export default async function CourseDetailPage({ params }: PageProps) {
               <ScrollReveal
                 variant="fade-up"
                 delay={0.1}
-                className="rounded-[32px] bg-gradient-to-r from-[#1351C7] to-[#1E6DEB] p-8 sm:p-10 border border-white/20 flex flex-col md:flex-row items-center justify-between gap-6"
+                className="rounded-[32px] bg-gradient-to-r from-[#00153D] to-[#022653] p-6 sm:p-7 border border-white/20 flex flex-col md:flex-row items-center justify-between gap-6"
               >
                 <div className="space-y-2 text-center md:text-left">
-                  <div className="inline-flex items-center gap-1.5 text-xs font-black uppercase tracking-wider text-[#D4F85A]">
+                  <div className="inline-flex items-center gap-1.5 text-xs font-black uppercase tracking-wider text-[#FFD25E]">
                     <TrendingUp className="w-4 h-4" aria-hidden="true" />
                     <span>Long-Term Growth Pathway</span>
                   </div>
@@ -976,7 +976,7 @@ export default async function CourseDetailPage({ params }: PageProps) {
 
                 <Link
                   href={`/enroll?course=${course.id}`}
-                  className="flex-shrink-0 inline-flex items-center gap-2 bg-[#D4F85A] hover:bg-[#c7f445] text-[#0A1118] font-black text-xs sm:text-sm px-7 py-3.5 rounded-full shadow-lg transition-all active:scale-95"
+                  className="flex-shrink-0 inline-flex items-center gap-2 bg-[#FFD25E] hover:bg-[#EDC14F] text-[#00153D] font-black text-xs sm:text-sm px-7 py-3.5 rounded-full shadow-lg transition-all active:scale-95"
                 >
                   <span>Begin Your Journey</span>
                   <AnimatedArrow size={14} />
@@ -987,16 +987,16 @@ export default async function CourseDetailPage({ params }: PageProps) {
         </section>
 
         {/* 7. Who Should Apply & Why Choose EEA Goa */}
-        <section className="py-16 sm:py-24 bg-white border-b border-slate-200/80">
+        <section className="py-10 sm:py-14 bg-white border-b border-slate-200/80">
           <div className="max-w-7xl mx-auto px-4 sm:px-8 space-y-12">
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12">
               {/* Who Should Apply */}
               <ScrollReveal
                 variant="fade-up"
-                className="rounded-[32px] bg-[#F8FAFC] border border-slate-200/90 p-8 sm:p-10 space-y-6"
+                className="rounded-[32px] bg-[#FAF9FD] border border-slate-200/90 p-6 sm:p-7 space-y-6"
               >
                 <div className="space-y-2">
-                  <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-slate-200 text-xs font-black text-[#1E6DEB]">
+                  <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-slate-200 text-xs font-black text-[#022653]">
                     <Users className="w-3.5 h-3.5" aria-hidden="true" />
                     <span>ADMISSIONS ELIGIBILITY</span>
                   </div>
@@ -1012,7 +1012,7 @@ export default async function CourseDetailPage({ params }: PageProps) {
                 <ul className="space-y-3.5 text-sm sm:text-base text-slate-700">
                   {course.whoShouldApply.map((item, idx) => (
                     <li key={idx} className="flex items-start gap-3">
-                      <div className="w-5 h-5 rounded-full bg-[#1E6DEB]/15 text-[#1E6DEB] flex items-center justify-center flex-shrink-0 mt-0.5">
+                      <div className="w-5 h-5 rounded-full bg-[#022653]/15 text-[#022653] flex items-center justify-center flex-shrink-0 mt-0.5">
                         <CheckCircle2
                           className="w-3.5 h-3.5"
                           aria-hidden="true"
@@ -1035,10 +1035,10 @@ export default async function CourseDetailPage({ params }: PageProps) {
               <ScrollReveal
                 variant="fade-up"
                 delay={0.1}
-                className="rounded-[32px] bg-gradient-to-br from-[#1E6DEB] to-[#1351C7] text-white p-8 sm:p-10 shadow-xl space-y-6 flex flex-col justify-between"
+                className="rounded-[32px] bg-gradient-to-br from-[#022653] to-[#00153D] text-white p-6 sm:p-7 shadow-xl space-y-6 flex flex-col justify-between"
               >
                 <div className="space-y-4">
-                  <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/20 border border-white/30 text-xs font-black text-[#D4F85A]">
+                  <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/20 border border-white/30 text-xs font-black text-[#FFD25E]">
                     <GraduationCap className="w-3.5 h-3.5" aria-hidden="true" />
                     <span>WHY EXCELLENCE EDUCATION ACADEMY</span>
                   </div>
@@ -1052,7 +1052,7 @@ export default async function CourseDetailPage({ params }: PageProps) {
 
                 <div className="pt-4 border-t border-white/20 space-y-4">
                   <div className="flex items-center gap-3 text-xs sm:text-sm font-semibold text-white/90">
-                    <MapPin className="w-4 h-4 text-[#D4F85A] flex-shrink-0" />
+                    <MapPin className="w-4 h-4 text-[#FFD25E] flex-shrink-0" />
                     <span>
                       Excellence Education Academy, Near Goa Beach &amp; Luxury
                       Resorts Hub
@@ -1061,7 +1061,7 @@ export default async function CourseDetailPage({ params }: PageProps) {
 
                   <Link
                     href={`/enroll?course=${course.id}`}
-                    className="inline-flex items-center gap-2 bg-[#D4F85A] hover:bg-[#c7f445] text-[#0A1118] font-black text-sm px-7 py-3.5 rounded-full shadow-lg transition-all active:scale-95"
+                    className="inline-flex items-center gap-2 bg-[#FFD25E] hover:bg-[#EDC14F] text-[#00153D] font-black text-sm px-7 py-3.5 rounded-full shadow-lg transition-all active:scale-95"
                   >
                     <span>Apply Now for Next Batch</span>
                     <AnimatedArrow size={14} />
@@ -1073,14 +1073,14 @@ export default async function CourseDetailPage({ params }: PageProps) {
         </section>
 
         {/* 8. Direct Admissions Fast Form CTA */}
-        <section className="py-16 sm:py-24 bg-gradient-to-b from-[#F8FAFC] to-white border-b border-slate-200/80">
+        <section className="py-10 sm:py-14 bg-gradient-to-b from-[#FAF9FD] to-white border-b border-slate-200/80">
           <div className="max-w-5xl mx-auto px-4 sm:px-8">
             <ScrollReveal
               variant="fade-up"
-              className="rounded-[36px] bg-white border-2 border-[#1E6DEB]/25 p-8 sm:p-12 shadow-[0_20px_50px_rgba(30,109,235,0.1)] text-center space-y-8"
+              className="rounded-[36px] bg-white border-2 border-[#022653]/25 p-8 sm:p-12 shadow-[0_20px_50px_rgba(2,38,83,0.1)] text-center space-y-8"
             >
-              <div className="max-w-2xl mx-auto space-y-3">
-                <span className="text-xs font-black uppercase tracking-widest text-[#1E6DEB]">
+              <div className="max-w-4xl mx-auto space-y-3">
+                <span className="text-xs font-black uppercase tracking-widest text-[#022653]">
                   ADMISSIONS OPEN • LIMITED SEATS PER BATCH
                 </span>
                 <h2 className="text-3xl sm:text-5xl font-black text-slate-950 tracking-tight">
@@ -1096,7 +1096,7 @@ export default async function CourseDetailPage({ params }: PageProps) {
               <div className="flex flex-wrap items-center justify-center gap-4">
                 <Link
                   href={`/enroll?course=${course.id}`}
-                  className="inline-flex items-center gap-2.5 bg-[#0A1118] hover:bg-[#1E6DEB] text-white font-black text-sm sm:text-base px-9 py-4 rounded-full shadow-xl transition-all duration-200 hover:-translate-y-0.5 active:scale-95"
+                  className="inline-flex items-center gap-2.5 bg-[#00153D] hover:bg-[#022653] text-white font-black text-sm sm:text-base px-9 py-4 rounded-full shadow-xl transition-all duration-200 hover:-translate-y-0.5 active:scale-95"
                 >
                   <span>Complete Online Enrollment</span>
                   <AnimatedArrow size={16} />
@@ -1107,7 +1107,7 @@ export default async function CourseDetailPage({ params }: PageProps) {
                   className="inline-flex items-center gap-2 bg-white hover:bg-slate-50 text-slate-900 border border-slate-300 font-black text-sm sm:text-base px-7 py-4 rounded-full shadow-sm transition-all hover:-translate-y-0.5 active:scale-95"
                 >
                   <Phone
-                    className="w-4 h-4 text-[#1E6DEB]"
+                    className="w-4 h-4 text-[#022653]"
                     aria-hidden="true"
                   />
                   <span>Call +91 96076 22999</span>
@@ -1118,14 +1118,14 @@ export default async function CourseDetailPage({ params }: PageProps) {
         </section>
 
         {/* 9. Related Other Programs */}
-        <section className="py-16 sm:py-24 bg-white border-b border-slate-200/80">
+        <section className="py-10 sm:py-14 bg-white border-b border-slate-200/80">
           <div className="max-w-7xl mx-auto px-4 sm:px-8 space-y-10">
             <ScrollReveal
               variant="fade-up"
               className="flex flex-col sm:flex-row sm:items-end justify-between gap-4"
             >
               <div>
-                <span className="text-xs font-black uppercase tracking-widest text-[#1E6DEB]">
+                <span className="text-xs font-black uppercase tracking-widest text-[#022653]">
                   EXPLORE ALTERNATIVE PATHWAYS
                 </span>
                 <h2 className="text-2xl sm:text-4xl font-black text-slate-950 tracking-tight mt-1">
@@ -1135,7 +1135,7 @@ export default async function CourseDetailPage({ params }: PageProps) {
 
               <Link
                 href="/courses"
-                className="inline-flex items-center gap-1.5 text-sm font-black text-[#1E6DEB] hover:text-[#175CD3] transition-colors"
+                className="inline-flex items-center gap-1.5 text-sm font-black text-[#022653] hover:text-[#001B3F] transition-colors"
               >
                 <span>View All Courses</span>
                 <AnimatedArrow size={14} />
@@ -1146,7 +1146,7 @@ export default async function CourseDetailPage({ params }: PageProps) {
               {relatedCourses.map((rel) => (
                 <StaggerItem
                   key={rel.id}
-                  className="bg-white rounded-3xl overflow-hidden border border-slate-200/90 shadow-xs hover:shadow-lg hover:border-[#1E6DEB]/50 transition-all duration-300 flex flex-col justify-between group"
+                  className="bg-white rounded-3xl overflow-hidden border border-slate-200/90 shadow-xs hover:shadow-lg hover:border-[#022653]/50 transition-all duration-300 flex flex-col justify-between group"
                 >
                   <Link
                     href={`/courses/${rel.slug}`}
@@ -1160,7 +1160,7 @@ export default async function CourseDetailPage({ params }: PageProps) {
                         className="object-cover group-hover:scale-105 transition-transform duration-500"
                         sizes="(max-width: 768px) 100vw, 33vw"
                       />
-                      <div className="absolute top-3 left-3 bg-[#D4F85A] text-[#0A1118] px-3 py-0.5 rounded-full text-[11px] font-black shadow-sm">
+                      <div className="absolute top-3 left-3 bg-[#FFD25E] text-[#00153D] px-3 py-0.5 rounded-full text-[11px] font-black shadow-sm">
                         {rel.level}
                       </div>
                       <div className="absolute top-3 right-3 bg-white/95 text-slate-900 px-3 py-0.5 rounded-full text-[11px] font-black shadow-sm">
@@ -1169,7 +1169,7 @@ export default async function CourseDetailPage({ params }: PageProps) {
                     </div>
 
                     <div className="p-6 space-y-3">
-                      <h3 className="text-lg font-black text-slate-950 tracking-tight group-hover:text-[#1E6DEB] transition-colors leading-snug">
+                      <h3 className="text-lg font-black text-slate-950 tracking-tight group-hover:text-[#022653] transition-colors leading-snug">
                         {rel.shortTitle}
                       </h3>
                       <p className="text-xs sm:text-sm text-slate-600 line-clamp-2 leading-relaxed">
@@ -1181,7 +1181,7 @@ export default async function CourseDetailPage({ params }: PageProps) {
                   <div className="p-6 pt-0 grid grid-cols-2 gap-2 border-t border-slate-100 pt-3.5">
                     <Link
                       href={`/courses/${rel.slug}`}
-                      className="w-full inline-flex items-center justify-center gap-1 text-xs font-black bg-[#F0F6FE] text-[#1E6DEB] hover:bg-[#E0EEFD] py-2 px-3 rounded-full transition-colors"
+                      className="w-full inline-flex items-center justify-center gap-1 text-xs font-black bg-[#EEF2F9] text-[#022653] hover:bg-[#D7E2FF] py-2 px-3 rounded-full transition-colors"
                     >
                       <span>View</span>
                       <AnimatedArrow size={11} boxClassName="h-3 w-3" />
@@ -1189,7 +1189,7 @@ export default async function CourseDetailPage({ params }: PageProps) {
 
                     <Link
                       href={`/enroll?course=${rel.id}`}
-                      className="w-full inline-flex items-center justify-center gap-1 text-xs font-black bg-[#0A1118] text-white hover:bg-[#1E6DEB] py-2 px-3 rounded-full transition-colors"
+                      className="w-full inline-flex items-center justify-center gap-1 text-xs font-black bg-[#00153D] text-white hover:bg-[#022653] py-2 px-3 rounded-full transition-colors"
                     >
                       <span>Enroll</span>
                       <AnimatedArrow size={11} boxClassName="h-3 w-3" />

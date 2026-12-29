@@ -176,12 +176,12 @@ export default function AdmissionForm() {
   return (
     <section
       id="admissions"
-      className="py-12 sm:py-28 bg-[#F8FAFC] border-b border-slate-200/80 scroll-mt-20"
+      className="py-10 sm:py-14 bg-[#FAF9FD] border-b border-slate-200/80 scroll-mt-20"
     >
       <div id="contact" className="max-w-7xl mx-auto px-4 sm:px-8 space-y-8 sm:space-y-14">
         {/* Section Header */}
-        <ScrollReveal variant="fade-up" className="max-w-3xl mx-auto text-center space-y-3 sm:space-y-4">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#F0F6FE] border border-[#1E6DEB]/20 text-xs font-black text-[#1E6DEB] shadow-xs">
+        <ScrollReveal variant="fade-up" className="max-w-5xl mx-auto text-center space-y-3 sm:space-y-4">
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#EEF2F9] border border-[#022653]/20 text-xs font-black text-[#022653] shadow-xs">
             <Sparkles className="w-3.5 h-3.5" />
             <span>ADMISSIONS &amp; CAMPUS VISITS</span>
           </div>
@@ -190,7 +190,7 @@ export default function AdmissionForm() {
             Admissions &amp; Campus Visit
           </h2>
 
-          <p className="text-sm sm:text-base text-slate-600 leading-relaxed max-w-2xl mx-auto font-normal">
+          <p className="text-sm sm:text-base text-slate-600 leading-relaxed max-w-4xl mx-auto font-normal">
             Schedule a personalized campus visit to tour our commercial kitchen training bays and bakery labs, or connect directly with our admissions team via WhatsApp or phone.
           </p>
         </ScrollReveal>
@@ -198,16 +198,16 @@ export default function AdmissionForm() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-10 items-start">
           {/* Left Column: Form Card */}
           <ScrollReveal variant="fade-up" delay={0.1} className="lg:col-span-7">
-            <div className="bg-white rounded-3xl sm:rounded-[32px] p-5 sm:p-10 border border-slate-200/90 shadow-[0_4px_30px_rgba(10,17,24,0.05)]">
+            <div className="bg-white rounded-3xl sm:rounded-[32px] p-5 sm:p-10 border border-slate-200/90 shadow-[0_4px_30px_rgba(0,21,61,0.05)]">
               {submitted ? (
                 <div
                   role="status"
                   aria-live="polite"
-                  className="bg-[#F0F6FE] rounded-2xl p-8 border border-[#1E6DEB]/20 text-center space-y-4"
+                  className="bg-[#EEF2F9] rounded-2xl p-8 border border-[#022653]/20 text-center space-y-4"
                 >
-                  <div className="w-14 h-14 bg-white border border-[#1E6DEB]/30 text-[#1E6DEB] rounded-full flex items-center justify-center mx-auto shadow-sm">
+                  <div className="w-14 h-14 bg-white border border-[#022653]/30 text-[#022653] rounded-full flex items-center justify-center mx-auto shadow-sm">
                     <CheckCircle2
-                      className="w-8 h-8 text-[#1E6DEB]"
+                      className="w-8 h-8 text-[#022653]"
                       aria-hidden="true"
                     />
                   </div>
@@ -230,7 +230,7 @@ export default function AdmissionForm() {
                       setSubmitted(false);
                       setErrorMessage(null);
                     }}
-                    className="inline-flex items-center justify-center px-6 py-2.5 bg-[#0A1118] text-white font-black text-xs rounded-full hover:bg-black transition-colors shadow-sm"
+                    className="inline-flex items-center justify-center px-6 py-2.5 bg-[#00153D] text-white font-black text-xs rounded-full hover:bg-black transition-colors shadow-sm"
                   >
                     Submit another inquiry
                   </button>
@@ -278,7 +278,7 @@ export default function AdmissionForm() {
                       required
                       autoComplete="name"
                       placeholder="e.g. Maria Fernandes"
-                      className="w-full bg-slate-50 text-slate-900 text-sm px-3.5 sm:px-4 py-2 sm:py-3 rounded-full border border-slate-200 focus:border-[#1E6DEB] focus:ring-2 focus:ring-[#1E6DEB]/10 focus:bg-white focus:outline-none transition-all placeholder:text-slate-400 min-h-[40px] sm:min-h-[46px]"
+                      className="w-full bg-slate-50 text-slate-900 text-sm px-3.5 sm:px-4 py-2 sm:py-3 rounded-full border border-slate-200 focus:border-[#022653] focus:ring-2 focus:ring-[#022653]/10 focus:bg-white focus:outline-none transition-all placeholder:text-slate-400 min-h-[40px] sm:min-h-[46px]"
                     />
                   </div>
 
@@ -298,7 +298,7 @@ export default function AdmissionForm() {
                         required
                         autoComplete="email"
                         placeholder="e.g. maria@example.com"
-                        className="w-full bg-slate-50 text-slate-900 text-sm px-3.5 sm:px-4 py-2 sm:py-3 rounded-full border border-slate-200 focus:border-[#1E6DEB] focus:ring-2 focus:ring-[#1E6DEB]/10 focus:bg-white focus:outline-none transition-all placeholder:text-slate-400 min-h-[40px] sm:min-h-[46px]"
+                        className="w-full bg-slate-50 text-slate-900 text-sm px-3.5 sm:px-4 py-2 sm:py-3 rounded-full border border-slate-200 focus:border-[#022653] focus:ring-2 focus:ring-[#022653]/10 focus:bg-white focus:outline-none transition-all placeholder:text-slate-400 min-h-[40px] sm:min-h-[46px]"
                       />
                     </div>
 
@@ -319,7 +319,7 @@ export default function AdmissionForm() {
                         placeholder="10-digit mobile number"
                         pattern="[0-9]{10,12}"
                         aria-describedby="phone-hint"
-                        className="w-full bg-slate-50 text-slate-900 text-sm px-3.5 sm:px-4 py-2 sm:py-3 rounded-full border border-slate-200 focus:border-[#1E6DEB] focus:ring-2 focus:ring-[#1E6DEB]/10 focus:bg-white focus:outline-none transition-all placeholder:text-slate-400 min-h-[40px] sm:min-h-[46px]"
+                        className="w-full bg-slate-50 text-slate-900 text-sm px-3.5 sm:px-4 py-2 sm:py-3 rounded-full border border-slate-200 focus:border-[#022653] focus:ring-2 focus:ring-[#022653]/10 focus:bg-white focus:outline-none transition-all placeholder:text-slate-400 min-h-[40px] sm:min-h-[46px]"
                       />
                     </div>
                   </div>
@@ -357,18 +357,18 @@ export default function AdmissionForm() {
                       aria-describedby={courseError ? errorId : undefined}
                       onClick={() => setDropdownOpen((prev) => !prev)}
                       onKeyDown={handleTriggerKeyDown}
-                      className={`w-full px-3.5 sm:px-4 py-2 sm:py-3 rounded-full border text-left flex items-center justify-between gap-2 sm:gap-3 transition-all min-h-[40px] sm:min-h-[48px] text-xs sm:text-sm cursor-pointer focus-visible:outline-2 focus-visible:outline-[#1E6DEB] focus-visible:outline-offset-2 ${
+                      className={`w-full px-3.5 sm:px-4 py-2 sm:py-3 rounded-full border text-left flex items-center justify-between gap-2 sm:gap-3 transition-all min-h-[40px] sm:min-h-[48px] text-xs sm:text-sm cursor-pointer focus-visible:outline-2 focus-visible:outline-[#022653] focus-visible:outline-offset-2 ${
                         courseError
                           ? "bg-red-50/40 border-red-400 text-slate-900"
                           : dropdownOpen
-                            ? "bg-white border-[#1E6DEB] ring-2 ring-[#1E6DEB]/10 text-slate-900"
+                            ? "bg-white border-[#022653] ring-2 ring-[#022653]/10 text-slate-900"
                             : "bg-slate-50 border-slate-200 hover:border-slate-300 text-slate-900"
                       }`}
                     >
                       <span className="flex items-center gap-2 sm:gap-2.5 min-w-0">
                         {selectedOption ? (
                           <>
-                            <span className="inline-flex items-center px-1.5 sm:px-2 py-0.5 rounded-full bg-[#D4F85A] text-[#0A1118] text-[9px] sm:text-[10px] font-black shrink-0">
+                            <span className="inline-flex items-center px-1.5 sm:px-2 py-0.5 rounded-full bg-[#FFD25E] text-[#00153D] text-[9px] sm:text-[10px] font-black shrink-0">
                               {selectedOption.level}
                             </span>
                             <span className="font-semibold text-slate-900 truncate">
@@ -381,7 +381,7 @@ export default function AdmissionForm() {
                       </span>
                       <ChevronDown
                         className={`w-4 h-4 text-slate-500 shrink-0 transition-transform duration-200 ${
-                          dropdownOpen ? "rotate-180 text-[#1E6DEB]" : ""
+                          dropdownOpen ? "rotate-180 text-[#022653]" : ""
                         }`}
                         aria-hidden="true"
                       />
@@ -405,7 +405,7 @@ export default function AdmissionForm() {
                               : { opacity: 0, y: -4, scale: 0.98 }
                           }
                           transition={{ duration: 0.16, ease: "easeOut" }}
-                          className="absolute left-0 right-0 top-full mt-2 z-50 bg-white rounded-3xl border border-slate-200 shadow-[0_20px_50px_rgba(10,17,24,0.14)] p-2 max-h-80 overflow-y-auto space-y-1"
+                          className="absolute left-0 right-0 top-full mt-2 z-50 bg-white rounded-3xl border border-slate-200 shadow-[0_20px_50px_rgba(0,21,61,0.14)] p-2 max-h-80 overflow-y-auto space-y-1"
                         >
                           {COURSE_OPTIONS.map((option, idx) => {
                             const Icon = option.icon;
@@ -421,7 +421,7 @@ export default function AdmissionForm() {
                                 onClick={() => selectCourse(option.value, idx)}
                                 className={`flex items-center justify-between gap-2.5 sm:gap-3 px-2.5 sm:px-3.5 py-2 sm:py-2.5 rounded-2xl cursor-pointer transition-colors min-h-[40px] sm:min-h-[48px] ${
                                   isSelected
-                                    ? "bg-[#F0F6FE] text-[#1E6DEB] font-bold"
+                                    ? "bg-[#EEF2F9] text-[#022653] font-bold"
                                     : isHighlighted
                                       ? "bg-slate-50 text-slate-950"
                                       : "text-slate-800 hover:bg-slate-50"
@@ -431,7 +431,7 @@ export default function AdmissionForm() {
                                   <span
                                     className={`w-7 h-7 sm:w-8 sm:h-8 rounded-xl flex items-center justify-center shrink-0 ${
                                       isSelected
-                                        ? "bg-[#1E6DEB] text-white"
+                                        ? "bg-[#022653] text-white"
                                         : "bg-slate-100 text-slate-600"
                                     }`}
                                   >
@@ -441,7 +441,7 @@ export default function AdmissionForm() {
                                     />
                                   </span>
                                   <span className="min-w-0">
-                                    <span className="block text-[9px] sm:text-[10px] font-black uppercase tracking-wider text-[#1E6DEB]">
+                                    <span className="block text-[9px] sm:text-[10px] font-black uppercase tracking-wider text-[#022653]">
                                       {option.level}
                                     </span>
                                     <span className="block text-[11px] sm:text-sm leading-snug">
@@ -450,7 +450,7 @@ export default function AdmissionForm() {
                                   </span>
                                 </span>
                                 {isSelected && (
-                                  <span className="w-5 h-5 rounded-full bg-[#D4F85A] text-[#0A1118] flex items-center justify-center shrink-0">
+                                  <span className="w-5 h-5 rounded-full bg-[#FFD25E] text-[#00153D] flex items-center justify-center shrink-0">
                                     <Check
                                       className="w-3.5 h-3.5"
                                       aria-hidden="true"
@@ -488,7 +488,7 @@ export default function AdmissionForm() {
                       name="queries"
                       rows={2}
                       placeholder="Share your background, cruise aspirations, or questions..."
-                      className="w-full bg-slate-50 text-slate-900 text-sm px-3.5 sm:px-4 py-2 sm:py-3 rounded-xl sm:rounded-2xl border border-slate-200 focus:border-[#1E6DEB] focus:ring-2 focus:ring-[#1E6DEB]/10 focus:bg-white focus:outline-none transition-all placeholder:text-slate-400 min-h-[68px] sm:min-h-[88px]"
+                      className="w-full bg-slate-50 text-slate-900 text-sm px-3.5 sm:px-4 py-2 sm:py-3 rounded-xl sm:rounded-2xl border border-slate-200 focus:border-[#022653] focus:ring-2 focus:ring-[#022653]/10 focus:bg-white focus:outline-none transition-all placeholder:text-slate-400 min-h-[68px] sm:min-h-[88px]"
                     />
                   </div>
 
@@ -497,14 +497,14 @@ export default function AdmissionForm() {
                     <button
                       type="submit"
                       disabled={submitting}
-                      className="w-full inline-flex items-center justify-center gap-2 bg-[#D4F85A] hover:bg-[#c7f445] disabled:opacity-70 text-[#0A1118] font-black text-sm py-3 sm:py-4 px-5 sm:px-6 rounded-full shadow-[0_8px_24px_rgba(212,248,90,0.35)] hover:shadow-[0_12px_28px_rgba(212,248,90,0.45)] transition-all min-h-[44px] sm:min-h-[48px] active:scale-95"
+                      className="w-full inline-flex items-center justify-center gap-2 bg-[#FFD25E] hover:bg-[#EDC14F] disabled:opacity-70 text-[#00153D] font-black text-sm py-3 sm:py-4 px-5 sm:px-6 rounded-full shadow-[0_8px_24px_rgba(255,210,94,0.35)] hover:shadow-[0_12px_28px_rgba(255,210,94,0.45)] transition-all min-h-[44px] sm:min-h-[48px] active:scale-95"
                     >
                       {submitting ? (
                         <span>Submitting Application...</span>
                       ) : (
                         <>
                           <span>Submit Application</span>
-                          <AnimatedArrow size={15} className="text-[#0A1118]" />
+                          <AnimatedArrow size={15} className="text-[#00153D]" />
                         </>
                       )}
                     </button>
@@ -513,7 +513,7 @@ export default function AdmissionForm() {
                       <Link
                         href="/privacy-policy"
                         target="_blank"
-                        className="text-[#1E6DEB] font-bold underline hover:text-[#1351C7] transition-colors"
+                        className="text-[#022653] font-bold underline hover:text-[#00153D] transition-colors"
                       >
                         Privacy Policy
                       </Link>{" "}
@@ -521,7 +521,7 @@ export default function AdmissionForm() {
                       <Link
                         href="/terms-of-admission"
                         target="_blank"
-                        className="text-[#1E6DEB] font-bold underline hover:text-[#1351C7] transition-colors"
+                        className="text-[#022653] font-bold underline hover:text-[#00153D] transition-colors"
                       >
                         Terms &amp; Conditions
                       </Link>
@@ -558,9 +558,9 @@ export default function AdmissionForm() {
               <AnimatedArrow size={16} className="text-white group-hover:translate-x-1 transition-transform" />
             </a>
 
-            <div className="bg-white rounded-2xl sm:rounded-[28px] p-4 sm:p-7 border border-slate-200/90 shadow-[0_4px_20px_rgba(10,17,24,0.03)] hover:shadow-md hover:border-[#1E6DEB]/40 transition-all space-y-2">
+            <div className="bg-white rounded-2xl sm:rounded-[28px] p-4 sm:p-7 border border-slate-200/90 shadow-[0_4px_20px_rgba(0,21,61,0.03)] hover:shadow-md hover:border-[#022653]/40 transition-all space-y-2">
               <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-xl bg-[#F0F6FE] border border-[#1E6DEB]/20 text-[#1E6DEB] flex items-center justify-center shadow-xs shrink-0">
+                <div className="w-10 h-10 rounded-xl bg-[#EEF2F9] border border-[#022653]/20 text-[#022653] flex items-center justify-center shadow-xs shrink-0">
                   <Mail className="w-5 h-5" aria-hidden="true" />
                 </div>
                 <div className="min-w-0">
@@ -569,7 +569,7 @@ export default function AdmissionForm() {
                   </h3>
                   <a
                     href="mailto:contact@exceleduacademy.com"
-                    className="text-sm sm:text-base font-bold text-slate-950 hover:text-[#1E6DEB] transition-colors block mt-0.5 truncate"
+                    className="text-sm sm:text-base font-bold text-slate-950 hover:text-[#022653] transition-colors block mt-0.5 truncate"
                   >
                     contact@exceleduacademy.com
                   </a>
@@ -577,9 +577,9 @@ export default function AdmissionForm() {
               </div>
             </div>
 
-            <div className="bg-white rounded-2xl sm:rounded-[28px] p-4 sm:p-7 border border-slate-200/90 shadow-[0_4px_20px_rgba(10,17,24,0.03)] hover:shadow-md hover:border-[#1E6DEB]/40 transition-all space-y-2">
+            <div className="bg-white rounded-2xl sm:rounded-[28px] p-4 sm:p-7 border border-slate-200/90 shadow-[0_4px_20px_rgba(0,21,61,0.03)] hover:shadow-md hover:border-[#022653]/40 transition-all space-y-2">
               <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-xl bg-[#D4F85A] text-[#0A1118] flex items-center justify-center shadow-xs font-black shrink-0">
+                <div className="w-10 h-10 rounded-xl bg-[#FFD25E] text-[#00153D] flex items-center justify-center shadow-xs font-black shrink-0">
                   <Phone className="w-5 h-5" aria-hidden="true" />
                 </div>
                 <div>
@@ -588,13 +588,13 @@ export default function AdmissionForm() {
                   </h3>
                   <a
                     href="tel:+918329208271"
-                    className="text-sm sm:text-base font-bold text-slate-950 hover:text-[#1E6DEB] transition-colors block mt-0.5"
+                    className="text-sm sm:text-base font-bold text-slate-950 hover:text-[#022653] transition-colors block mt-0.5"
                   >
                     +91 8329208271
                   </a>
                   <a
                     href="tel:+918322418414"
-                    className="text-sm sm:text-base font-bold text-slate-950 hover:text-[#1E6DEB] transition-colors block mt-0.5"
+                    className="text-sm sm:text-base font-bold text-slate-950 hover:text-[#022653] transition-colors block mt-0.5"
                   >
                     0832 2418414
                   </a>
@@ -602,9 +602,9 @@ export default function AdmissionForm() {
               </div>
             </div>
 
-            <div className="bg-white rounded-2xl sm:rounded-[28px] p-4 sm:p-7 border border-slate-200/90 shadow-[0_4px_20px_rgba(10,17,24,0.03)] hover:shadow-md hover:border-[#1E6DEB]/40 transition-all space-y-2">
+            <div className="bg-white rounded-2xl sm:rounded-[28px] p-4 sm:p-7 border border-slate-200/90 shadow-[0_4px_20px_rgba(0,21,61,0.03)] hover:shadow-md hover:border-[#022653]/40 transition-all space-y-2">
               <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-xl bg-[#F0F6FE] border border-[#1E6DEB]/20 text-[#1E6DEB] flex items-center justify-center shadow-xs shrink-0">
+                <div className="w-10 h-10 rounded-xl bg-[#EEF2F9] border border-[#022653]/20 text-[#022653] flex items-center justify-center shadow-xs shrink-0">
                   <MapPin className="w-5 h-5" aria-hidden="true" />
                 </div>
                 <div>
@@ -623,9 +623,9 @@ export default function AdmissionForm() {
               </div>
             </div>
 
-            <div className="bg-white rounded-2xl sm:rounded-[28px] p-4 sm:p-7 border border-slate-200/90 shadow-[0_4px_20px_rgba(10,17,24,0.03)] hover:shadow-md hover:border-[#1E6DEB]/40 transition-all space-y-2">
+            <div className="bg-white rounded-2xl sm:rounded-[28px] p-4 sm:p-7 border border-slate-200/90 shadow-[0_4px_20px_rgba(0,21,61,0.03)] hover:shadow-md hover:border-[#022653]/40 transition-all space-y-2">
               <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-xl bg-[#D4F85A] text-[#0A1118] flex items-center justify-center shadow-xs font-black shrink-0">
+                <div className="w-10 h-10 rounded-xl bg-[#FFD25E] text-[#00153D] flex items-center justify-center shadow-xs font-black shrink-0">
                   <Clock className="w-5 h-5" aria-hidden="true" />
                 </div>
                 <div>

@@ -31,12 +31,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 0.85,
     },
-    {
-      url: `${SITE_URL}/why-us`,
-      lastModified: SITE_LAST_MODIFIED,
-      changeFrequency: "monthly",
-      priority: 0.85,
-    },
+    // {
+    //   url: `${SITE_URL}/why-us`,
+    //   lastModified: SITE_LAST_MODIFIED,
+    //   changeFrequency: "monthly",
+    //   priority: 0.85,
+    // },
     {
       url: `${SITE_URL}/blogs`,
       lastModified: SITE_LAST_MODIFIED,

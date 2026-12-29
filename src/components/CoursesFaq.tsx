@@ -15,21 +15,21 @@ export default function CoursesFaq({ faqs }: { faqs: FaqItem[] }) {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
 
   return (
-    <section className="py-16 sm:py-24 bg-[#F8FAFC] border-b border-slate-200/80">
-      <div className="max-w-4xl mx-auto px-4 sm:px-8 space-y-10 sm:space-y-12">
+    <section className="py-10 sm:py-14 bg-[#FAF9FD] border-b border-slate-200/80">
+      <div className="max-w-4xl mx-auto px-4 sm:px-8 space-y-6 sm:space-y-8">
         {/* Section Header */}
         <div className="text-center space-y-4">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-slate-200 text-xs font-black text-[#1E6DEB] shadow-xs">
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-slate-200 text-xs font-black text-[#022653] shadow-xs">
             <HelpCircle className="w-3.5 h-3.5" aria-hidden="true" />
             <span>COURSE ADMISSIONS FAQ</span>
           </div>
 
           <h2 className="text-3xl sm:text-5xl font-black tracking-tight text-slate-950">
             Frequently Asked Questions{" "}
-            <span className="text-[#1E6DEB]">About Our Goa Courses</span>
+            <span className="text-[#022653]">About Our Goa Courses</span>
           </h2>
 
-          <p className="text-base sm:text-lg text-slate-600 max-w-2xl mx-auto font-normal">
+          <p className="text-base sm:text-lg text-slate-600 max-w-4xl mx-auto font-normal">
             Clear answers on CTH-UK accreditation, eligibility, practical
             training, and international placements.
           </p>
@@ -44,7 +44,7 @@ export default function CoursesFaq({ faqs }: { faqs: FaqItem[] }) {
                 key={faq.question}
                 className={`rounded-2xl sm:rounded-3xl border transition-all duration-200 overflow-hidden ${
                   isOpen
-                    ? "bg-white border-[#1E6DEB]/35 shadow-[0_12px_32px_rgba(30,109,235,0.08)]"
+                    ? "bg-white border-[#022653]/35 shadow-[0_12px_32px_rgba(2,38,83,0.08)]"
                     : "bg-white border-slate-200/90 hover:border-slate-300 shadow-xs"
                 }`}
               >
@@ -52,14 +52,14 @@ export default function CoursesFaq({ faqs }: { faqs: FaqItem[] }) {
                   type="button"
                   onClick={() => setOpenIndex(isOpen ? null : idx)}
                   aria-expanded={isOpen}
-                  className="w-full flex items-center justify-between gap-4 p-5 sm:p-6 text-left cursor-pointer focus-visible:outline-2 focus-visible:outline-[#1E6DEB] focus-visible:outline-offset-[-2px]"
+                  className="w-full flex items-center justify-between gap-4 p-5 sm:p-6 text-left cursor-pointer focus-visible:outline-2 focus-visible:outline-[#022653] focus-visible:outline-offset-[-2px]"
                 >
                   <div className="flex items-center gap-3.5 sm:gap-4 min-w-0">
                     <span
                       className={`w-8 h-8 rounded-xl text-xs font-black flex items-center justify-center shrink-0 transition-colors ${
                         isOpen
-                          ? "bg-[#1E6DEB] text-white"
-                          : "bg-[#F0F6FE] text-[#1E6DEB]"
+                          ? "bg-[#022653] text-white"
+                          : "bg-[#EEF2F9] text-[#022653]"
                       }`}
                     >
                       0{idx + 1}
@@ -72,7 +72,7 @@ export default function CoursesFaq({ faqs }: { faqs: FaqItem[] }) {
                   <span
                     className={`w-9 h-9 rounded-full flex items-center justify-center shrink-0 transition-all duration-200 ${
                       isOpen
-                        ? "bg-[#D4F85A] text-[#0A1118] rotate-180"
+                        ? "bg-[#FFD25E] text-[#00153D] rotate-180"
                         : "bg-slate-100 text-slate-600"
                     }`}
                   >
@@ -103,7 +103,7 @@ export default function CoursesFaq({ faqs }: { faqs: FaqItem[] }) {
         </div>
 
         {/* Bottom Action Bar */}
-        <div className="rounded-3xl bg-[#0A1118] text-white p-6 sm:p-8 flex flex-col sm:flex-row items-center justify-between gap-5 shadow-lg">
+        <div className="rounded-3xl bg-[#00153D] text-white p-6 sm:p-8 flex flex-col sm:flex-row items-center justify-between gap-5 shadow-lg">
           <div className="text-center sm:text-left space-y-1">
             <h3 className="text-lg sm:text-xl font-black tracking-tight">
               Still have questions about admissions?
@@ -117,7 +117,7 @@ export default function CoursesFaq({ faqs }: { faqs: FaqItem[] }) {
           <div className="flex flex-wrap items-center justify-center gap-3 shrink-0">
             <Link
               href="/enroll"
-              className="group inline-flex items-center gap-2 bg-[#D4F85A] hover:bg-[#c7f445] text-[#0A1118] font-black text-xs sm:text-sm px-5 py-3 rounded-full transition-colors"
+              className="group inline-flex items-center gap-2 bg-[#FFD25E] hover:bg-[#EDC14F] text-[#00153D] font-black text-xs sm:text-sm px-5 py-3 rounded-full transition-colors"
             >
               <span>Apply Now</span>
               <AnimatedArrow size={14} />

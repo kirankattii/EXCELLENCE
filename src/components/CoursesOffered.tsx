@@ -279,15 +279,15 @@ export default function CoursesOffered() {
   return (
     <section
       id="courses"
-      className="py-12 sm:py-24 bg-white border-b border-slate-200/80 overflow-x-clip"
+      className="py-10 sm:py-14 bg-white border-b border-slate-200/80 overflow-x-clip"
     >
-      <div className="max-w-7xl mx-auto px-4 sm:px-8 space-y-6 sm:space-y-12">
+      <div className="max-w-7xl mx-auto px-4 sm:px-8 space-y-6 sm:space-y-8">
         {/* Section Header */}
         <ScrollReveal
           variant="fade-up"
-          className="max-w-3xl mx-auto text-center space-y-3 sm:space-y-4"
+          className="max-w-5xl mx-auto text-center space-y-3 sm:space-y-4"
         >
-          <div className="inline-flex items-center gap-2 px-3.5 sm:px-4 py-1 sm:py-1.5 rounded-full bg-[#F0F6FE] border border-[#1E6DEB]/20 text-[11px] sm:text-xs font-black text-[#1E6DEB] shadow-xs">
+          <div className="inline-flex items-center gap-2 px-3.5 sm:px-4 py-1 sm:py-1.5 rounded-full bg-[#EEF2F9] border border-[#022653]/20 text-[11px] sm:text-xs font-black text-[#022653] shadow-xs">
             <Award className="w-3.5 h-3.5" aria-hidden="true" />
             <span>CTH ACCREDITED VOCATIONAL PATHWAYS</span>
           </div>
@@ -306,7 +306,7 @@ export default function CoursesOffered() {
             Courses Offered
           </h2>
 
-          <p className="text-xs sm:text-base font-extrabold text-[#1E6DEB] uppercase tracking-wider">
+          <p className="text-xs sm:text-base font-extrabold text-[#022653] uppercase tracking-wider">
             Goa&apos;s First CTH-Accredited Culinary &amp; Hospitality Institute
           </p>
 
@@ -328,12 +328,12 @@ export default function CoursesOffered() {
           {/* Top Controls Bar: Program Summary + Highlighted Prev/Next Arrows */}
           <div className="flex items-center justify-between gap-3">
             <div className="flex items-center gap-2.5">
-              <span className="inline-flex items-center px-3 py-1 rounded-full bg-[#F0F6FE] border border-[#1E6DEB]/25 text-[11px] font-black text-[#1E6DEB]">
+              <span className="inline-flex items-center px-3 py-1 rounded-full bg-[#EEF2F9] border border-[#022653]/25 text-[11px] font-black text-[#022653]">
                 {summaryLabel}
               </span>
               <Link
                 href="/courses"
-                className="text-xs font-bold text-slate-500 hover:text-[#1E6DEB] transition-colors hidden sm:inline-flex items-center gap-1"
+                className="text-xs font-bold text-slate-500 hover:text-[#022653] transition-colors hidden sm:inline-flex items-center gap-1"
               >
                 <span>Compare All Courses</span>
                 <AnimatedArrow size={14} boxClassName="h-4 w-4" />
@@ -346,7 +346,7 @@ export default function CoursesOffered() {
                 onClick={() => scrollToStep(metrics.activeStep - 1)}
                 disabled={!metrics.canScrollPrev}
                 aria-label="Previous courses"
-                className="w-9 h-9 sm:w-11 sm:h-11 rounded-full bg-[#D4F85A] hover:bg-[#c7f445] text-[#0A1118] border border-[#0A1118]/15 shadow-[0_4px_14px_rgba(212,248,90,0.45)] disabled:bg-slate-100 disabled:text-slate-300 disabled:border-slate-200 disabled:shadow-none disabled:pointer-events-none flex items-center justify-center transition-all cursor-pointer active:scale-95"
+                className="w-9 h-9 sm:w-11 sm:h-11 rounded-full bg-[#FFD25E] hover:bg-[#EDC14F] text-[#00153D] border border-[#00153D]/15 shadow-[0_4px_14px_rgba(255,210,94,0.45)] disabled:bg-slate-100 disabled:text-slate-300 disabled:border-slate-200 disabled:shadow-none disabled:pointer-events-none flex items-center justify-center transition-all cursor-pointer active:scale-95"
               >
                 <ChevronLeft
                   className="w-4 h-4 sm:w-5 sm:h-5"
@@ -359,7 +359,7 @@ export default function CoursesOffered() {
                 onClick={() => scrollToStep(metrics.activeStep + 1)}
                 disabled={!metrics.canScrollNext}
                 aria-label="Next courses"
-                className="w-9 h-9 sm:w-11 sm:h-11 rounded-full bg-[#D4F85A] hover:bg-[#c7f445] text-[#0A1118] border border-[#0A1118]/15 shadow-[0_4px_14px_rgba(212,248,90,0.45)] disabled:bg-slate-100 disabled:text-slate-300 disabled:border-slate-200 disabled:shadow-none disabled:pointer-events-none flex items-center justify-center transition-all cursor-pointer active:scale-95"
+                className="w-9 h-9 sm:w-11 sm:h-11 rounded-full bg-[#FFD25E] hover:bg-[#EDC14F] text-[#00153D] border border-[#00153D]/15 shadow-[0_4px_14px_rgba(255,210,94,0.45)] disabled:bg-slate-100 disabled:text-slate-300 disabled:border-slate-200 disabled:shadow-none disabled:pointer-events-none flex items-center justify-center transition-all cursor-pointer active:scale-95"
               >
                 <ChevronRight
                   className="w-4 h-4 sm:w-5 sm:h-5"
@@ -386,7 +386,7 @@ export default function CoursesOffered() {
                 scrollToStep(metrics.activeStep + 1);
               }
             }}
-            className="flex gap-3.5 sm:gap-6 lg:gap-7 overflow-x-auto snap-x snap-mandatory scroll-px-4 sm:scroll-px-1 scroll-smooth no-scrollbar -mx-4 px-4 sm:mx-0 sm:px-1 py-2 sm:py-3 focus-visible:outline-2 focus-visible:outline-[#1E6DEB] focus-visible:outline-offset-4 rounded-3xl"
+            className="flex gap-3.5 sm:gap-6 lg:gap-7 overflow-x-auto snap-x snap-mandatory scroll-px-4 sm:scroll-px-1 scroll-smooth no-scrollbar -mx-4 px-4 sm:mx-0 sm:px-1 py-2 sm:py-3 focus-visible:outline-2 focus-visible:outline-[#022653] focus-visible:outline-offset-4 rounded-3xl"
           >
             {COURSES.map((course, idx) => {
               const Icon = course.icon;
@@ -396,31 +396,31 @@ export default function CoursesOffered() {
                   ref={(el) => {
                     cardRefs.current[idx] = el;
                   }}
-                  className="w-[82vw] max-w-[310px] sm:w-[340px] sm:max-w-none lg:w-[calc((100%-3.5rem)/3)] shrink-0 snap-start bg-white rounded-2xl sm:rounded-[32px] p-4 sm:p-8 border border-slate-200/90 shadow-[0_4px_20px_rgba(10,17,24,0.04)] hover:shadow-[0_16px_40px_rgba(30,109,235,0.12)] hover:border-[#1E6DEB]/50 transition-all duration-300 flex flex-col justify-between group"
+                  className="w-[82vw] max-w-[310px] sm:w-[340px] sm:max-w-none lg:w-[calc((100%-3.5rem)/3)] shrink-0 snap-start bg-white rounded-2xl sm:rounded-[32px] p-4 sm:p-8 border border-slate-200/90 shadow-[0_4px_20px_rgba(0,21,61,0.04)] hover:shadow-[0_16px_40px_rgba(2,38,83,0.12)] hover:border-[#022653]/50 transition-all duration-300 flex flex-col justify-between group"
                 >
                   <div className="space-y-3 sm:space-y-5">
                     {/* Top Bar with Icon & Tag */}
                     <div className="flex items-center justify-between">
-                      <div className="w-9 h-9 sm:w-12 sm:h-12 rounded-xl sm:rounded-2xl bg-[#D4F85A] text-[#0A1118] flex items-center justify-center font-black shadow-sm group-hover:scale-105 transition-transform">
+                      <div className="w-9 h-9 sm:w-12 sm:h-12 rounded-xl sm:rounded-2xl bg-[#FFD25E] text-[#00153D] flex items-center justify-center font-black shadow-sm group-hover:scale-105 transition-transform">
                         <Icon
                           className="w-4 h-4 sm:w-6 sm:h-6"
                           aria-hidden="true"
                         />
                       </div>
-                      <span className="text-[10px] sm:text-xs font-black text-[#0A1118] bg-[#D4F85A] px-2.5 sm:px-3 py-0.5 sm:py-1 rounded-full">
+                      <span className="text-[10px] sm:text-xs font-black text-[#00153D] bg-[#FFD25E] px-2.5 sm:px-3 py-0.5 sm:py-1 rounded-full">
                         {course.tag}
                       </span>
                     </div>
 
                     <div>
-                      <span className="text-[10px] sm:text-[11px] font-black uppercase tracking-wider text-[#1E6DEB]">
+                      <span className="text-[10px] sm:text-[11px] font-black uppercase tracking-wider text-[#022653]">
                         {course.duration}
                       </span>
                       <Link
                         href={COURSE_SLUGS[course.id] || "/courses"}
                         className="block hover:underline"
                       >
-                        <h3 className="text-base sm:text-xl font-black text-slate-950 tracking-tight leading-snug mt-0.5 sm:mt-1 group-hover:text-[#1E6DEB] transition-colors">
+                        <h3 className="text-base sm:text-xl font-black text-slate-950 tracking-tight leading-snug mt-0.5 sm:mt-1 group-hover:text-[#022653] transition-colors">
                           {course.title}
                         </h3>
                       </Link>
@@ -442,7 +442,7 @@ export default function CoursesOffered() {
                         {course.skills.map((skill, sIdx) => (
                           <li key={sIdx} className="flex items-center gap-2">
                             <CheckCircle2
-                              className="w-3.5 h-3.5 text-[#1E6DEB] flex-shrink-0"
+                              className="w-3.5 h-3.5 text-[#022653] flex-shrink-0"
                               aria-hidden="true"
                             />
                             <span className="truncate">{skill}</span>
@@ -456,7 +456,7 @@ export default function CoursesOffered() {
                   <div className="pt-4 sm:pt-6 grid grid-cols-2 gap-2 sm:gap-2.5 items-center">
                     <Link
                       href={COURSE_SLUGS[course.id] || "/courses"}
-                      className="w-full inline-flex items-center justify-center gap-1 sm:gap-1.5 bg-[#F0F6FE] hover:bg-[#E0EEFD] border border-[#1E6DEB]/25 text-[#1E6DEB] hover:text-[#175CD3] font-black text-[11px] sm:text-xs py-2.5 sm:py-3 px-2 sm:px-3 rounded-full transition-all duration-200 text-center"
+                      className="w-full inline-flex items-center justify-center gap-1 sm:gap-1.5 bg-[#EEF2F9] hover:bg-[#D7E2FF] border border-[#022653]/25 text-[#022653] hover:text-[#001B3F] font-black text-[11px] sm:text-xs py-2.5 sm:py-3 px-2 sm:px-3 rounded-full transition-all duration-200 text-center"
                     >
                       <span className="truncate">Course Details</span>
                       <AnimatedArrow
@@ -467,13 +467,13 @@ export default function CoursesOffered() {
 
                     <Link
                       href={`/enroll?course=${course.id}`}
-                      className="w-full inline-flex items-center justify-center gap-1 sm:gap-1.5 bg-[#0A1118] hover:bg-black text-white font-black text-[11px] sm:text-xs py-2.5 sm:py-3 px-2 sm:px-3 rounded-full shadow-md transition-all duration-200 active:scale-95 group-hover:bg-[#1E6DEB] text-center"
+                      className="w-full inline-flex items-center justify-center gap-1 sm:gap-1.5 bg-[#00153D] hover:bg-black text-white font-black text-[11px] sm:text-xs py-2.5 sm:py-3 px-2 sm:px-3 rounded-full shadow-md transition-all duration-200 active:scale-95 group-hover:bg-[#022653] text-center"
                     >
                       <span className="truncate">Apply Now</span>
                       <AnimatedArrow
                         size={12}
                         boxClassName="h-3.5 w-3.5 shrink-0"
-                        className="text-[#D4F85A] group-hover:text-white"
+                        className="text-[#FFD25E] group-hover:text-white"
                       />
                     </Link>
                   </div>
@@ -495,7 +495,7 @@ export default function CoursesOffered() {
                   aria-current={isActive ? "true" : undefined}
                   className={`h-2 rounded-full transition-all duration-300 cursor-pointer ${
                     isActive
-                      ? "w-7 bg-[#1E6DEB]"
+                      ? "w-7 bg-[#022653]"
                       : "w-2 bg-slate-300 hover:bg-slate-400"
                   }`}
                 />

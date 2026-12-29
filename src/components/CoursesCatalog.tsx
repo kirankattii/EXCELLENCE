@@ -93,7 +93,7 @@ export default function CoursesCatalog() {
       <ScrollReveal variant="fade-up" className="space-y-4 sm:space-y-5 pb-6 border-b border-slate-200/80">
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
           <div>
-            <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#F0F6FE] border border-[#1E6DEB]/20 text-[11px] sm:text-xs font-black uppercase tracking-widest text-[#1E6DEB]">
+            <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#EEF2F9] border border-[#022653]/20 text-[11px] sm:text-xs font-black uppercase tracking-widest text-[#022653]">
               <Sparkles className="w-3.5 h-3.5" aria-hidden="true" />
               <span>CTH-UK ACCREDITED CURRICULUM</span>
             </div>
@@ -102,7 +102,7 @@ export default function CoursesCatalog() {
             </h2>
           </div>
           <p className="text-xs sm:text-sm font-bold text-slate-500 whitespace-nowrap">
-            Showing <span className="text-[#1E6DEB] font-black">{visibleCourses.length}</span> of {COURSE_PROGRAMS.length} Courses
+            Showing <span className="text-[#022653] font-black">{visibleCourses.length}</span> of {COURSE_PROGRAMS.length} Courses
           </p>
         </div>
 
@@ -124,15 +124,15 @@ export default function CoursesCatalog() {
                   onClick={() => setActiveTrack(tab.id)}
                   className={`text-xs font-black px-4 py-2.5 rounded-full transition-all duration-200 cursor-pointer flex items-center gap-2 shrink-0 whitespace-nowrap active:scale-95 ${
                     isActive
-                      ? "bg-[#0A1118] text-[#D4F85A] shadow-md shadow-slate-950/10 ring-2 ring-[#0A1118]/10"
-                      : "bg-white text-slate-700 border border-slate-200/90 hover:border-[#1E6DEB]/40 hover:text-[#1E6DEB] shadow-2xs"
+                      ? "bg-[#00153D] text-[#FFD25E] shadow-md shadow-slate-950/10 ring-2 ring-[#00153D]/10"
+                      : "bg-white text-slate-700 border border-slate-200/90 hover:border-[#022653]/40 hover:text-[#022653] shadow-2xs"
                   }`}
                 >
                   <span>{tab.label}</span>
                   <span
                     className={`text-[10px] font-black px-2 py-0.5 rounded-full min-w-[20px] text-center transition-colors ${
                       isActive
-                        ? "bg-[#D4F85A] text-[#0A1118]"
+                        ? "bg-[#FFD25E] text-[#00153D]"
                         : "bg-slate-100 text-slate-600"
                     }`}
                   >
@@ -150,7 +150,7 @@ export default function CoursesCatalog() {
         {visibleCourses.map((course) => (
           <StaggerItem
             key={course.id}
-            className="bg-white rounded-[32px] overflow-hidden border border-slate-200/90 shadow-[0_4px_24px_rgba(10,17,24,0.04)] hover:shadow-[0_20px_48px_rgba(30,109,235,0.12)] hover:border-[#1E6DEB]/50 transition-all duration-300 flex flex-col justify-between group cursor-pointer"
+            className="bg-white rounded-[32px] overflow-hidden border border-slate-200/90 shadow-[0_4px_24px_rgba(0,21,61,0.04)] hover:shadow-[0_20px_48px_rgba(2,38,83,0.12)] hover:border-[#022653]/50 transition-all duration-300 flex flex-col justify-between group cursor-pointer"
             onClick={() => router.push(`/courses/${course.slug}`)}
           >
             <div>
@@ -163,10 +163,10 @@ export default function CoursesCatalog() {
                   className="object-cover group-hover:scale-105 transition-transform duration-500"
                   sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#0A1118]/70 via-transparent to-transparent" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#00153D]/70 via-transparent to-transparent" />
 
                 <div className="absolute top-4 left-4 right-4 flex items-center justify-between gap-2">
-                  <span className="inline-flex items-center gap-1.5 bg-[#D4F85A] text-[#0A1118] px-3 py-1 rounded-full text-xs font-black shadow-sm">
+                  <span className="inline-flex items-center gap-1.5 bg-[#FFD25E] text-[#00153D] px-3 py-1 rounded-full text-xs font-black shadow-sm">
                     <Award className="w-3.5 h-3.5" aria-hidden="true" />
                     <span>{course.level}</span>
                   </span>
@@ -177,7 +177,7 @@ export default function CoursesCatalog() {
                 </div>
 
                 <div className="absolute bottom-3.5 left-4">
-                  <span className="inline-block text-[10px] font-black uppercase tracking-wider text-white bg-[#0A1118]/80 backdrop-blur-xs px-2.5 py-1 rounded-full border border-white/15">
+                  <span className="inline-block text-[10px] font-black uppercase tracking-wider text-white bg-[#00153D]/80 backdrop-blur-xs px-2.5 py-1 rounded-full border border-white/15">
                     {course.trackLabel}
                   </span>
                 </div>
@@ -186,14 +186,14 @@ export default function CoursesCatalog() {
               {/* Card Body */}
               <div className="p-7 space-y-5">
                 <div className="flex items-start gap-3">
-                  <div className="w-11 h-11 rounded-2xl bg-[#F0F6FE] border border-[#1E6DEB]/20 text-[#1E6DEB] flex items-center justify-center flex-shrink-0 group-hover:bg-[#1E6DEB] group-hover:text-white transition-colors">
+                  <div className="w-11 h-11 rounded-2xl bg-[#EEF2F9] border border-[#022653]/20 text-[#022653] flex items-center justify-center flex-shrink-0 group-hover:bg-[#022653] group-hover:text-white transition-colors">
                     <CourseIcon name={course.iconName} />
                   </div>
                   <div className="space-y-1">
-                    <h3 className="text-xl font-black text-slate-950 tracking-tight leading-snug group-hover:text-[#1E6DEB] transition-colors">
+                    <h3 className="text-xl font-black text-slate-950 tracking-tight leading-snug group-hover:text-[#022653] transition-colors">
                       {course.shortTitle}
                     </h3>
-                    <p className="text-xs font-bold text-[#1E6DEB]">
+                    <p className="text-xs font-bold text-[#022653]">
                       {course.tagline}
                     </p>
                   </div>
@@ -207,7 +207,7 @@ export default function CoursesCatalog() {
                 <dl className="space-y-3 pt-4 border-t border-slate-100 text-xs sm:text-sm">
                   <div className="flex items-start gap-2.5">
                     <GraduationCap
-                      className="w-4 h-4 text-[#1E6DEB] flex-shrink-0 mt-0.5"
+                      className="w-4 h-4 text-[#022653] flex-shrink-0 mt-0.5"
                       aria-hidden="true"
                     />
                     <div>
@@ -222,7 +222,7 @@ export default function CoursesCatalog() {
 
                   <div className="flex items-start gap-2.5">
                     <Clock
-                      className="w-4 h-4 text-[#1E6DEB] flex-shrink-0 mt-0.5"
+                      className="w-4 h-4 text-[#022653] flex-shrink-0 mt-0.5"
                       aria-hidden="true"
                     />
                     <div>
@@ -237,7 +237,7 @@ export default function CoursesCatalog() {
 
                   <div className="flex items-start gap-2.5">
                     <Users
-                      className="w-4 h-4 text-[#1E6DEB] flex-shrink-0 mt-0.5"
+                      className="w-4 h-4 text-[#022653] flex-shrink-0 mt-0.5"
                       aria-hidden="true"
                     />
                     <div>
@@ -258,7 +258,7 @@ export default function CoursesCatalog() {
               <Link
                 href={`/courses/${course.slug}`}
                 onClick={(e) => e.stopPropagation()}
-                className="w-full inline-flex items-center justify-center gap-1.5 bg-[#F0F6FE] hover:bg-[#E0EEFD] border border-[#1E6DEB]/25 text-[#1E6DEB] font-black text-xs py-2.5 px-3 rounded-full transition-all duration-200"
+                className="w-full inline-flex items-center justify-center gap-1.5 bg-[#EEF2F9] hover:bg-[#D7E2FF] border border-[#022653]/25 text-[#022653] font-black text-xs py-2.5 px-3 rounded-full transition-all duration-200"
               >
                 <span>View</span>
                 <AnimatedArrow size={11} boxClassName="h-3 w-3" />
@@ -267,10 +267,10 @@ export default function CoursesCatalog() {
               <Link
                 href={`/enroll?course=${course.id}`}
                 onClick={(e) => e.stopPropagation()}
-                className="w-full inline-flex items-center justify-center gap-1.5 bg-[#0A1118] hover:bg-[#1E6DEB] text-white font-black text-xs py-2.5 px-3 rounded-full shadow-sm transition-all duration-200 active:scale-95"
+                className="w-full inline-flex items-center justify-center gap-1.5 bg-[#00153D] hover:bg-[#022653] text-white font-black text-xs py-2.5 px-3 rounded-full shadow-sm transition-all duration-200 active:scale-95"
               >
                 <span>Enroll</span>
-                <span className="w-4 h-4 rounded-full bg-[#D4F85A] text-[#0A1118] flex items-center justify-center overflow-hidden flex-shrink-0">
+                <span className="w-4 h-4 rounded-full bg-[#FFD25E] text-[#00153D] flex items-center justify-center overflow-hidden flex-shrink-0">
                   <AnimatedArrow size={10} boxClassName="h-2.5 w-2.5" />
                 </span>
               </Link>
