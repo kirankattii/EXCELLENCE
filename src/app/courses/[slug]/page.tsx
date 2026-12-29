@@ -45,6 +45,7 @@ import {
   type CourseIconName,
 } from "@/data/courses";
 import { SITE_NAME, SITE_URL } from "@/lib/seo";
+import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
 
 interface PageProps {
   params: Promise<{ slug: string }>;
@@ -332,13 +333,38 @@ export default async function CourseDetailPage({ params }: PageProps) {
     educationalCredentialAwarded: course.awardingBody,
     provider: {
       "@type": "EducationalOrganization",
+      "@id": `${SITE_URL}/#organization`,
       name: SITE_NAME,
       sameAs: SITE_URL,
+    },
+    hasCourseInstance: {
+      "@type": "CourseInstance",
+      courseMode: "onsite",
+      location: {
+        "@type": "Place",
+        name: SITE_NAME,
+        address: {
+          "@type": "PostalAddress",
+          streetAddress:
+            "The Capital, 660/3, above Max Showroom, Defence Colony, Alto Porvorim",
+          addressLocality: "Porvorim",
+          addressRegion: "Goa",
+          postalCode: "403521",
+          addressCountry: "IN",
+        },
+      },
     },
   };
 
   return (
     <div className="min-h-screen flex flex-col bg-white">
+      <BreadcrumbJsonLd
+        items={[
+          { name: "Home", path: "/" },
+          { name: "Courses", path: "/courses" },
+          { name: course.title, path: `/courses/${course.slug}` },
+        ]}
+      />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(courseSchema) }}

@@ -579,12 +579,12 @@ export default function CertificatesShowcase({
 
                 {lightbox.kind === "spread" ? (
                   <div className="space-y-3">
-                    <h1
+                    <h2
                       id={dialogTitleId}
                       className="text-2xl font-black tracking-tight text-white"
                     >
                       {CERTIFICATE_SPREAD.title}
-                    </h1>
+                    </h2>
                     <p className="text-sm text-slate-300 leading-relaxed">
                       {CERTIFICATE_SPREAD.subtitle}
                     </p>
@@ -608,12 +608,12 @@ export default function CertificatesShowcase({
                         <p className="text-xs font-bold text-[#D4F85A] uppercase tracking-wider">
                           {activeCertificate.categoryLabel}
                         </p>
-                        <h1
+                        <h2
                           id={dialogTitleId}
                           className="text-2xl font-black tracking-tight text-white mt-1"
                         >
                           {activeCertificate.studentName}
-                        </h1>
+                        </h2>
                         <p className="text-sm text-slate-300 mt-1">
                           {activeCertificate.qualification}
                         </p>

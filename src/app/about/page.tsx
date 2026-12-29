@@ -25,9 +25,11 @@ import CertificatesShowcase from "@/components/CertificatesShowcase";
 import { ScrollReveal, StaggerContainer, StaggerItem } from "@/components/ui/ScrollReveal";
 import { HeroAtmosphere } from "@/components/ui/HeroAtmosphere";
 import { buildPageMetadata } from "@/lib/seo";
+import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "About Us | Excellence Education Academy – Goa",
+  title:
+    "About Goa's CTH-UK Culinary & Hospitality Academy | Excellence Education Academy",
   description:
     "Excellence Education Academy – Goa is a premier CTH-UK accredited vocational training institution in Alto Porvorim specializing in Culinary Arts, Bakery, and Hospitality.",
   path: "/about",
@@ -178,6 +180,12 @@ const INSTRUCTIONAL_ADVISORS = [
 export default function AboutPage() {
   return (
     <div className="min-h-screen flex flex-col bg-white">
+      <BreadcrumbJsonLd
+        items={[
+          { name: "Home", path: "/" },
+          { name: "About", path: "/about" },
+        ]}
+      />
       <Header />
 
       <main className="flex-grow">

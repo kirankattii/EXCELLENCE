@@ -5,9 +5,11 @@ import PageHero from "@/components/PageHero";
 import GallerySection from "@/components/GallerySection";
 import AccreditationBanner from "@/components/AccreditationBanner";
 import { buildPageMetadata } from "@/lib/seo";
+import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Gallery | Excellence Education Academy – Goa",
+  title:
+    "Culinary & Bakery Training Kitchen Gallery in Goa | Excellence Education Academy",
   description:
     "Explore our commercial training kitchens, bakery labs, live practicals, and campus inauguration highlights at Excellence Education Academy in Alto Porvorim, Goa.",
   path: "/gallery",
@@ -24,6 +26,12 @@ export const metadata: Metadata = buildPageMetadata({
 export default function GalleryPage() {
   return (
     <div className="min-h-screen flex flex-col bg-white">
+      <BreadcrumbJsonLd
+        items={[
+          { name: "Home", path: "/" },
+          { name: "Gallery", path: "/gallery" },
+        ]}
+      />
       <Header />
 
       <main className="flex-grow">

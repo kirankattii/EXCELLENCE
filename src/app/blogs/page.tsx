@@ -20,9 +20,11 @@ import AccreditationBanner from "@/components/AccreditationBanner";
 import { AnimatedArrow } from "@/components/ui/AnimatedArrow";
 import { BLOG_POSTS } from "@/data/blogs";
 import BlogsClient from "./BlogsClient";
+import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
 
 export const metadata: Metadata = {
-  title: "The Culinary Journal | Excellence Education Academy – Goa",
+  title:
+    "Culinary & Hospitality Career Guides & Blog | Excellence Education Academy Goa",
   description:
     "Authoritative culinary masterclasses, French pastry techniques, cruise ship career roadmaps, and CTH-UK qualification guides from Excellence Education Academy Goa.",
   keywords: [
@@ -48,8 +50,8 @@ export const metadata: Metadata = {
     images: [
       {
         url: "/logo1.png",
-        width: 1080,
-        height: 900,
+        width: 800,
+        height: 666,
         alt: "The Culinary Journal – Excellence Education Academy Goa",
       },
     ],
@@ -69,6 +71,12 @@ export default function BlogsPage() {
 
   return (
     <div className="min-h-screen flex flex-col bg-white">
+      <BreadcrumbJsonLd
+        items={[
+          { name: "Home", path: "/" },
+          { name: "Culinary Journal", path: "/blogs" },
+        ]}
+      />
       <Header />
 
       <main className="flex-grow">

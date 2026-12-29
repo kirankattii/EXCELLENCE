@@ -67,8 +67,8 @@ export const metadata: Metadata = {
     images: [
       {
         url: "/logo1.png",
-        width: 1080,
-        height: 900,
+        width: 800,
+        height: 666,
         alt: "Excellence Education Academy Logo",
       },
     ],
@@ -126,6 +126,12 @@ const ORGANIZATION_SCHEMA = {
       sameAs: [
         "https://www.instagram.com/excellence_education_academy/",
         "https://www.facebook.com/excellenceeducationacademygoa/",
+      ],
+      hasMap:
+        "https://www.google.com/maps/search/?api=1&query=Excellence+Education+Academy+The+Capital+660%2F3+Alto+Porvorim+Goa+403521",
+      areaServed: [
+        { "@type": "State", name: "Goa" },
+        { "@type": "Country", name: "India" },
       ],
     },
     {

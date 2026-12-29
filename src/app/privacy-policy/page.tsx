@@ -17,6 +17,7 @@ import Footer from "@/components/Footer";
 import PageHero from "@/components/PageHero";
 import AccreditationBanner from "@/components/AccreditationBanner";
 import { buildPageMetadata } from "@/lib/seo";
+import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
 
 export const metadata: Metadata = buildPageMetadata({
   title: "Privacy Policy | Excellence Education Academy – Goa",
@@ -143,6 +144,12 @@ const SECTIONS = [
 export default function PrivacyPolicyPage() {
   return (
     <div className="min-h-screen flex flex-col bg-white">
+      <BreadcrumbJsonLd
+        items={[
+          { name: "Home", path: "/" },
+          { name: "Privacy Policy", path: "/privacy-policy" },
+        ]}
+      />
       <Header />
 
       <main className="flex-grow">

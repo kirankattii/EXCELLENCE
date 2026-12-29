@@ -2,7 +2,6 @@ import Image from "next/image";
 import Link from "next/link";
 import { MapPin, Phone, Mail, Clock, Award } from "lucide-react";
 import BackToTopButton from "@/components/BackToTopButton";
-import { CurrentYear } from "@/components/ui/CurrentYear";
 
 export default function Footer() {
   return (
@@ -36,7 +35,10 @@ export default function Footer() {
             </Link>
 
             <p className="text-sm text-slate-400 leading-relaxed max-w-sm font-normal">
-              Goa&apos;s leading CTH-accredited culinary and hospitality institute. Dedicated to world-class vocational chef training, French patisserie arts, and luxury international cruise ship career placements.
+              Goa&apos;s leading CTH-accredited culinary and hospitality
+              institute. Dedicated to world-class vocational chef training,
+              French patisserie arts, and luxury international cruise ship
+              career placements.
             </p>
 
             <div className="flex flex-col items-start gap-3">
@@ -44,8 +46,8 @@ export default function Footer() {
                 <Image
                   src="/cth-logo2.png"
                   alt="CTH Approved Centre Logo"
-                  width={130}
-                  height={26}
+                  width={120}
+                  height={24}
                   className="h-5 w-auto object-contain"
                 />
                 <span className="h-4 w-px bg-slate-200" aria-hidden="true" />
@@ -68,42 +70,66 @@ export default function Footer() {
             </h4>
             <ul className="space-y-2.5 text-sm text-slate-400 font-medium">
               <li>
-                <Link href="/" className="hover:text-[#D4F85A] transition-colors">
+                <Link
+                  href="/"
+                  className="hover:text-[#D4F85A] transition-colors"
+                >
                   Home
                 </Link>
               </li>
               <li>
-                <Link href="/about" className="hover:text-[#D4F85A] transition-colors">
+                <Link
+                  href="/about"
+                  className="hover:text-[#D4F85A] transition-colors"
+                >
                   About Us
                 </Link>
               </li>
               <li>
-                <Link href="/courses" className="hover:text-[#D4F85A] transition-colors">
+                <Link
+                  href="/courses"
+                  className="hover:text-[#D4F85A] transition-colors"
+                >
                   All Courses
                 </Link>
               </li>
               <li>
-                <Link href="/gallery" className="hover:text-[#D4F85A] transition-colors">
+                <Link
+                  href="/gallery"
+                  className="hover:text-[#D4F85A] transition-colors"
+                >
                   Gallery
                 </Link>
               </li>
               <li>
-                <Link href="/blogs" className="hover:text-[#D4F85A] transition-colors">
+                <Link
+                  href="/blogs"
+                  className="hover:text-[#D4F85A] transition-colors"
+                >
                   Blogs
                 </Link>
               </li>
               <li>
-                <Link href="/why-us" className="hover:text-[#D4F85A] transition-colors">
+                <Link
+                  href="/why-us"
+                  className="hover:text-[#D4F85A] transition-colors"
+                >
                   Why Join Us
                 </Link>
               </li>
               <li>
-                <Link href="/#accreditation" className="hover:text-[#D4F85A] transition-colors">
+                <Link
+                  href="/#accreditation"
+                  className="hover:text-[#D4F85A] transition-colors"
+                >
                   CTH Accreditation
                 </Link>
               </li>
               <li>
-                <Link href="/contact" className="hover:text-[#D4F85A] transition-colors">
+                <Link
+                  href="/contact"
+                  className="hover:text-[#D4F85A] transition-colors"
+                >
                   Contact Us
                 </Link>
               </li>
@@ -117,32 +143,50 @@ export default function Footer() {
             </h4>
             <ul className="space-y-2.5 text-sm text-slate-400 font-medium">
               <li>
-                <Link href="/courses/diploma-in-culinary-skills" className="hover:text-[#D4F85A] transition-colors">
+                <Link
+                  href="/courses/diploma-in-culinary-skills"
+                  className="hover:text-[#D4F85A] transition-colors"
+                >
                   Diploma in Culinary Skills
                 </Link>
               </li>
               <li>
-                <Link href="/courses/diploma-in-patisserie-and-confectionery-skills" className="hover:text-[#D4F85A] transition-colors">
+                <Link
+                  href="/courses/diploma-in-patisserie-and-confectionery-skills"
+                  className="hover:text-[#D4F85A] transition-colors"
+                >
                   Diploma in Patisserie &amp; Confectionery
                 </Link>
               </li>
               <li>
-                <Link href="/courses/diploma-in-cruise-hospitality-services" className="hover:text-[#D4F85A] transition-colors">
+                <Link
+                  href="/courses/diploma-in-cruise-hospitality-services"
+                  className="hover:text-[#D4F85A] transition-colors"
+                >
                   Diploma in Cruise Hospitality Services
                 </Link>
               </li>
               <li>
-                <Link href="/courses/certificate-in-professional-bartending-skills" className="hover:text-[#D4F85A] transition-colors">
+                <Link
+                  href="/courses/certificate-in-professional-bartending-skills"
+                  className="hover:text-[#D4F85A] transition-colors"
+                >
                   Professional Bartending Skills
                 </Link>
               </li>
               <li>
-                <Link href="/courses/certificate-in-restaurant-front-of-house-service" className="hover:text-[#D4F85A] transition-colors">
+                <Link
+                  href="/courses/certificate-in-restaurant-front-of-house-service"
+                  className="hover:text-[#D4F85A] transition-colors"
+                >
                   Professional Restaurant Front of House
                 </Link>
               </li>
               <li>
-                <Link href="/courses/award-in-basic-cookery-skills" className="hover:text-[#D4F85A] transition-colors">
+                <Link
+                  href="/courses/award-in-basic-cookery-skills"
+                  className="hover:text-[#D4F85A] transition-colors"
+                >
                   Award in Basic Cookery Skills
                 </Link>
               </li>
@@ -163,22 +207,14 @@ export default function Footer() {
                   du Mundu, Goa 403521
                 </span>
               </li>
-              <li className="flex items-start gap-2.5">
-                <Phone className="w-4 h-4 text-[#D4F85A] flex-shrink-0 mt-0.5" />
-                <div className="flex flex-col gap-1">
-                  <a
-                    href="tel:+918329208271"
-                    className="hover:text-white transition-colors font-bold text-slate-300"
-                  >
-                    +91 8329208271
-                  </a>
-                  <a
-                    href="tel:+918322418414"
-                    className="hover:text-white transition-colors font-bold text-slate-300"
-                  >
-                    0832 2418414
-                  </a>
-                </div>
+              <li className="flex items-center gap-2.5">
+                <Phone className="w-4 h-4 text-[#D4F85A] flex-shrink-0" />
+                <a
+                  href="tel:+918329208271"
+                  className="hover:text-white transition-colors font-bold text-slate-300"
+                >
+                  +91 8329208271
+                </a>
               </li>
               <li className="flex items-center gap-2.5">
                 <Mail className="w-4 h-4 text-[#D4F85A] flex-shrink-0" />
@@ -191,20 +227,33 @@ export default function Footer() {
               </li>
               <li className="flex items-start gap-2.5">
                 <Clock className="w-4 h-4 text-[#D4F85A] flex-shrink-0 mt-0.5" />
-                <span>Monday – Saturday: 10:00 AM – 6:00 PM</span>
+                <span>Monday – Saturday: 9:00 AM – 6:00 PM</span>
               </li>
               <li className="flex items-center gap-3 pt-1">
                 <a
-                  href="https://www.instagram.com/excellence_education_academy/"
+                  href="https://www.instagram.com/exceleduacademy/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="hover:text-[#D4F85A] transition-colors"
                 >
                   Instagram
                 </a>
-                <span className="text-slate-600" aria-hidden="true">/</span>
+                <span className="text-slate-600" aria-hidden="true">
+                  /
+                </span>
                 <a
-                  href="https://www.facebook.com/excellenceeducationacademygoa/"
+                  href="https://www.youtube.com/channel/UCOQQlJnj3vWIcZ5EiPJ9-Hg"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-[#D4F85A] transition-colors"
+                >
+                  YouTube
+                </a>
+                <span className="text-slate-600" aria-hidden="true">
+                  /
+                </span>
+                <a
+                  href="https://www.facebook.com/share/19bToN1wVQ/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="hover:text-[#D4F85A] transition-colors"
@@ -217,16 +266,23 @@ export default function Footer() {
         </div>
 
         {/* Bottom Bar: Copyright */}
-        <div className="mt-14 pt-8 border-t border-slate-800/80 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500 text-center sm:text-left">
-          <p className="text-center sm:text-left">
-            &copy; <CurrentYear /> Excellence Education Academy. All rights reserved. Recognized by CTH (UK).
+        <div className="mt-14 pt-8 border-t border-slate-800/80 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+          <p>
+            &copy; 2026 Excellence Education Academy. All rights reserved.
+            Recognized by CTH (UK).
           </p>
 
           <div className="flex items-center gap-6">
-            <Link href="/privacy-policy" className="hover:text-[#D4F85A] transition-colors">
+            <Link
+              href="/privacy-policy"
+              className="hover:text-[#D4F85A] transition-colors"
+            >
               Privacy Policy
             </Link>
-            <Link href="/terms-of-admission" className="hover:text-[#D4F85A] transition-colors">
+            <Link
+              href="/terms-of-admission"
+              className="hover:text-[#D4F85A] transition-colors"
+            >
               Terms of Admission
             </Link>
             <BackToTopButton />

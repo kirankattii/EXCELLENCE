@@ -38,6 +38,7 @@ import { getCourseBySlug } from "@/data/courses";
 import BlogShareBar from "@/components/BlogShareBar";
 import BlogTableOfContents from "@/components/BlogTableOfContents";
 import BlogJumpToToc from "@/components/BlogJumpToToc";
+import { SITE_NAME, SITE_URL } from "@/lib/seo";
 
 interface PageProps {
   params: Promise<{ slug: string }>;
@@ -59,9 +60,8 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     };
   }
 
-  const siteUrl = "https://exceleduacademy.com";
-  const canonicalUrl = `${siteUrl}/blogs/${post.slug}`;
-  const imageUrl = post.image.startsWith("http") ? post.image : `${siteUrl}${post.image}`;
+  const canonicalUrl = `${SITE_URL}/blogs/${post.slug}`;
+  const imageUrl = post.image.startsWith("http") ? post.image : `${SITE_URL}${post.image}`;
 
   return {
     title: `${post.metaTitle} | Excellence Education Academy Goa`,
@@ -74,7 +74,8 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       title: post.title,
       description: post.metaDescription,
       url: canonicalUrl,
-      siteName: "Excellence Education Academy",
+      siteName: SITE_NAME,
+      locale: "en_IN",
       images: [
         {
           url: imageUrl,
@@ -739,7 +740,7 @@ export default async function BlogPostDetailPage({ params }: PageProps) {
 
                   <div className="p-6 pt-0 border-t border-slate-100 mt-2 flex items-center justify-between text-xs font-black text-[#1E6DEB]">
                     <Link href={`/blogs/${rel.slug}`} className="hover:underline">
-                      <span>Read Article</span>
+                      <span>Read {rel.category} Guide</span>
                     </Link>
                     <Link
                       href={`/blogs/${rel.slug}`}

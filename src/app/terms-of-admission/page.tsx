@@ -17,6 +17,7 @@ import Footer from "@/components/Footer";
 import PageHero from "@/components/PageHero";
 import AccreditationBanner from "@/components/AccreditationBanner";
 import { buildPageMetadata } from "@/lib/seo";
+import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
 
 export const metadata: Metadata = buildPageMetadata({
   title: "Terms of Admission | Excellence Education Academy – Goa",
@@ -149,6 +150,12 @@ const SECTIONS = [
 export default function TermsOfAdmissionPage() {
   return (
     <div className="min-h-screen flex flex-col bg-white">
+      <BreadcrumbJsonLd
+        items={[
+          { name: "Home", path: "/" },
+          { name: "Terms of Admission", path: "/terms-of-admission" },
+        ]}
+      />
       <Header />
 
       <main className="flex-grow">

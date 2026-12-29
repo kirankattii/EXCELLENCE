@@ -15,10 +15,13 @@ import Footer from "@/components/Footer";
 import AccreditationBanner from "@/components/AccreditationBanner";
 import CoursesCatalog from "@/components/CoursesCatalog";
 import { HeroAtmosphere } from "@/components/ui/HeroAtmosphere";
-import { buildPageMetadata } from "@/lib/seo";
+import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
+import { COURSE_PROGRAMS } from "@/data/courses";
+import { SITE_URL, buildPageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Courses | Excellence Education Academy – Goa",
+  title:
+    "CTH-UK Culinary, Patisserie & Cruise Courses in Goa | Excellence Education Academy",
   description:
     "Explore internationally accredited CTH-UK culinary, patisserie, cruise hospitality, front of house, bartending, and RPL courses at Excellence Education Academy in Goa.",
   path: "/courses",
@@ -34,9 +37,71 @@ export const metadata: Metadata = buildPageMetadata({
   imageAlt: "CTH UK Culinary & Hospitality Courses in Goa",
 });
 
+const COURSES_FAQS = [
+  {
+    question: "Are Excellence Education Academy courses accredited by CTH UK?",
+    answer:
+      "Yes. Excellence Education Academy in Alto Porvorim, Goa is an Approved Centre for the Confederation of Tourism and Hospitality (CTH, UK). All diploma, certificate, and award qualifications are Ofqual-regulated and recognized internationally by hotels, resorts, and cruise lines.",
+  },
+  {
+    question: "Who is eligible to enroll in CTH-UK culinary and hospitality courses?",
+    answer:
+      "Students from any academic stream (10th pass or equivalent and above) can apply for Level 1 and Level 2 programs. Working chefs and hospitality professionals with prior industry experience can apply for Recognition of Prior Learning (RPL).",
+  },
+  {
+    question: "Do the courses include hands-on commercial kitchen training?",
+    answer:
+      "Yes. Training is heavily practical, conducted inside our commercial hot kitchens, bakery and patisserie labs, and front-of-house service stations in Alto Porvorim, Goa, alongside CTH practical assessments.",
+  },
+  {
+    question: "Does the academy provide cruise ship and hotel placement assistance?",
+    answer:
+      "Yes. We provide 100% placement assistance including CV preparation, interview coaching, culinary trade-test readiness, and career guidance for five-star hotels, luxury resorts, and international cruise lines.",
+  },
+];
+
+const COURSES_FAQ_SCHEMA = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: COURSES_FAQS.map((faq) => ({
+    "@type": "Question",
+    name: faq.question,
+    acceptedAnswer: {
+      "@type": "Answer",
+      text: faq.answer,
+    },
+  })),
+};
+
+const COURSES_LIST_SCHEMA = {
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  name: "CTH-UK Culinary & Hospitality Courses in Goa",
+  itemListElement: COURSE_PROGRAMS.map((course, idx) => ({
+    "@type": "ListItem",
+    position: idx + 1,
+    name: course.title,
+    url: `${SITE_URL}/courses/${course.slug}`,
+  })),
+};
+
 export default function CoursesPage() {
   return (
     <div className="min-h-screen flex flex-col bg-white">
+      <BreadcrumbJsonLd
+        items={[
+          { name: "Home", path: "/" },
+          { name: "Courses", path: "/courses" },
+        ]}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(COURSES_FAQ_SCHEMA) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(COURSES_LIST_SCHEMA) }}
+      />
       <Header />
 
       <main className="flex-grow">
@@ -205,7 +270,53 @@ export default function CoursesPage() {
           </div>
         </section>
 
-        {/* 4. CTH Accreditation Banner */}
+        {/* 4. Frequently Asked Questions */}
+        <section className="py-16 sm:py-24 bg-white border-b border-slate-200/80">
+          <div className="max-w-4xl mx-auto px-4 sm:px-8 space-y-10">
+            <div className="text-center space-y-3">
+              <h2 className="text-3xl sm:text-4xl font-black tracking-tight text-slate-950">
+                Frequently Asked Questions About Our Goa Courses
+              </h2>
+              <p className="text-base text-slate-600">
+                Answers on CTH-UK accreditation, eligibility, practical training,
+                and international placements.
+              </p>
+            </div>
+
+            <div className="space-y-4">
+              {COURSES_FAQS.map((faq) => (
+                <div
+                  key={faq.question}
+                  className="rounded-2xl border border-slate-200 bg-slate-50/70 p-6 space-y-2"
+                >
+                  <h3 className="text-lg font-black text-slate-950">
+                    {faq.question}
+                  </h3>
+                  <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
+                    {faq.answer}
+                  </p>
+                </div>
+              ))}
+            </div>
+
+            <div className="flex flex-wrap items-center justify-center gap-4 pt-2 text-sm font-bold">
+              <Link
+                href="/enroll"
+                className="text-[#175CD3] hover:underline"
+              >
+                Apply for upcoming Goa batches →
+              </Link>
+              <Link
+                href="/blogs"
+                className="text-slate-700 hover:text-[#175CD3] hover:underline"
+              >
+                Read our CTH-UK &amp; cruise career guides →
+              </Link>
+            </div>
+          </div>
+        </section>
+
+        {/* 5. CTH Accreditation Banner */}
         <AccreditationBanner />
       </main>
 

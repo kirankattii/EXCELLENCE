@@ -58,7 +58,7 @@ export default function Hero() {
       subtitle: "CTH UK • Fast-Track Certification",
       badge: "CTH RPL",
       image: "/images/training-kitchen.jpg",
-      link: "/courses/recognition-of-prior-learning-rpl",
+      link: "/courses/recognition-of-prior-learning",
     },
   ];
 

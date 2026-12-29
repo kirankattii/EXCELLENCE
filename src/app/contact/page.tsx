@@ -15,9 +15,11 @@ import AdmissionForm from "@/components/AdmissionForm";
 import AccreditationBanner from "@/components/AccreditationBanner";
 import { HeroAtmosphere } from "@/components/ui/HeroAtmosphere";
 import { buildPageMetadata } from "@/lib/seo";
+import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Contact Us | Excellence Education Academy – Goa",
+  title:
+    "Contact Culinary & Hospitality Academy in Porvorim, Goa | Excellence Education Academy",
   description:
     "Get in touch with Excellence Education Academy in Alto Porvorim, Goa. Call +91 8329208271 or 0832 2418414, or email contact@exceleduacademy.com for CTH-UK admissions.",
   path: "/contact",
@@ -37,6 +39,12 @@ const MAPS_EMBED_URL =
 export default function ContactPage() {
   return (
     <div className="min-h-screen flex flex-col bg-white">
+      <BreadcrumbJsonLd
+        items={[
+          { name: "Home", path: "/" },
+          { name: "Contact", path: "/contact" },
+        ]}
+      />
       <Header />
 
       <main className="flex-grow">

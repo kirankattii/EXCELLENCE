@@ -28,6 +28,8 @@ export const metadata: Metadata = buildPageMetadata({
     "professional chef diploma India",
   ],
   image: "/home-meta.png",
+  imageWidth: 766,
+  imageHeight: 1020,
   imageAlt:
     "Excellence Education Academy – Goa's Leading CTH-UK Culinary & Hospitality Academy",
 });

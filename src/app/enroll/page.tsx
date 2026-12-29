@@ -6,9 +6,11 @@ import PageHero from "@/components/PageHero";
 import EnrollExperience from "@/components/EnrollExperience";
 import AccreditationBanner from "@/components/AccreditationBanner";
 import { buildPageMetadata } from "@/lib/seo";
+import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Enroll Online | Excellence Education Academy – Goa",
+  title:
+    "Apply for Culinary & Hospitality Courses in Goa | Excellence Education Academy",
   description:
     "Apply online for CTH-UK accredited culinary, patisserie, bartending, front-of-house, and cruise hospitality courses at Excellence Education Academy in Goa.",
   path: "/enroll",
@@ -33,6 +35,12 @@ function EnrollSkeleton() {
 export default function EnrollPage() {
   return (
     <div className="min-h-screen flex flex-col bg-white">
+      <BreadcrumbJsonLd
+        items={[
+          { name: "Home", path: "/" },
+          { name: "Enroll", path: "/enroll" },
+        ]}
+      />
       <Header />
 
       <main className="flex-grow">

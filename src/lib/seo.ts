@@ -10,6 +10,8 @@ interface PageSeoOptions {
   path: string;
   keywords?: string[];
   image?: string;
+  imageWidth?: number;
+  imageHeight?: number;
   imageAlt?: string;
 }
 
@@ -22,9 +24,13 @@ export function buildPageMetadata({
   path,
   keywords,
   image = DEFAULT_OG_IMAGE,
+  imageWidth,
+  imageHeight,
   imageAlt = "Excellence Education Academy – Goa",
 }: PageSeoOptions): Metadata {
   const canonicalPath = path === "/" ? "/" : path;
+  const resolvedWidth = imageWidth ?? (image === DEFAULT_OG_IMAGE ? 800 : 1200);
+  const resolvedHeight = imageHeight ?? (image === DEFAULT_OG_IMAGE ? 666 : 675);
 
   return {
     title,
@@ -43,8 +49,8 @@ export function buildPageMetadata({
       images: [
         {
           url: image,
-          width: 1200,
-          height: 675,
+          width: resolvedWidth,
+          height: resolvedHeight,
           alt: imageAlt,
         },
       ],

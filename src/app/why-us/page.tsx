@@ -6,9 +6,11 @@ import WhyJoinUs from "@/components/WhyJoinUs";
 import Stats from "@/components/Stats";
 import AccreditationBanner from "@/components/AccreditationBanner";
 import { buildPageMetadata } from "@/lib/seo";
+import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Why Us | Excellence Education Academy – Goa",
+  title:
+    "Why Choose Our CTH-UK Culinary Institute in Goa | Excellence Education Academy",
   description:
     "Discover why students choose Excellence Education Academy in Goa: CTH-UK accreditation, modern commercial culinary & bakery labs, executive chef faculty, and placement support.",
   path: "/why-us",
@@ -25,6 +27,12 @@ export const metadata: Metadata = buildPageMetadata({
 export default function WhyUsPage() {
   return (
     <div className="min-h-screen flex flex-col bg-white">
+      <BreadcrumbJsonLd
+        items={[
+          { name: "Home", path: "/" },
+          { name: "Why Us", path: "/why-us" },
+        ]}
+      />
       <Header />
 
       <main className="flex-grow">
@@ -45,4 +53,3 @@ export default function WhyUsPage() {
     </div>
   );
 }
-
