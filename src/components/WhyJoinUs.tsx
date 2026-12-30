@@ -121,7 +121,7 @@ export default function WhyJoinUs() {
           >
             <div className="space-y-3.5 sm:space-y-4">
               <div className="flex items-center gap-3.5 sm:gap-4">
-                <div className="w-11 h-11 sm:w-12 sm:h-12 shrink-0 rounded-2xl bg-[#EEF2F9] border border-[#022653]/20 text-[#022653] flex items-center justify-center shadow-xs">
+                <div className="w-11 h-11 sm:w-12 sm:h-12 shrink-0 rounded-2xl gold-metallic text-[#00153D] flex items-center justify-center shadow-xs">
                   <Flame className="w-5 h-5 sm:w-6 sm:h-6" aria-hidden="true" />
                 </div>
 

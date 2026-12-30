@@ -514,7 +514,7 @@ export default function CertificatesShowcase({
                       : "/courses"
                   }
                   onClick={closeLightbox}
-                  className="group inline-flex items-center gap-2 gold-shine hover:brightness-105 text-[#00153D] font-black text-xs sm:text-sm px-5 py-2.5 rounded-full transition-colors"
+                  className="group inline-flex items-center gap-2 bg-gradient-to-r from-[#F5D266] via-[#E5B73B] to-[#C9961A] hover:from-[#F8DC7C] hover:to-[#DAB040] text-[#00153D] font-black text-xs sm:text-sm px-5 py-2.5 rounded-full transition-colors"
                 >
                   <span>
                     {activeCertificate

@@ -419,6 +419,20 @@ dialog.gallery-lightbox:is([open]):where(:not([data-closing]))::backdrop {
     0 8px 24px rgba(229, 183, 59, 0.42);
 }
 
+.gold-text-metallic {
+  background-image: linear-gradient(
+    125deg,
+    #D4A024 0%,
+    #F5D266 25%,
+    #FFF5BF 50%,
+    #F2CE63 75%,
+    #C9961A 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
 .gold-text-shine {
   background-image: linear-gradient(
     110deg,
@@ -436,7 +450,21 @@ dialog.gallery-lightbox:is([open]):where(:not([data-closing]))::backdrop {
 
 @media (prefers-reduced-motion: no-preference) {
   .gold-shine,
-  .gold-text-shine {
+  .gold-text-metallic {
+  background-image: linear-gradient(
+    125deg,
+    #D4A024 0%,
+    #F5D266 25%,
+    #FFF5BF 50%,
+    #F2CE63 75%,
+    #C9961A 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.gold-text-shine {
     animation: gold-shimmer 4.5s ease-in-out infinite;
   }
 }

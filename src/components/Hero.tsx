@@ -118,7 +118,7 @@ export default function Hero() {
             <h1 className="text-4xl sm:text-6xl lg:text-7xl font-black tracking-tight text-white leading-[1.08] drop-shadow-[0_4px_24px_rgba(0,0,0,0.4)]">
               Don&apos;t Just Learn a Skill.
               <br />
-              <span className="gold-text-shine drop-shadow-[0_4px_28px_rgba(229,183,59,0.45)]">
+              <span className="gold-text-metallic drop-shadow-[0_4px_28px_rgba(229,183,59,0.45)]">
                 Build a Global Career.
               </span>
             </h1>
@@ -136,7 +136,7 @@ export default function Hero() {
           <div className="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 pt-1 w-full max-w-[280px] mx-auto sm:max-w-none sm:w-auto">
             <Link
               href="/courses"
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 gold-shine hover:brightness-105 text-[#00153D] font-black text-sm sm:text-base py-3 px-6 sm:py-4 sm:px-8 rounded-full shadow-[0_8px_24px_rgba(229,183,59,0.5)] hover:shadow-[0_16px_40px_rgba(229,183,59,0.7)] transition-all duration-200 hover:-translate-y-0.5 active:scale-95 hover:scale-105"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-gradient-to-r from-[#F5D266] via-[#E5B73B] to-[#C9961A] hover:from-[#F8DC7C] hover:to-[#DAB040] text-[#00153D] font-black text-sm sm:text-base py-3 px-6 sm:py-4 sm:px-8 rounded-full shadow-[0_8px_24px_rgba(229,183,59,0.5)] hover:shadow-[0_16px_40px_rgba(229,183,59,0.7)] transition-all duration-200 hover:-translate-y-0.5 active:scale-95 hover:scale-105"
             >
               <span>Explore Our Courses</span>
               <div className="w-4 h-4 sm:w-5 sm:h-5 rounded-full bg-[#00153D] flex items-center justify-center overflow-hidden">

@@ -227,7 +227,7 @@ export default async function BlogPostDetailPage({ params }: PageProps) {
                   Journal
                 </Link>
                 <ChevronRight className="w-3.5 h-3.5 text-slate-600" />
-                <span className="text-[#F2CE63] font-black">{post.category}</span>
+                <span className="gold-text-metallic font-black">{post.category}</span>
               </nav>
 
               <div className="flex items-center gap-2 text-xs font-bold">

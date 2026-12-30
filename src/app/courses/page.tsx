@@ -9,7 +9,6 @@ import {
 import CoursesOffered from "@/components/CoursesOffered";
 import CoursesCatalog from "@/components/CoursesCatalog";
 import CoursesFaq from "@/components/CoursesFaq";
-import { HeroAtmosphere } from "@/components/ui/HeroAtmosphere";
 import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
 import { COURSE_PROGRAMS } from "@/data/courses";
 import { SITE_URL, buildPageMetadata } from "@/lib/seo";
@@ -100,9 +99,21 @@ export default function CoursesPage() {
 
       <main className="flex-grow">
         {/* 1. Hero Section */}
-        <section className="relative pt-28 sm:pt-36 pb-20 sm:pb-24 overflow-hidden text-white bg-gradient-to-b from-[#00153D] via-[#00153D] to-[#022653]">
-          {/* Faded White Globe, UK Flag & Cruise Ship Atmosphere */}
-          <HeroAtmosphere />
+        <section className="relative pt-24 sm:pt-32 pb-20 sm:pb-24 overflow-hidden text-white bg-[#00153D]">
+          {/* Big Ben & London Bridge Background Imagery */}
+          <Image
+            src="/images/london-cth-bg.jpg"
+            alt=""
+            fill
+            priority
+            sizes="100vw"
+            className="object-cover object-[center_35%] opacity-85 pointer-events-none select-none"
+            aria-hidden="true"
+          />
+          <div
+            className="absolute inset-0 bg-gradient-to-b from-[#00153D]/70 via-[#00153D]/45 to-[#00153D]/85 pointer-events-none"
+            aria-hidden="true"
+          />
           <div className="max-w-7xl mx-auto px-4 sm:px-8 relative z-10 text-center space-y-6">
             {/* Breadcrumb */}
             <nav
@@ -119,7 +130,7 @@ export default function CoursesPage() {
                 className="w-3.5 h-3.5 text-[#F2CE63]"
                 aria-hidden="true"
               />
-              <span className="text-[#F2CE63] font-black">Courses</span>
+              <span className="gold-text-metallic font-black">Courses</span>
             </nav>
 
             <div className="space-y-4 max-w-6xl mx-auto">
@@ -130,7 +141,7 @@ export default function CoursesPage() {
 
               <h1 className="text-4xl sm:text-6xl lg:text-7xl font-black tracking-tight text-white leading-[1.05] drop-shadow-[0_4px_24px_rgba(0,0,0,0.3)]">
                 Courses to Build Your{" "}
-                <span className="text-[#F2CE63]">Global Culinary Career</span>
+                <span className="gold-text-metallic">Global Culinary Career</span>
               </h1>
 
               <p className="text-base sm:text-xl text-white/95 max-w-4xl mx-auto font-medium leading-relaxed">

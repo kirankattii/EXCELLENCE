@@ -405,7 +405,7 @@ export default async function CourseDetailPage({ params }: PageProps) {
                 className="w-3.5 h-3.5 text-[#F2CE63]"
                 aria-hidden="true"
               />
-              <span className="text-[#F2CE63] font-black truncate max-w-[200px] sm:max-w-none">
+              <span className="gold-text-metallic font-black truncate max-w-[200px] sm:max-w-none">
                 {course.shortTitle}
               </span>
             </nav>
@@ -451,7 +451,7 @@ export default async function CourseDetailPage({ params }: PageProps) {
                 <div className="flex flex-wrap items-center gap-2 sm:gap-4 pt-1 sm:pt-2">
                   <Link
                     href={`/enroll?course=${course.id}`}
-                    className="inline-flex items-center gap-1.5 sm:gap-2.5 gold-shine hover:brightness-105 text-[#00153D] font-black text-[11px] sm:text-base px-3.5 sm:px-8 py-2 sm:py-4 rounded-full shadow-xl transition-all duration-200 hover:-translate-y-0.5 active:scale-95"
+                    className="inline-flex items-center gap-1.5 sm:gap-2.5 bg-gradient-to-r from-[#F5D266] via-[#E5B73B] to-[#C9961A] hover:from-[#F8DC7C] hover:to-[#DAB040] text-[#00153D] font-black text-[11px] sm:text-base px-3.5 sm:px-8 py-2 sm:py-4 rounded-full shadow-xl transition-all duration-200 hover:-translate-y-0.5 active:scale-95"
                   >
                     <span>Apply for Admission</span>
                     <AnimatedArrow
@@ -696,7 +696,7 @@ export default async function CourseDetailPage({ params }: PageProps) {
                   <div className="pt-4 border-t border-white/10 relative z-10">
                     <Link
                       href={`/enroll?course=${course.id}`}
-                      className="w-full inline-flex items-center justify-center gap-2 gold-shine hover:brightness-105 text-[#00153D] font-black text-sm py-4 px-6 rounded-full shadow-lg transition-all active:scale-95"
+                      className="w-full inline-flex items-center justify-center gap-2 bg-gradient-to-r from-[#F5D266] via-[#E5B73B] to-[#C9961A] hover:from-[#F8DC7C] hover:to-[#DAB040] text-[#00153D] font-black text-sm py-4 px-6 rounded-full shadow-lg transition-all active:scale-95"
                     >
                       <span>Enroll in this Course</span>
                       <AnimatedArrow size={14} />
@@ -973,7 +973,7 @@ export default async function CourseDetailPage({ params }: PageProps) {
 
                 <Link
                   href={`/enroll?course=${course.id}`}
-                  className="flex-shrink-0 inline-flex items-center gap-2 gold-shine hover:brightness-105 text-[#00153D] font-black text-xs sm:text-sm px-7 py-3.5 rounded-full shadow-lg transition-all active:scale-95"
+                  className="flex-shrink-0 inline-flex items-center gap-2 bg-gradient-to-r from-[#F5D266] via-[#E5B73B] to-[#C9961A] hover:from-[#F8DC7C] hover:to-[#DAB040] text-[#00153D] font-black text-xs sm:text-sm px-7 py-3.5 rounded-full shadow-lg transition-all active:scale-95"
                 >
                   <span>Begin Your Journey</span>
                   <AnimatedArrow size={14} />
@@ -1058,7 +1058,7 @@ export default async function CourseDetailPage({ params }: PageProps) {
 
                   <Link
                     href={`/enroll?course=${course.id}`}
-                    className="inline-flex items-center gap-2 gold-shine hover:brightness-105 text-[#00153D] font-black text-sm px-7 py-3.5 rounded-full shadow-lg transition-all active:scale-95"
+                    className="inline-flex items-center gap-2 bg-gradient-to-r from-[#F5D266] via-[#E5B73B] to-[#C9961A] hover:from-[#F8DC7C] hover:to-[#DAB040] text-[#00153D] font-black text-sm px-7 py-3.5 rounded-full shadow-lg transition-all active:scale-95"
                   >
                     <span>Apply Now for Next Batch</span>
                     <AnimatedArrow size={14} />

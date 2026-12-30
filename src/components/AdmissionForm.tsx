@@ -497,7 +497,7 @@ export default function AdmissionForm() {
                     <button
                       type="submit"
                       disabled={submitting}
-                      className="w-full inline-flex items-center justify-center gap-2 gold-shine hover:brightness-105 disabled:opacity-70 text-[#00153D] font-black text-sm py-3 sm:py-4 px-5 sm:px-6 rounded-full shadow-[0_8px_24px_rgba(229,183,59,0.35)] hover:shadow-[0_12px_28px_rgba(229,183,59,0.45)] transition-all min-h-[44px] sm:min-h-[48px] active:scale-95"
+                      className="w-full inline-flex items-center justify-center gap-2 bg-gradient-to-r from-[#F5D266] via-[#E5B73B] to-[#C9961A] hover:from-[#F8DC7C] hover:to-[#DAB040] disabled:opacity-70 text-[#00153D] font-black text-sm py-3 sm:py-4 px-5 sm:px-6 rounded-full shadow-[0_8px_24px_rgba(229,183,59,0.35)] hover:shadow-[0_12px_28px_rgba(229,183,59,0.45)] transition-all min-h-[44px] sm:min-h-[48px] active:scale-95"
                     >
                       {submitting ? (
                         <span>Submitting Application...</span>
@@ -560,7 +560,7 @@ export default function AdmissionForm() {
 
             <div className="bg-white rounded-2xl sm:rounded-[28px] p-4 sm:p-7 border border-slate-200/90 shadow-[0_4px_20px_rgba(0,21,61,0.03)] hover:shadow-md hover:border-[#022653]/40 transition-all space-y-2">
               <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-xl bg-[#EEF2F9] border border-[#022653]/20 text-[#022653] flex items-center justify-center shadow-xs shrink-0">
+                <div className="w-10 h-10 rounded-xl gold-metallic text-[#00153D] flex items-center justify-center shadow-xs font-black shrink-0">
                   <Mail className="w-5 h-5" aria-hidden="true" />
                 </div>
                 <div className="min-w-0">
@@ -604,7 +604,7 @@ export default function AdmissionForm() {
 
             <div className="bg-white rounded-2xl sm:rounded-[28px] p-4 sm:p-7 border border-slate-200/90 shadow-[0_4px_20px_rgba(0,21,61,0.03)] hover:shadow-md hover:border-[#022653]/40 transition-all space-y-2">
               <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-xl bg-[#EEF2F9] border border-[#022653]/20 text-[#022653] flex items-center justify-center shadow-xs shrink-0">
+                <div className="w-10 h-10 rounded-xl gold-metallic text-[#00153D] flex items-center justify-center shadow-xs font-black shrink-0">
                   <MapPin className="w-5 h-5" aria-hidden="true" />
                 </div>
                 <div>

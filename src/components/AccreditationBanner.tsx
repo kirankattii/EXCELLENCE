@@ -140,7 +140,7 @@ export default function AccreditationBanner() {
               className="text-xl sm:text-2xl lg:text-3xl font-black tracking-tight text-white leading-snug drop-shadow-sm"
             >
               Excellence Education Academy - Affiliated Centre of{" "}
-              <span className="text-[#F2CE63] underline decoration-white/40 decoration-wavy decoration-1 underline-offset-4 whitespace-nowrap">
+              <span className="gold-text-metallic underline decoration-white/40 decoration-wavy decoration-1 underline-offset-4 whitespace-nowrap">
                 CTH (UK)
               </span>
             </h2>
@@ -218,7 +218,7 @@ export default function AccreditationBanner() {
 
           <Link
             href="/courses"
-            className="group shrink-0 inline-flex items-center justify-center gap-2 gold-shine hover:brightness-105 text-[#00153D] font-black text-xs sm:text-sm px-5 py-2.5 rounded-full shadow-[0_8px_24px_rgba(229,183,59,0.4)] hover:shadow-[0_12px_32px_rgba(229,183,59,0.6)] transition-all duration-200 active:scale-95 w-full sm:w-auto"
+            className="group shrink-0 inline-flex items-center justify-center gap-2 bg-gradient-to-r from-[#F5D266] via-[#E5B73B] to-[#C9961A] hover:from-[#F8DC7C] hover:to-[#DAB040] text-[#00153D] font-black text-xs sm:text-sm px-5 py-2.5 rounded-full shadow-[0_8px_24px_rgba(229,183,59,0.4)] hover:shadow-[0_12px_32px_rgba(229,183,59,0.6)] transition-all duration-200 active:scale-95 w-full sm:w-auto"
           >
             <span>Explore CTH Programs</span>
             <div className="w-4 h-4 rounded-full bg-[#00153D] flex items-center justify-center overflow-hidden">

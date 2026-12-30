@@ -102,7 +102,7 @@ export default function BlogsPage() {
                   Home
                 </Link>
                 <ChevronRight className="w-3.5 h-3.5 text-slate-500" aria-hidden="true" />
-                <span className="text-[#F2CE63] font-black uppercase tracking-wider">
+                <span className="gold-text-metallic font-black uppercase tracking-wider">
                   The Culinary Journal
                 </span>
               </nav>
@@ -130,7 +130,7 @@ export default function BlogsPage() {
                   <h1 className="text-4xl sm:text-6xl lg:text-7xl font-black tracking-tight text-white leading-[1.05]">
                     Stories From <br className="hidden sm:inline" />
                     The Pass:{" "}
-                    <span className="text-[#F2CE63]">The Culinary Journal</span>
+                    <span className="gold-text-metallic">The Culinary Journal</span>
                   </h1>
                   <p className="text-base sm:text-lg text-slate-300 font-normal leading-relaxed max-w-2xl">
                     Straight from our commercial training kitchens in Alto Porvorim, Goa. Explore classical French kitchen techniques, high-earning cruise ship placements, patisserie chemistry, and Ofqual UK vocational pathways.

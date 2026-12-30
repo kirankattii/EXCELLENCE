@@ -195,7 +195,7 @@ export default function AboutPage() {
                 className="w-3.5 h-3.5 text-[#F2CE63]"
                 aria-hidden="true"
               />
-              <span className="text-[#F2CE63] font-black">About</span>
+              <span className="gold-text-metallic font-black">About</span>
             </nav>
 
             <div className="space-y-4 max-w-6xl mx-auto">
@@ -205,7 +205,7 @@ export default function AboutPage() {
               </div>
 
               <h1 className="text-4xl sm:text-6xl lg:text-7xl font-black tracking-tight text-white leading-[1.05] drop-shadow-[0_4px_24px_rgba(0,0,0,0.3)]">
-                About <span className="text-[#F2CE63]">Us</span>
+                About <span className="gold-text-metallic">Us</span>
               </h1>
 
               <p className="text-base sm:text-xl text-white/95 max-w-4xl mx-auto font-medium leading-relaxed">

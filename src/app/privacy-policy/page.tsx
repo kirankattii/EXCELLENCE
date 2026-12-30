@@ -305,7 +305,7 @@ export default function PrivacyPolicyPage() {
                     </Link>
                     <Link
                       href="/enroll"
-                      className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-full gold-shine hover:brightness-105 text-[#00153D] font-black text-xs transition-colors"
+                      className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-full bg-gradient-to-r from-[#F5D266] via-[#E5B73B] to-[#C9961A] hover:from-[#F8DC7C] hover:to-[#DAB040] text-[#00153D] font-black text-xs transition-colors"
                     >
                       <span>Apply for a Program</span>
                       <AnimatedArrow size={14} boxClassName="h-4 w-4" />

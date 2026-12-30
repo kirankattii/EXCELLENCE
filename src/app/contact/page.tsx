@@ -64,7 +64,7 @@ export default function ContactPage() {
                 className="w-3.5 h-3.5 text-[#F2CE63]"
                 aria-hidden="true"
               />
-              <span className="text-[#F2CE63] font-black">Contact</span>
+              <span className="gold-text-metallic font-black">Contact</span>
             </nav>
 
             <div className="space-y-4 max-w-6xl mx-auto">
@@ -74,7 +74,7 @@ export default function ContactPage() {
               </div>
 
               <h1 className="text-4xl sm:text-6xl lg:text-7xl font-black tracking-tight text-white leading-[1.05] drop-shadow-[0_4px_24px_rgba(0,0,0,0.3)]">
-                Contact <span className="text-[#F2CE63]">Us</span>
+                Contact <span className="gold-text-metallic">Us</span>
               </h1>
 
               <p className="text-base sm:text-xl text-white/95 max-w-4xl mx-auto font-medium leading-relaxed">
@@ -87,7 +87,7 @@ export default function ContactPage() {
             <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
               <a
                 href="tel:+918329208271"
-                className="inline-flex items-center gap-2 gold-shine hover:brightness-105 text-[#00153D] px-5 py-2.5 rounded-full text-xs sm:text-sm font-black shadow-md transition-transform hover:-translate-y-0.5"
+                className="inline-flex items-center gap-2 bg-gradient-to-r from-[#F5D266] via-[#E5B73B] to-[#C9961A] hover:from-[#F8DC7C] hover:to-[#DAB040] text-[#00153D] px-5 py-2.5 rounded-full text-xs sm:text-sm font-black shadow-md transition-transform hover:-translate-y-0.5"
               >
                 <Phone className="w-4 h-4" aria-hidden="true" />
                 <span>+91 8329208271</span>
@@ -190,7 +190,7 @@ export default function ContactPage() {
                       href={MAPS_URL}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-2 gold-shine hover:brightness-105 text-[#00153D] font-black text-xs sm:text-sm px-7 py-3.5 rounded-full shadow-lg transition-transform hover:-translate-y-0.5"
+                      className="inline-flex items-center gap-2 bg-gradient-to-r from-[#F5D266] via-[#E5B73B] to-[#C9961A] hover:from-[#F8DC7C] hover:to-[#DAB040] text-[#00153D] font-black text-xs sm:text-sm px-7 py-3.5 rounded-full shadow-lg transition-transform hover:-translate-y-0.5"
                     >
                       <span>Open in Google Maps</span>
                       <AnimatedArrow size={15} />
@@ -210,7 +210,7 @@ export default function ContactPage() {
                       rel="noopener noreferrer"
                       aria-label="Instagram"
                       title="Instagram"
-                      className="w-10 h-10 rounded-full bg-white/10 hover:gold-metallic text-white hover:text-[#00153D] border border-white/15 flex items-center justify-center transition-colors"
+                      className="w-10 h-10 rounded-full gold-metallic text-[#00153D] hover:brightness-110 shadow-sm flex items-center justify-center transition-all"
                     >
                       <svg className="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                         <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
@@ -224,7 +224,7 @@ export default function ContactPage() {
                       rel="noopener noreferrer"
                       aria-label="Facebook"
                       title="Facebook"
-                      className="w-10 h-10 rounded-full bg-white/10 hover:gold-metallic text-white hover:text-[#00153D] border border-white/15 flex items-center justify-center transition-colors"
+                      className="w-10 h-10 rounded-full gold-metallic text-[#00153D] hover:brightness-110 shadow-sm flex items-center justify-center transition-all"
                     >
                       <svg className="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                         <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />

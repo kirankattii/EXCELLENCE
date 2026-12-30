@@ -346,7 +346,7 @@ export default function CoursesOffered() {
                 onClick={() => scrollToStep(metrics.activeStep - 1)}
                 disabled={!metrics.canScrollPrev}
                 aria-label="Previous courses"
-                className="w-9 h-9 sm:w-11 sm:h-11 rounded-full gold-shine hover:brightness-105 text-[#00153D] border border-[#00153D]/15 shadow-[0_4px_14px_rgba(229,183,59,0.45)] disabled:bg-slate-100 disabled:text-slate-300 disabled:border-slate-200 disabled:shadow-none disabled:pointer-events-none flex items-center justify-center transition-all cursor-pointer active:scale-95"
+                className="w-9 h-9 sm:w-11 sm:h-11 rounded-full bg-gradient-to-r from-[#F5D266] via-[#E5B73B] to-[#C9961A] hover:from-[#F8DC7C] hover:to-[#DAB040] text-[#00153D] border border-[#00153D]/15 shadow-[0_4px_14px_rgba(229,183,59,0.45)] disabled:bg-slate-100 disabled:text-slate-300 disabled:border-slate-200 disabled:shadow-none disabled:pointer-events-none flex items-center justify-center transition-all cursor-pointer active:scale-95"
               >
                 <ChevronLeft
                   className="w-4 h-4 sm:w-5 sm:h-5"
@@ -359,7 +359,7 @@ export default function CoursesOffered() {
                 onClick={() => scrollToStep(metrics.activeStep + 1)}
                 disabled={!metrics.canScrollNext}
                 aria-label="Next courses"
-                className="w-9 h-9 sm:w-11 sm:h-11 rounded-full gold-shine hover:brightness-105 text-[#00153D] border border-[#00153D]/15 shadow-[0_4px_14px_rgba(229,183,59,0.45)] disabled:bg-slate-100 disabled:text-slate-300 disabled:border-slate-200 disabled:shadow-none disabled:pointer-events-none flex items-center justify-center transition-all cursor-pointer active:scale-95"
+                className="w-9 h-9 sm:w-11 sm:h-11 rounded-full bg-gradient-to-r from-[#F5D266] via-[#E5B73B] to-[#C9961A] hover:from-[#F8DC7C] hover:to-[#DAB040] text-[#00153D] border border-[#00153D]/15 shadow-[0_4px_14px_rgba(229,183,59,0.45)] disabled:bg-slate-100 disabled:text-slate-300 disabled:border-slate-200 disabled:shadow-none disabled:pointer-events-none flex items-center justify-center transition-all cursor-pointer active:scale-95"
               >
                 <ChevronRight
                   className="w-4 h-4 sm:w-5 sm:h-5"

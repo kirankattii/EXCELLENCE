@@ -117,7 +117,7 @@ export default function CoursesFaq({ faqs }: { faqs: FaqItem[] }) {
           <div className="flex flex-wrap items-center justify-center gap-3 shrink-0">
             <Link
               href="/enroll"
-              className="group inline-flex items-center gap-2 gold-shine hover:brightness-105 text-[#00153D] font-black text-xs sm:text-sm px-5 py-3 rounded-full transition-colors"
+              className="group inline-flex items-center gap-2 bg-gradient-to-r from-[#F5D266] via-[#E5B73B] to-[#C9961A] hover:from-[#F8DC7C] hover:to-[#DAB040] text-[#00153D] font-black text-xs sm:text-sm px-5 py-3 rounded-full transition-colors"
             >
               <span>Apply Now</span>
               <AnimatedArrow size={14} />

@@ -528,7 +528,7 @@ export default function BlogsClient() {
 
               <h3 className="text-2xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-tight">
                 Turn Culinary Passion into a{" "}
-                <span className="text-[#F2CE63]">World-Class Career</span>
+                <span className="gold-text-metallic">World-Class Career</span>
               </h3>
 
               <p className="text-slate-300 text-sm sm:text-base leading-relaxed max-w-2xl font-normal">
