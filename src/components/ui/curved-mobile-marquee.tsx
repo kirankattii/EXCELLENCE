@@ -247,7 +247,7 @@ export function CurvedMobileMarquee({
             }}
             className={`w-full h-full flex flex-col justify-start relative bg-white rounded-3xl p-3 shadow-[0_16px_40px_rgba(0,21,61,0.22)] border border-white transition-all duration-300 hover:scale-105 ${
               card.featured
-                ? "ring-2 ring-[#FFDE03] shadow-[0_20px_50px_rgba(255,222,3,0.35)]"
+                ? "ring-2 ring-[#F2CE63] shadow-[0_20px_50px_rgba(229,183,59,0.35)]"
                 : ""
             }`}
           >
@@ -260,7 +260,7 @@ export function CurvedMobileMarquee({
                 className="object-cover"
                 sizes="(max-width: 640px) 215px, 260px"
               />
-              <div className="absolute top-2 left-2 bg-[#00153D]/85 text-[#FFDE03] text-[9px] sm:text-[9.5px] font-black px-2 sm:px-2.5 py-0.5 rounded-full backdrop-blur-xs">
+              <div className="absolute top-2 left-2 bg-[#00153D]/85 text-[#F2CE63] text-[9px] sm:text-[9.5px] font-black px-2 sm:px-2.5 py-0.5 rounded-full backdrop-blur-xs">
                 {card.badge}
               </div>
             </div>

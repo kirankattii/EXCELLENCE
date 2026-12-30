@@ -88,7 +88,7 @@ export default function FeaturedCourses() {
                     fill
                     className="object-cover group-hover:scale-105 transition-transform duration-500"
                   />
-                  <div className="absolute top-4 left-4 bg-[#FFDE03] text-[#00153D] px-3.5 py-1 rounded-full text-xs font-black shadow-sm">
+                  <div className="absolute top-4 left-4 gold-metallic text-[#00153D] px-3.5 py-1 rounded-full text-xs font-black shadow-sm">
                     {card.tag}
                   </div>
                 </Link>
@@ -139,7 +139,7 @@ export default function FeaturedCourses() {
                   <AnimatedArrow
                     direction="right"
                     size={15}
-                    className="text-[#FFDE03] group-hover:text-white"
+                    className="text-[#F2CE63] group-hover:text-white"
                   />
                 </Link>
               </div>

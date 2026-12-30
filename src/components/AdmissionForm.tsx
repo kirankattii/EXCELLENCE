@@ -368,7 +368,7 @@ export default function AdmissionForm() {
                       <span className="flex items-center gap-2 sm:gap-2.5 min-w-0">
                         {selectedOption ? (
                           <>
-                            <span className="inline-flex items-center px-1.5 sm:px-2 py-0.5 rounded-full bg-[#FFDE03] text-[#00153D] text-[9px] sm:text-[10px] font-black shrink-0">
+                            <span className="inline-flex items-center px-1.5 sm:px-2 py-0.5 rounded-full gold-metallic text-[#00153D] text-[9px] sm:text-[10px] font-black shrink-0">
                               {selectedOption.level}
                             </span>
                             <span className="font-semibold text-slate-900 truncate">
@@ -450,7 +450,7 @@ export default function AdmissionForm() {
                                   </span>
                                 </span>
                                 {isSelected && (
-                                  <span className="w-5 h-5 rounded-full bg-[#FFDE03] text-[#00153D] flex items-center justify-center shrink-0">
+                                  <span className="w-5 h-5 rounded-full gold-metallic text-[#00153D] flex items-center justify-center shrink-0">
                                     <Check
                                       className="w-3.5 h-3.5"
                                       aria-hidden="true"
@@ -497,7 +497,7 @@ export default function AdmissionForm() {
                     <button
                       type="submit"
                       disabled={submitting}
-                      className="w-full inline-flex items-center justify-center gap-2 bg-[#FFDE03] hover:bg-[#DAB040] disabled:opacity-70 text-[#00153D] font-black text-sm py-3 sm:py-4 px-5 sm:px-6 rounded-full shadow-[0_8px_24px_rgba(255,222,3,0.35)] hover:shadow-[0_12px_28px_rgba(255,222,3,0.45)] transition-all min-h-[44px] sm:min-h-[48px] active:scale-95"
+                      className="w-full inline-flex items-center justify-center gap-2 gold-shine hover:brightness-105 disabled:opacity-70 text-[#00153D] font-black text-sm py-3 sm:py-4 px-5 sm:px-6 rounded-full shadow-[0_8px_24px_rgba(229,183,59,0.35)] hover:shadow-[0_12px_28px_rgba(229,183,59,0.45)] transition-all min-h-[44px] sm:min-h-[48px] active:scale-95"
                     >
                       {submitting ? (
                         <span>Submitting Application...</span>
@@ -579,7 +579,7 @@ export default function AdmissionForm() {
 
             <div className="bg-white rounded-2xl sm:rounded-[28px] p-4 sm:p-7 border border-slate-200/90 shadow-[0_4px_20px_rgba(0,21,61,0.03)] hover:shadow-md hover:border-[#022653]/40 transition-all space-y-2">
               <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-xl bg-[#FFDE03] text-[#00153D] flex items-center justify-center shadow-xs font-black shrink-0">
+                <div className="w-10 h-10 rounded-xl gold-metallic text-[#00153D] flex items-center justify-center shadow-xs font-black shrink-0">
                   <Phone className="w-5 h-5" aria-hidden="true" />
                 </div>
                 <div>
@@ -625,7 +625,7 @@ export default function AdmissionForm() {
 
             <div className="bg-white rounded-2xl sm:rounded-[28px] p-4 sm:p-7 border border-slate-200/90 shadow-[0_4px_20px_rgba(0,21,61,0.03)] hover:shadow-md hover:border-[#022653]/40 transition-all space-y-2">
               <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-xl bg-[#FFDE03] text-[#00153D] flex items-center justify-center shadow-xs font-black shrink-0">
+                <div className="w-10 h-10 rounded-xl gold-metallic text-[#00153D] flex items-center justify-center shadow-xs font-black shrink-0">
                   <Clock className="w-5 h-5" aria-hidden="true" />
                 </div>
                 <div>

@@ -59,7 +59,7 @@ export default function BlogSection() {
                     className="object-cover group-hover:scale-105 transition-transform duration-500"
                     sizes="(max-width: 768px) 280px, 33vw"
                   />
-                  <div className="absolute top-3 left-3 bg-[#FFDE03] text-[#00153D] px-3 py-0.5 rounded-full text-[11px] font-black shadow-sm">
+                  <div className="absolute top-3 left-3 gold-metallic text-[#00153D] px-3 py-0.5 rounded-full text-[11px] font-black shadow-sm">
                     {post.category}
                   </div>
                 </div>
@@ -103,7 +103,7 @@ export default function BlogSection() {
                 <Link
                   href={`/blogs/${post.slug}`}
                   aria-label={`Read ${post.title}`}
-                  className="w-7 h-7 rounded-full bg-[#EEF2F9] flex items-center justify-center group-hover:bg-[#FFDE03] group-hover:text-[#00153D] group-hover:scale-110 transition-all duration-200 overflow-hidden"
+                  className="w-7 h-7 rounded-full bg-[#EEF2F9] flex items-center justify-center group-hover:gold-metallic group-hover:text-[#00153D] group-hover:scale-110 transition-all duration-200 overflow-hidden"
                 >
                   <AnimatedArrow trigger="card" size={14} />
                 </Link>

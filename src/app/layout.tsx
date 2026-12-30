@@ -159,7 +159,7 @@ export default function RootLayout({
       lang="en"
       className={`${inter.variable} ${jetbrainsMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col bg-[#FAF9FD] text-[#1A1B1F] selection:bg-[#FFDE03] selection:text-[#3E2E00]">
+      <body className="min-h-full flex flex-col bg-[#FAF9FD] text-[#1A1B1F] selection:gold-metallic selection:text-[#3E2E00]">
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{

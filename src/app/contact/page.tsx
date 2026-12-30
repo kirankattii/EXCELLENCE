@@ -56,25 +56,25 @@ export default function ContactPage() {
             >
               <Link
                 href="/"
-                className="hover:text-[#FFDE03] transition-colors"
+                className="hover:text-[#F2CE63] transition-colors"
               >
                 Home
               </Link>
               <ChevronRight
-                className="w-3.5 h-3.5 text-[#FFDE03]"
+                className="w-3.5 h-3.5 text-[#F2CE63]"
                 aria-hidden="true"
               />
-              <span className="text-[#FFDE03] font-black">Contact</span>
+              <span className="text-[#F2CE63] font-black">Contact</span>
             </nav>
 
             <div className="space-y-4 max-w-6xl mx-auto">
-              <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#00153D]/30 border border-white/25 backdrop-blur-md text-[11px] font-black uppercase tracking-widest text-[#FFDE03]">
+              <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#00153D]/30 border border-white/25 backdrop-blur-md text-[11px] font-black uppercase tracking-widest text-[#F2CE63]">
                 <Sparkles className="w-3.5 h-3.5" aria-hidden="true" />
                 <span>EXCELLENCE EDUCATION ACADEMY • ALTO PORVORIM, GOA</span>
               </div>
 
               <h1 className="text-4xl sm:text-6xl lg:text-7xl font-black tracking-tight text-white leading-[1.05] drop-shadow-[0_4px_24px_rgba(0,0,0,0.3)]">
-                Contact <span className="text-[#FFDE03]">Us</span>
+                Contact <span className="text-[#F2CE63]">Us</span>
               </h1>
 
               <p className="text-base sm:text-xl text-white/95 max-w-4xl mx-auto font-medium leading-relaxed">
@@ -87,7 +87,7 @@ export default function ContactPage() {
             <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
               <a
                 href="tel:+918329208271"
-                className="inline-flex items-center gap-2 bg-[#FFDE03] hover:bg-[#DAB040] text-[#00153D] px-5 py-2.5 rounded-full text-xs sm:text-sm font-black shadow-md transition-transform hover:-translate-y-0.5"
+                className="inline-flex items-center gap-2 gold-shine hover:brightness-105 text-[#00153D] px-5 py-2.5 rounded-full text-xs sm:text-sm font-black shadow-md transition-transform hover:-translate-y-0.5"
               >
                 <Phone className="w-4 h-4" aria-hidden="true" />
                 <span>+91 8329208271</span>
@@ -96,14 +96,14 @@ export default function ContactPage() {
                 href="tel:+918322418414"
                 className="inline-flex items-center gap-2 bg-white/15 hover:bg-white/25 border border-white/30 backdrop-blur-md text-white px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold transition-colors"
               >
-                <Phone className="w-4 h-4 text-[#FFDE03]" aria-hidden="true" />
+                <Phone className="w-4 h-4 text-[#F2CE63]" aria-hidden="true" />
                 <span>0832 2418414</span>
               </a>
               <a
                 href="mailto:contact@exceleduacademy.com"
                 className="inline-flex items-center gap-2 bg-white/15 hover:bg-white/25 border border-white/30 backdrop-blur-md text-white px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold transition-colors"
               >
-                <Mail className="w-4 h-4 text-[#FFDE03]" aria-hidden="true" />
+                <Mail className="w-4 h-4 text-[#F2CE63]" aria-hidden="true" />
                 <span>contact@exceleduacademy.com</span>
               </a>
             </div>
@@ -133,7 +133,7 @@ export default function ContactPage() {
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#00153D]/80 via-transparent to-transparent" />
                 <div className="absolute bottom-6 left-6 right-6 text-white space-y-1">
-                  <span className="inline-block bg-[#FFDE03] text-[#00153D] text-[10px] font-black uppercase tracking-wider px-3 py-1 rounded-full">
+                  <span className="inline-block gold-metallic text-[#00153D] text-[10px] font-black uppercase tracking-wider px-3 py-1 rounded-full">
                     Goa Campus
                   </span>
                   <h2 className="text-xl sm:text-2xl font-black tracking-tight">
@@ -170,7 +170,7 @@ export default function ContactPage() {
                 />
 
                 <div className="space-y-4 relative z-10">
-                  <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-xs font-black text-[#FFDE03]">
+                  <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-xs font-black text-[#F2CE63]">
                     <MapPin className="w-3.5 h-3.5" aria-hidden="true" />
                     <span>CAMPUS LOCATION &amp; DIRECTIONS</span>
                   </div>
@@ -190,7 +190,7 @@ export default function ContactPage() {
                       href={MAPS_URL}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-2 bg-[#FFDE03] hover:bg-[#DAB040] text-[#00153D] font-black text-xs sm:text-sm px-7 py-3.5 rounded-full shadow-lg transition-transform hover:-translate-y-0.5"
+                      className="inline-flex items-center gap-2 gold-shine hover:brightness-105 text-[#00153D] font-black text-xs sm:text-sm px-7 py-3.5 rounded-full shadow-lg transition-transform hover:-translate-y-0.5"
                     >
                       <span>Open in Google Maps</span>
                       <AnimatedArrow size={15} />
@@ -210,7 +210,7 @@ export default function ContactPage() {
                       rel="noopener noreferrer"
                       aria-label="Instagram"
                       title="Instagram"
-                      className="w-10 h-10 rounded-full bg-white/10 hover:bg-[#FFDE03] text-white hover:text-[#00153D] border border-white/15 flex items-center justify-center transition-colors"
+                      className="w-10 h-10 rounded-full bg-white/10 hover:gold-metallic text-white hover:text-[#00153D] border border-white/15 flex items-center justify-center transition-colors"
                     >
                       <svg className="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                         <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
@@ -224,7 +224,7 @@ export default function ContactPage() {
                       rel="noopener noreferrer"
                       aria-label="Facebook"
                       title="Facebook"
-                      className="w-10 h-10 rounded-full bg-white/10 hover:bg-[#FFDE03] text-white hover:text-[#00153D] border border-white/15 flex items-center justify-center transition-colors"
+                      className="w-10 h-10 rounded-full bg-white/10 hover:gold-metallic text-white hover:text-[#00153D] border border-white/15 flex items-center justify-center transition-colors"
                     >
                       <svg className="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                         <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />

@@ -111,26 +111,26 @@ export default function CoursesPage() {
             >
               <Link
                 href="/"
-                className="hover:text-[#FFDE03] transition-colors"
+                className="hover:text-[#F2CE63] transition-colors"
               >
                 Home
               </Link>
               <ChevronRight
-                className="w-3.5 h-3.5 text-[#FFDE03]"
+                className="w-3.5 h-3.5 text-[#F2CE63]"
                 aria-hidden="true"
               />
-              <span className="text-[#FFDE03] font-black">Courses</span>
+              <span className="text-[#F2CE63] font-black">Courses</span>
             </nav>
 
             <div className="space-y-4 max-w-6xl mx-auto">
-              <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#00153D]/30 border border-white/25 backdrop-blur-md text-[11px] font-black uppercase tracking-widest text-[#FFDE03]">
+              <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#00153D]/30 border border-white/25 backdrop-blur-md text-[11px] font-black uppercase tracking-widest text-[#F2CE63]">
                 <Sparkles className="w-3.5 h-3.5" aria-hidden="true" />
                 <span>CTH-UK ACCREDITED CULINARY &amp; HOSPITALITY PROGRAMS</span>
               </div>
 
               <h1 className="text-4xl sm:text-6xl lg:text-7xl font-black tracking-tight text-white leading-[1.05] drop-shadow-[0_4px_24px_rgba(0,0,0,0.3)]">
                 Courses to Build Your{" "}
-                <span className="text-[#FFDE03]">Global Culinary Career</span>
+                <span className="text-[#F2CE63]">Global Culinary Career</span>
               </h1>
 
               <p className="text-base sm:text-xl text-white/95 max-w-4xl mx-auto font-medium leading-relaxed">
@@ -154,11 +154,11 @@ export default function CoursesPage() {
                 </span>
               </div>
               <span className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-white/15 border border-white/25 backdrop-blur-md text-xs font-extrabold">
-                <CheckCircle2 className="w-3.5 h-3.5 text-[#FFDE03]" aria-hidden="true" />
+                <CheckCircle2 className="w-3.5 h-3.5 text-[#F2CE63]" aria-hidden="true" />
                 <span>10th Pass or Equivalent</span>
               </span>
               <span className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-white/15 border border-white/25 backdrop-blur-md text-xs font-extrabold">
-                <CheckCircle2 className="w-3.5 h-3.5 text-[#FFDE03]" aria-hidden="true" />
+                <CheckCircle2 className="w-3.5 h-3.5 text-[#F2CE63]" aria-hidden="true" />
                 <span>Practical Training &amp; Assessments</span>
               </span>
             </div>

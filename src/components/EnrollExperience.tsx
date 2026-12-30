@@ -382,7 +382,7 @@ function EnrollForm({
                   className={`w-6 h-6 rounded-full flex items-center justify-center text-[11px] font-black shrink-0 ${
                     step1Done
                       ? "bg-[#00153D] text-white"
-                      : "bg-[#FFDE03] text-[#00153D]"
+                      : "gold-metallic text-[#00153D]"
                   }`}
                 >
                   {step1Done ? (
@@ -410,7 +410,7 @@ function EnrollForm({
                     step2Done
                       ? "bg-[#00153D] text-white"
                       : step1Done
-                        ? "bg-[#FFDE03] text-[#00153D]"
+                        ? "gold-metallic text-[#00153D]"
                         : "bg-slate-100 text-slate-500"
                   }`}
                 >
@@ -435,7 +435,7 @@ function EnrollForm({
                 <span
                   className={`w-6 h-6 rounded-full flex items-center justify-center text-[11px] font-black shrink-0 ${
                     step1Done && step2Done
-                      ? "bg-[#FFDE03] text-[#00153D]"
+                      ? "gold-metallic text-[#00153D]"
                       : "bg-slate-100 text-slate-500"
                   }`}
                 >
@@ -462,7 +462,7 @@ function EnrollForm({
             </div>
             <div className="min-w-0 flex-1">
               <div className="flex items-center gap-1.5">
-                <span className="inline-block bg-[#FFDE03] text-[#00153D] text-[9px] font-black uppercase tracking-wider px-2 py-0.5 rounded-full">
+                <span className="inline-block gold-metallic text-[#00153D] text-[9px] font-black uppercase tracking-wider px-2 py-0.5 rounded-full">
                   {selectedCourse.level}
                 </span>
                 <span className="text-[10px] font-bold text-slate-500 truncate">
@@ -492,7 +492,7 @@ function EnrollForm({
                   aria-live="polite"
                   className="py-4 text-center space-y-6"
                 >
-                  <div className="w-16 h-16 rounded-full bg-[#FFDE03] text-[#00153D] flex items-center justify-center mx-auto shadow-md">
+                  <div className="w-16 h-16 rounded-full gold-metallic text-[#00153D] flex items-center justify-center mx-auto shadow-md">
                     <CheckCircle2 className="w-8 h-8" aria-hidden="true" />
                   </div>
 
@@ -542,7 +542,7 @@ function EnrollForm({
                       )}`}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-[#FFDE03] hover:bg-[#DAB040] text-[#00153D] font-black text-xs px-6 py-3.5 rounded-full shadow-md transition-colors"
+                      className="w-full sm:w-auto inline-flex items-center justify-center gap-2 gold-shine hover:brightness-105 text-[#00153D] font-black text-xs px-6 py-3.5 rounded-full shadow-md transition-colors"
                     >
                       <MessageCircle className="w-4 h-4" aria-hidden="true" />
                       <span>Fast-Track on WhatsApp</span>
@@ -617,7 +617,7 @@ function EnrollForm({
                         </label>
 
                         {wasAutoSelected && selectedCourse && (
-                          <span className="inline-flex items-center gap-1 bg-[#FFDE03] text-[#00153D] text-[10px] font-black px-2.5 py-0.5 rounded-full">
+                          <span className="inline-flex items-center gap-1 gold-metallic text-[#00153D] text-[10px] font-black px-2.5 py-0.5 rounded-full">
                             <Sparkles className="w-3 h-3" aria-hidden="true" />
                             <span>Pre-selected for you</span>
                           </span>
@@ -871,7 +871,7 @@ function EnrollForm({
                               htmlFor={inputId}
                               className={`flex items-center justify-center gap-1.5 px-2.5 sm:px-3 py-1.5 sm:py-2.5 rounded-xl border text-xs font-bold cursor-pointer transition-all min-h-[38px] sm:min-h-[44px] whitespace-nowrap has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-[#022653] has-[:focus-visible]:outline-offset-2 ${
                                 checked
-                                  ? "bg-[#00153D] border-[#00153D] text-[#FFDE03] shadow-xs"
+                                  ? "bg-[#00153D] border-[#00153D] text-[#F2CE63] shadow-xs"
                                   : "bg-slate-50 border-slate-200 text-slate-700 hover:border-slate-300"
                               }`}
                             >
@@ -915,7 +915,7 @@ function EnrollForm({
                     <button
                       type="submit"
                       disabled={submitting}
-                      className="w-full inline-flex items-center justify-center gap-2 bg-[#FFDE03] hover:bg-[#DAB040] disabled:opacity-70 text-[#00153D] font-black text-sm sm:text-base py-3 sm:py-4 px-5 sm:px-6 rounded-full shadow-[0_8px_24px_rgba(255,222,3,0.4)] hover:shadow-[0_12px_30px_rgba(255,222,3,0.5)] transition-all min-h-[44px] sm:min-h-[52px] active:scale-95 cursor-pointer"
+                      className="w-full inline-flex items-center justify-center gap-2 gold-shine hover:brightness-105 disabled:opacity-70 text-[#00153D] font-black text-sm sm:text-base py-3 sm:py-4 px-5 sm:px-6 rounded-full shadow-[0_8px_24px_rgba(229,183,59,0.4)] hover:shadow-[0_12px_30px_rgba(229,183,59,0.5)] transition-all min-h-[44px] sm:min-h-[52px] active:scale-95 cursor-pointer"
                     >
                       {submitting ? (
                         <span>Submitting Application...</span>
@@ -982,7 +982,7 @@ function EnrollForm({
                     <div className="absolute inset-0 bg-gradient-to-t from-[#00153D]/80 via-[#00153D]/20 to-transparent" />
 
                     <div className="absolute top-4 left-4 right-4 flex items-center justify-between gap-2">
-                      <span className="inline-flex items-center gap-1.5 bg-[#FFDE03] text-[#00153D] text-[10px] font-black uppercase tracking-wider px-3 py-1 rounded-full shadow-sm">
+                      <span className="inline-flex items-center gap-1.5 gold-metallic text-[#00153D] text-[10px] font-black uppercase tracking-wider px-3 py-1 rounded-full shadow-sm">
                         <Award className="w-3 h-3" aria-hidden="true" />
                         <span>{selectedCourse.level}</span>
                       </span>
@@ -992,7 +992,7 @@ function EnrollForm({
                     </div>
 
                     <div className="absolute inset-x-0 bottom-0 p-5 text-white">
-                      <span className="text-[10px] font-black uppercase tracking-widest text-[#FFDE03]">
+                      <span className="text-[10px] font-black uppercase tracking-widest text-[#F2CE63]">
                         Selected Program
                       </span>
                       <h3 className="text-lg sm:text-xl font-black tracking-tight leading-snug mt-0.5">
@@ -1117,7 +1117,7 @@ function EnrollForm({
             {/* What Happens Next Card */}
             <div className="bg-[#00153D] text-white rounded-3xl sm:rounded-[32px] p-5 sm:p-7 space-y-4 sm:space-y-5 shadow-xl">
               <div className="space-y-1">
-                <span className="text-[10px] font-black uppercase tracking-widest text-[#FFDE03]">
+                <span className="text-[10px] font-black uppercase tracking-widest text-[#F2CE63]">
                   Admissions Process
                 </span>
                 <h3 className="text-lg font-black tracking-tight">
@@ -1127,7 +1127,7 @@ function EnrollForm({
 
               <ol className="space-y-3.5 text-xs">
                 <li className="flex items-start gap-3">
-                  <span className="w-6 h-6 rounded-full bg-[#FFDE03] text-[#00153D] font-black text-[11px] flex items-center justify-center shrink-0 mt-0.5">
+                  <span className="w-6 h-6 rounded-full gold-metallic text-[#00153D] font-black text-[11px] flex items-center justify-center shrink-0 mt-0.5">
                     1
                   </span>
                   <div>
@@ -1141,7 +1141,7 @@ function EnrollForm({
                   </div>
                 </li>
                 <li className="flex items-start gap-3">
-                  <span className="w-6 h-6 rounded-full bg-white/15 text-[#FFDE03] font-black text-[11px] flex items-center justify-center shrink-0 mt-0.5">
+                  <span className="w-6 h-6 rounded-full bg-white/15 text-[#F2CE63] font-black text-[11px] flex items-center justify-center shrink-0 mt-0.5">
                     2
                   </span>
                   <div>
@@ -1155,7 +1155,7 @@ function EnrollForm({
                   </div>
                 </li>
                 <li className="flex items-start gap-3">
-                  <span className="w-6 h-6 rounded-full bg-white/15 text-[#FFDE03] font-black text-[11px] flex items-center justify-center shrink-0 mt-0.5">
+                  <span className="w-6 h-6 rounded-full bg-white/15 text-[#F2CE63] font-black text-[11px] flex items-center justify-center shrink-0 mt-0.5">
                     3
                   </span>
                   <div>
@@ -1174,14 +1174,14 @@ function EnrollForm({
                 <div className="flex flex-wrap items-center gap-3">
                   <a
                     href="tel:+918329208271"
-                    className="inline-flex items-center gap-1.5 font-bold text-[#FFDE03] hover:underline"
+                    className="inline-flex items-center gap-1.5 font-bold text-[#F2CE63] hover:underline"
                   >
                     <Phone className="w-3.5 h-3.5" aria-hidden="true" />
                     <span>+91 8329208271</span>
                   </a>
                   <a
                     href="tel:+918322418414"
-                    className="inline-flex items-center gap-1.5 font-bold text-[#FFDE03] hover:underline"
+                    className="inline-flex items-center gap-1.5 font-bold text-[#F2CE63] hover:underline"
                   >
                     <Phone className="w-3.5 h-3.5" aria-hidden="true" />
                     <span>0832 2418414</span>

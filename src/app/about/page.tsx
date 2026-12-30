@@ -188,24 +188,24 @@ export default function AboutPage() {
               aria-label="Breadcrumb"
               className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/15 border border-white/25 backdrop-blur-md text-xs font-bold text-white/95"
             >
-              <Link href="/" className="hover:text-[#FFDE03] transition-colors">
+              <Link href="/" className="hover:text-[#F2CE63] transition-colors">
                 Home
               </Link>
               <ChevronRight
-                className="w-3.5 h-3.5 text-[#FFDE03]"
+                className="w-3.5 h-3.5 text-[#F2CE63]"
                 aria-hidden="true"
               />
-              <span className="text-[#FFDE03] font-black">About</span>
+              <span className="text-[#F2CE63] font-black">About</span>
             </nav>
 
             <div className="space-y-4 max-w-6xl mx-auto">
-              <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#00153D]/30 border border-white/25 backdrop-blur-md text-[11px] font-black uppercase tracking-widest text-[#FFDE03]">
+              <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#00153D]/30 border border-white/25 backdrop-blur-md text-[11px] font-black uppercase tracking-widest text-[#F2CE63]">
                 <Sparkles className="w-3.5 h-3.5" aria-hidden="true" />
                 <span>WHO WE ARE</span>
               </div>
 
               <h1 className="text-4xl sm:text-6xl lg:text-7xl font-black tracking-tight text-white leading-[1.05] drop-shadow-[0_4px_24px_rgba(0,0,0,0.3)]">
-                About <span className="text-[#FFDE03]">Us</span>
+                About <span className="text-[#F2CE63]">Us</span>
               </h1>
 
               <p className="text-base sm:text-xl text-white/95 max-w-4xl mx-auto font-medium leading-relaxed">
@@ -265,7 +265,7 @@ export default function AboutPage() {
                       100+ Countries Recognition
                     </p>
                   </div>
-                  <div className="rounded-2xl bg-[#FFDE03] border border-[#DAB040]/25 p-4">
+                  <div className="rounded-2xl gold-metallic border border-[#DAB040]/25 p-4">
                     <p className="text-2xl font-black text-[#00153D]">
                       40+ Yrs
                     </p>
@@ -281,7 +281,7 @@ export default function AboutPage() {
                     className="inline-flex items-center gap-1.5 sm:gap-2 bg-[#00153D] hover:bg-black text-white font-black text-xs sm:text-sm px-4.5 sm:px-8 py-2.5 sm:py-4 rounded-full shadow-lg transition-all hover:-translate-y-0.5 active:scale-95"
                   >
                     <span>Enquire for Admissions</span>
-                    <AnimatedArrow size={14} className="text-[#FFDE03]" boxClassName="h-4 w-4 sm:h-5 sm:w-[17px]" />
+                    <AnimatedArrow size={14} className="text-[#F2CE63]" boxClassName="h-4 w-4 sm:h-5 sm:w-[17px]" />
                   </Link>
                   <Link
                     href="/courses"
@@ -364,7 +364,7 @@ export default function AboutPage() {
                   aria-hidden="true"
                 />
                 <div className="space-y-4 relative z-10">
-                  <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#FFDE03] text-[#00153D] text-xs font-black uppercase tracking-wider">
+                  <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full gold-metallic text-[#00153D] text-xs font-black uppercase tracking-wider">
                     <Sparkles className="w-3.5 h-3.5" aria-hidden="true" />
                     <span>Our Vision</span>
                   </div>
@@ -398,7 +398,7 @@ export default function AboutPage() {
                     {MISSION_POINTS.map((point, idx) => (
                       <li key={idx} className="flex items-start gap-2.5">
                         <CheckCircle2
-                          className="w-4 h-4 text-[#FFDE03] flex-shrink-0 mt-1"
+                          className="w-4 h-4 text-[#F2CE63] flex-shrink-0 mt-1"
                           aria-hidden="true"
                         />
                         <span>{point}</span>
@@ -420,7 +420,7 @@ export default function AboutPage() {
                     Goals
                   </h3>
                 </div>
-                <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#FFDE03] text-[#00153D] text-xs font-black self-start sm:self-auto">
+                <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full gold-metallic text-[#00153D] text-xs font-black self-start sm:self-auto">
                   Aligned With UK Standards
                 </span>
               </div>
@@ -431,7 +431,7 @@ export default function AboutPage() {
                     key={idx}
                     className="flex items-start gap-3 rounded-2xl bg-[#FAF9FD] p-5 border border-slate-200/80 shadow-xs"
                   >
-                    <div className="w-6 h-6 rounded-full bg-[#FFDE03] text-[#00153D] flex items-center justify-center flex-shrink-0 mt-0.5">
+                    <div className="w-6 h-6 rounded-full gold-metallic text-[#00153D] flex items-center justify-center flex-shrink-0 mt-0.5">
                       <CheckCircle2 className="w-4 h-4" aria-hidden="true" />
                     </div>
                     <span className="text-sm font-bold text-slate-800 leading-snug">
@@ -496,7 +496,7 @@ export default function AboutPage() {
                     <div className="space-y-2.5 sm:space-y-3">
                       <div className="flex items-center justify-between gap-3">
                         <div className="flex items-center gap-3 min-w-0">
-                          <div className="w-10 h-10 sm:w-11 sm:h-11 rounded-xl sm:rounded-2xl bg-[#FFDE03] text-[#00153D] flex items-center justify-center shrink-0 shadow-sm group-hover:scale-105 transition-transform">
+                          <div className="w-10 h-10 sm:w-11 sm:h-11 rounded-xl sm:rounded-2xl gold-metallic text-[#00153D] flex items-center justify-center shrink-0 shadow-sm group-hover:scale-105 transition-transform">
                             <Icon className="w-5 h-5" aria-hidden="true" />
                           </div>
                           <h3 className="text-base sm:text-lg font-black text-slate-950 tracking-tight leading-snug">
@@ -554,7 +554,7 @@ export default function AboutPage() {
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-[#00153D]/85 via-[#00153D]/20 to-transparent opacity-85 group-hover:opacity-95 transition-opacity" />
                     <div className="absolute top-4 left-4">
-                      <span className="inline-block bg-[#FFDE03] text-[#00153D] text-[10px] font-black uppercase tracking-wider px-3.5 py-1 rounded-full shadow-sm">
+                      <span className="inline-block gold-metallic text-[#00153D] text-[10px] font-black uppercase tracking-wider px-3.5 py-1 rounded-full shadow-sm">
                         {item.tag}
                       </span>
                     </div>
@@ -610,7 +610,7 @@ export default function AboutPage() {
                       />
                       <div className="absolute inset-0 bg-gradient-to-t from-[#00153D]/65 via-transparent to-transparent pointer-events-none" />
                       <div className="absolute bottom-3.5 left-3.5 right-3.5 flex items-center justify-between">
-                        <span className="inline-flex items-center gap-1.5 bg-[#FFDE03] text-[#00153D] text-[10px] font-black uppercase tracking-wider px-2.5 py-1 rounded-full shadow-sm">
+                        <span className="inline-flex items-center gap-1.5 gold-metallic text-[#00153D] text-[10px] font-black uppercase tracking-wider px-2.5 py-1 rounded-full shadow-sm">
                           <GraduationCap className="w-3 h-3" aria-hidden="true" />
                           <span>{advisor.badge}</span>
                         </span>

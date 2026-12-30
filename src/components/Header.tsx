@@ -147,7 +147,7 @@ export default function Header() {
               pathname === "/about"
                 ? isScrolled
                   ? "text-[#022653] font-bold"
-                  : "text-[#FFDE03] font-bold"
+                  : "text-[#F2CE63] font-bold"
                 : isScrolled
                   ? "hover:text-[#022653]"
                   : "hover:text-white"
@@ -162,7 +162,7 @@ export default function Header() {
               pathname === "/courses"
                 ? isScrolled
                   ? "text-[#022653] font-bold"
-                  : "text-[#FFDE03] font-bold"
+                  : "text-[#F2CE63] font-bold"
                 : isScrolled
                   ? "hover:text-[#022653]"
                   : "hover:text-white"
@@ -177,7 +177,7 @@ export default function Header() {
               pathname === "/gallery"
                 ? isScrolled
                   ? "text-[#022653] font-bold"
-                  : "text-[#FFDE03] font-bold"
+                  : "text-[#F2CE63] font-bold"
                 : isScrolled
                   ? "hover:text-[#022653]"
                   : "hover:text-white"
@@ -191,7 +191,7 @@ export default function Header() {
               pathname?.startsWith("/blogs")
                 ? isScrolled
                   ? "text-[#022653] font-bold"
-                  : "text-[#FFDE03] font-bold"
+                  : "text-[#F2CE63] font-bold"
                 : isScrolled
                   ? "hover:text-[#022653]"
                   : "hover:text-white"
@@ -205,7 +205,7 @@ export default function Header() {
               pathname === "/why-us"
                 ? isScrolled
                   ? "text-[#022653] font-bold"
-                  : "text-[#FFDE03] font-bold"
+                  : "text-[#F2CE63] font-bold"
                 : isScrolled
                   ? "hover:text-[#022653]"
                   : "hover:text-white"
@@ -219,7 +219,7 @@ export default function Header() {
               pathname === "/contact"
                 ? isScrolled
                   ? "text-[#022653] font-bold"
-                  : "text-[#FFDE03] font-bold"
+                  : "text-[#F2CE63] font-bold"
                 : isScrolled
                   ? "hover:text-[#022653]"
                   : "hover:text-white"
@@ -239,21 +239,21 @@ export default function Header() {
                 : "text-white/95 border border-white/30 hover:bg-white/15"
             }`}
           >
-            <Phone className="w-3.5 h-3.5 text-[#FFDE03]" />
+            <Phone className="w-3.5 h-3.5 text-[#F2CE63]" />
             <span>+91 8329208271</span>
           </a>
 
           {/* Electric Lime Pill Button: Strictly hidden on mobile, visible on sm+ */}
           <Link
             href="/enroll"
-            className="hidden sm:inline-flex items-center gap-1.5 px-4.5 sm:px-5 py-2 sm:py-2.5 rounded-full bg-[#FFDE03] hover:bg-[#DAB040] text-[#00153D] font-black text-xs sm:text-sm shadow-[0_4px_16px_rgba(255,222,3,0.45)] hover:shadow-[0_6px_22px_rgba(255,222,3,0.55)] transition-all active:scale-95 hover:scale-105"
+            className="hidden sm:inline-flex items-center gap-1.5 px-4.5 sm:px-5 py-2 sm:py-2.5 rounded-full gold-shine hover:brightness-105 text-[#00153D] font-black text-xs sm:text-sm shadow-[0_4px_16px_rgba(229,183,59,0.45)] hover:shadow-[0_6px_22px_rgba(229,183,59,0.55)] transition-all active:scale-95 hover:scale-105"
           >
             <span>Apply Now</span>
             <div className="w-4 h-4 rounded-full bg-[#00153D] flex items-center justify-center overflow-hidden">
               <AnimatedArrow
                 size={11}
                 boxClassName="h-3.5 w-3.5"
-                className="text-[#FFDE03]"
+                className="text-[#F2CE63]"
               />
             </div>
           </Link>
@@ -353,7 +353,7 @@ export default function Header() {
                 <Link
                   href="/enroll"
                   onClick={() => setMobileMenuOpen(false)}
-                  className="flex items-center justify-center gap-2 bg-[#FFDE03] text-[#00153D] font-black text-xs py-3 rounded-full shadow-md hover:bg-[#DAB040]"
+                  className="flex items-center justify-center gap-2 gold-metallic text-[#00153D] font-black text-xs py-3 rounded-full shadow-md hover:bg-[#DAB040]"
                 >
                   <span>Apply / Enroll Now</span>
                   <AnimatedArrow size={15} />

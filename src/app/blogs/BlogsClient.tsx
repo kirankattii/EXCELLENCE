@@ -349,7 +349,7 @@ export default function BlogsClient() {
                     sizes="(max-width: 1024px) 100vw, 60vw"
                   />
                   <div className="absolute top-5 left-5 flex items-center gap-2">
-                    <span className="bg-[#FFDE03] text-[#00153D] px-3.5 py-1 rounded-full text-xs font-black shadow-sm flex items-center gap-1.5">
+                    <span className="gold-metallic text-[#00153D] px-3.5 py-1 rounded-full text-xs font-black shadow-sm flex items-center gap-1.5">
                       <Sparkles className="w-3.5 h-3.5" />
                       <span>FEATURED GUIDE</span>
                     </span>
@@ -468,7 +468,7 @@ export default function BlogsClient() {
                         className="object-cover group-hover:scale-105 transition-transform duration-500"
                         sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                       />
-                      <div className="absolute top-4 left-4 bg-[#FFDE03] text-[#00153D] px-3.5 py-1 rounded-full text-xs font-black shadow-sm">
+                      <div className="absolute top-4 left-4 gold-metallic text-[#00153D] px-3.5 py-1 rounded-full text-xs font-black shadow-sm">
                         {post.category}
                       </div>
                     </div>
@@ -507,7 +507,7 @@ export default function BlogsClient() {
                   <Link
                     href={`/blogs/${post.slug}`}
                     aria-label={`Read ${post.title}`}
-                    className="w-8 h-8 rounded-full bg-[#EEF2F9] flex items-center justify-center group-hover:bg-[#FFDE03] group-hover:text-[#00153D] group-hover:scale-110 transition-all duration-200 overflow-hidden"
+                    className="w-8 h-8 rounded-full bg-[#EEF2F9] flex items-center justify-center group-hover:gold-metallic group-hover:text-[#00153D] group-hover:scale-110 transition-all duration-200 overflow-hidden"
                   >
                     <AnimatedArrow trigger="card" size={15} />
                   </Link>
@@ -521,14 +521,14 @@ export default function BlogsClient() {
         <ScrollReveal variant="fade-up">
           <div className="bg-gradient-to-br from-[#00153D] via-[#10305D] to-[#00153D] rounded-[36px] p-8 sm:p-14 text-white relative overflow-hidden shadow-xl">
             <div className="max-w-3xl space-y-6 relative z-10">
-              <span className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#FFDE03] text-[#00153D] text-xs font-black uppercase tracking-wider">
+              <span className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full gold-metallic text-[#00153D] text-xs font-black uppercase tracking-wider">
                 <Sparkles className="w-3.5 h-3.5" />
                 <span>ADMISSIONS &amp; CAMPUS TOURS</span>
               </span>
 
               <h3 className="text-2xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-tight">
                 Turn Culinary Passion into a{" "}
-                <span className="text-[#FFDE03]">World-Class Career</span>
+                <span className="text-[#F2CE63]">World-Class Career</span>
               </h3>
 
               <p className="text-slate-300 text-sm sm:text-base leading-relaxed max-w-2xl font-normal">
@@ -538,7 +538,7 @@ export default function BlogsClient() {
               <div className="flex flex-wrap items-center gap-4 pt-2">
                 <Link
                   href="/enroll"
-                  className="inline-flex items-center gap-2 bg-[#FFDE03] text-[#00153D] hover:bg-white font-black text-sm px-7 py-3.5 rounded-full shadow-md transition-all duration-200 hover:-translate-y-0.5"
+                  className="inline-flex items-center gap-2 gold-metallic text-[#00153D] hover:bg-white font-black text-sm px-7 py-3.5 rounded-full shadow-md transition-all duration-200 hover:-translate-y-0.5"
                 >
                   <span>Apply for Admission</span>
                   <AnimatedArrow size={14} />

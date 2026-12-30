@@ -24,8 +24,8 @@ export default function AboutSection() {
                 fill
                 className="object-cover"
               />
-              <div className="absolute top-4 left-4 bg-[#00153D]/90 text-[#FFDE03] border border-white/20 backdrop-blur-md px-4 py-1.5 rounded-full text-xs font-black shadow-md flex items-center gap-1.5">
-                <Sparkles className="w-3.5 h-3.5 text-[#FFDE03]" />
+              <div className="absolute top-4 left-4 bg-[#00153D]/90 text-[#F2CE63] border border-white/20 backdrop-blur-md px-4 py-1.5 rounded-full text-xs font-black shadow-md flex items-center gap-1.5">
+                <Sparkles className="w-3.5 h-3.5 text-[#F2CE63]" />
                 <span>Goa Campus &amp; Training Labs</span>
               </div>
             </div>
@@ -82,7 +82,7 @@ export default function AboutSection() {
             <div className="space-y-3 pt-2">
               {bullets.map((b, i) => (
                 <div key={i} className="flex items-start gap-3 text-sm text-slate-700 font-medium">
-                  <div className="w-5 h-5 rounded-full bg-[#FFDE03] text-[#00153D] flex items-center justify-center flex-shrink-0 mt-0.5">
+                  <div className="w-5 h-5 rounded-full gold-metallic text-[#00153D] flex items-center justify-center flex-shrink-0 mt-0.5">
                     <CheckCircle2 className="w-3.5 h-3.5" aria-hidden="true" />
                   </div>
                   <span>{b}</span>
@@ -96,7 +96,7 @@ export default function AboutSection() {
                 className="inline-flex items-center gap-1.5 sm:gap-2 bg-[#00153D] hover:bg-black text-white font-black text-xs sm:text-sm px-4 sm:px-8 py-2.5 sm:py-4 rounded-full shadow-lg transition-all hover:-translate-y-0.5 active:scale-95"
               >
                 <span>Visit Our Goa Campus</span>
-                <AnimatedArrow size={15} className="text-[#FFDE03]" />
+                <AnimatedArrow size={15} className="text-[#F2CE63]" />
               </Link>
               <Link
                 href="/about"

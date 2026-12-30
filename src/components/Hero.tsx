@@ -2,63 +2,51 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { Phone, MessageSquare } from "lucide-react";
+import { Phone, MessageSquare, Calendar } from "lucide-react";
 import { AnimatedArrow } from "@/components/ui/AnimatedArrow";
 import { CurvedMobileMarquee } from "@/components/ui/curved-mobile-marquee";
-import { HeroAtmosphere } from "@/components/ui/HeroAtmosphere";
 
 export default function Hero() {
   const showcaseCards = [
     {
       title: "Diploma in Culinary Skills",
-      subtitle: "CTH Level 2 • 6 Months Practical",
+      subtitle: "Master global cuisines and professional kitchen techniques.",
       badge: "CTH Level 2",
       image: "/images/courses/culinary-skills.jpg",
       link: "/courses/diploma-in-culinary-skills",
       featured: true,
     },
     {
-      title: "Diploma in Patisserie & Confectionery",
-      subtitle: "CTH Level 2 • Artisan Bakery Arts",
+      title: "Diploma in Patisserie & Confectionery Skills",
+      subtitle:
+        "Turn your creativity into exquisite desserts and professional pastries.",
       badge: "CTH Level 2",
       image: "/images/courses/patisserie-skills.jpg",
       link: "/courses/diploma-in-patisserie-and-confectionery-skills",
     },
     {
       title: "Diploma in Cruise Hospitality Services",
-      subtitle: "CTH Level 2 • Maritime Fleet Careers",
+      subtitle: "Build a career in the dynamic global cruise industry.",
       badge: "CTH Level 2",
       image: "/images/courses/cruise-hospitality.jpg",
       link: "/courses/diploma-in-cruise-hospitality-services",
       featured: true,
     },
     {
-      title: "Restaurant Front of House Service",
-      subtitle: "CTH Level 2 • Fine Dining Etiquette",
+      title: "Certificate in Professional Bartending Skills",
+      subtitle:
+        "Learn mixology, beverage service and bar operations like a professional.",
       badge: "CTH Level 2",
-      image: "/images/courses/front-of-house.jpg",
-      link: "/courses/certificate-in-restaurant-front-of-house-service",
-    },
-    {
-      title: "Certificate in Professional Bartending",
-      subtitle: "CTH Level 2 • Craft Mixology & Bar Ops",
-      badge: "CTH Level 2",
-      image: "/testinomials/Copy of ASH09930.jpg",
+      image: "/images/courses/bartending-skills.jpg",
       link: "/courses/certificate-in-professional-bartending-skills",
     },
     {
-      title: "Award in Basic Cookery Skills",
-      subtitle: "CTH Level 1 • Culinary Foundation",
-      badge: "CTH Level 1",
-      image: "/images/courses/basic-cookery.jpg",
-      link: "/courses/award-in-basic-cookery-skills",
-    },
-    {
-      title: "Working Professionals (RPL)",
-      subtitle: "CTH UK • Fast-Track Certification",
-      badge: "CTH RPL",
-      image: "/images/training-kitchen.jpg",
-      link: "/courses/recognition-of-prior-learning",
+      title: "Certificate in Restaurant Front of House Service",
+      subtitle:
+        "Master guest service, fine dining etiquette and restaurant operations.",
+      badge: "CTH Level 2",
+      image: "/images/courses/front-of-house.jpg",
+      link: "/courses/certificate-in-restaurant-front-of-house-service",
     },
   ];
 
@@ -75,9 +63,21 @@ export default function Hero() {
 
   return (
     <>
-      <section className="relative pt-20 sm:pt-36 overflow-hidden text-white bg-gradient-to-b bg-[#00153D]">
-        {/* Faded White Globe, UK Flag & Cruise Ship Atmosphere */}
-        <HeroAtmosphere variant="home" />
+      <section className="relative pt-18 sm:pt-28 overflow-hidden text-white bg-[#00153D]">
+        {/* Big Ben & London Bridge Background Imagery */}
+        <Image
+          src="/images/london-cth-bg.jpg"
+          alt=""
+          fill
+          priority
+          sizes="100vw"
+          className="object-cover object-[center_35%] opacity-85 pointer-events-none select-none"
+          aria-hidden="true"
+        />
+        <div
+          className="absolute inset-0 bg-gradient-to-b from-[#00153D]/70 via-[#00153D]/45 to-[#00153D]/85 pointer-events-none"
+          aria-hidden="true"
+        />
         {/* Floating Side Action Icons (Right Edge on Desktop, Bottom Right on Mobile) */}
         <aside
           aria-label="Quick contact"
@@ -85,7 +85,7 @@ export default function Hero() {
         >
           <a
             href="tel:+918329208271"
-            className="w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-[#00153D] hover:bg-[#10305D] text-[#FFDE03] flex items-center justify-center shadow-2xl hover:scale-110 transition-all focus-visible:outline-2 focus-visible:outline-[#FFDE03]"
+            className="w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-[#00153D] hover:bg-[#10305D] text-[#F2CE63] flex items-center justify-center shadow-2xl hover:scale-110 transition-all focus-visible:outline-2 focus-visible:outline-[#F2CE63]"
             aria-label="Call Admissions Directly"
             title="Call Admissions: +91 8329208271"
           >
@@ -103,53 +103,56 @@ export default function Hero() {
           </a>
         </aside>
 
-        <div className="max-w-7xl mx-auto px-1 sm:px-8 relative z-10 text-center space-y-7 pt-4">
-          {/* Eyebrow Pill */}
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/20 border border-white/35 backdrop-blur-md text-xs font-black text-white shadow-md">
-            <span className="w-2 h-2 rounded-full bg-[#FFDE03] animate-pulse" />
-            <span>EXCELLENCE EDUCATION ACADEMY • GOA</span>
+        <div className="max-w-7xl mx-auto px-1 sm:px-8 relative z-10 text-center space-y-6 pt-2">
+          {/* Eyebrow with Gold Rules */}
+          <div className="inline-flex items-center gap-3 sm:gap-4 px-2">
+            <span className="hidden sm:block h-px w-8 bg-[#F2CE63]/80" aria-hidden="true" />
+            <span className="text-[11px] sm:text-xs font-black uppercase tracking-[0.18em] text-white/95 drop-shadow-xs">
+              International Culinary &amp; Hospitality Education in Goa
+            </span>
+            <span className="hidden sm:block h-px w-8 bg-[#F2CE63]/80" aria-hidden="true" />
           </div>
 
           {/* Main Central Heading matching Reference */}
           <div className="space-y-4 max-w-6xl mx-auto">
-            <h1 className="text-4xl sm:text-6xl lg:text-7xl font-black tracking-tight text-white leading-[1.08] drop-shadow-[0_4px_24px_rgba(0,0,0,0.35)]">
-              Craft Your Skills.{" "}
-              <span className="text-[#FFDE03] drop-shadow-[0_4px_28px_rgba(255,222,3,0.45)] underline decoration-white/40 decoration-wavy decoration-1 underline-offset-8">
-                Shape Your Future.
+            <h1 className="text-4xl sm:text-6xl lg:text-7xl font-black tracking-tight text-white leading-[1.08] drop-shadow-[0_4px_24px_rgba(0,0,0,0.4)]">
+              Don&apos;t Just Learn a Skill.
+              <br />
+              <span className="gold-text-shine drop-shadow-[0_4px_28px_rgba(229,183,59,0.45)]">
+                Build a Global Career.
               </span>
             </h1>
 
-            <p className="text-lg sm:text-2xl font-bold text-white/95 tracking-tight drop-shadow-[0_2px_12px_rgba(0,0,0,0.4)]">
-              International Culinary &amp; Hospitality Education in Goa
-            </p>
-
-            <p className="text-base sm:text-xl text-white max-w-4xl mx-auto font-medium leading-relaxed drop-shadow-[0_2px_12px_rgba(0,0,0,0.4)]">
-              Train with industry-focused practical learning at Excellence
-              Education Academy, an approved centre of the Confederation of
-              Tourism &amp; Hospitality (CTH), UK.
+            <p className="text-base sm:text-xl text-white/95 max-w-4xl mx-auto font-medium leading-relaxed drop-shadow-[0_2px_12px_rgba(0,0,0,0.45)]">
+              Professional training in Culinary, Patisserie, Bartending, Cruise
+              Hospitality and Restaurant Service with{" "}
+              <strong className="font-black text-white">
+                CTH UK Qualifications.
+              </strong>
             </p>
           </div>
 
-          {/* Action Buttons matching Reference with Electric Lime */}
+          {/* Action Buttons matching Reference */}
           <div className="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 pt-1 w-full max-w-[280px] mx-auto sm:max-w-none sm:w-auto">
             <Link
               href="/courses"
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-[#FFDE03] hover:bg-[#DAB040] text-[#00153D] font-black text-sm sm:text-base py-3 px-6 sm:py-4 sm:px-8 rounded-full shadow-[0_8px_24px_rgba(255,222,3,0.5)] hover:shadow-[0_16px_40px_rgba(255,222,3,0.7)] transition-all duration-200 hover:-translate-y-0.5 active:scale-95 hover:scale-105"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 gold-shine hover:brightness-105 text-[#00153D] font-black text-sm sm:text-base py-3 px-6 sm:py-4 sm:px-8 rounded-full shadow-[0_8px_24px_rgba(229,183,59,0.5)] hover:shadow-[0_16px_40px_rgba(229,183,59,0.7)] transition-all duration-200 hover:-translate-y-0.5 active:scale-95 hover:scale-105"
             >
               <span>Explore Our Courses</span>
               <div className="w-4 h-4 sm:w-5 sm:h-5 rounded-full bg-[#00153D] flex items-center justify-center overflow-hidden">
                 <AnimatedArrow
                   size={12}
                   boxClassName="h-3.5 w-3.5"
-                  className="text-[#FFDE03]"
+                  className="text-[#F2CE63]"
                 />
               </div>
             </Link>
 
             <Link
               href="#admissions"
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white/20 hover:bg-white/30 text-white font-bold text-sm sm:text-base py-3 px-6 sm:py-4 sm:px-7 rounded-full border border-white/40 backdrop-blur-md transition-all duration-200 shadow-md"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white/15 hover:bg-white/25 text-white font-bold text-sm sm:text-base py-3 px-6 sm:py-4 sm:px-7 rounded-full border border-white/40 backdrop-blur-md transition-all duration-200 shadow-md"
             >
+              <Calendar className="w-4 h-4 text-[#F2CE63]" aria-hidden="true" />
               <span>Book a Campus Visit</span>
             </Link>
           </div>
@@ -157,19 +160,19 @@ export default function Hero() {
           {/* Trust Badges (hidden)
           <div className="flex flex-wrap items-center justify-center gap-5 sm:gap-6 pt-1 text-xs text-white font-extrabold drop-shadow-[0_1px_6px_rgba(0,0,0,0.4)]">
             <span className="flex items-center gap-1.5">
-              <CheckCircle2 className="w-4 h-4 text-[#FFDE03]" />
+              <CheckCircle2 className="w-4 h-4 text-[#F2CE63]" />
               <span>40+ Years Trusted UK Awarding Body</span>
             </span>
             <span className="flex items-center gap-1.5">
-              <CheckCircle2 className="w-4 h-4 text-[#FFDE03]" />
+              <CheckCircle2 className="w-4 h-4 text-[#F2CE63]" />
               <span>100+ Countries Global Reach</span>
             </span>
             <span className="flex items-center gap-1.5">
-              <CheckCircle2 className="w-4 h-4 text-[#FFDE03]" />
+              <CheckCircle2 className="w-4 h-4 text-[#F2CE63]" />
               <span>100% CTH-UK Certification</span>
             </span>
             <span className="flex items-center gap-1.5">
-              <CheckCircle2 className="w-4 h-4 text-[#FFDE03]" />
+              <CheckCircle2 className="w-4 h-4 text-[#F2CE63]" />
               <span>100+ Partner Institutions</span>
             </span>
           </div>

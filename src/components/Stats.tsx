@@ -41,7 +41,7 @@ export default function Stats() {
             />
 
             <div className="space-y-4 relative z-10">
-              <span className="inline-block text-[11px] font-black uppercase tracking-wider text-[#FFDE03] bg-[#00153D]/30 px-3 py-1 rounded-full">
+              <span className="inline-block text-[11px] font-black uppercase tracking-wider text-[#F2CE63] bg-[#00153D]/30 px-3 py-1 rounded-full">
                 Certification
               </span>
 
@@ -70,7 +70,7 @@ export default function Stats() {
                 className="object-cover group-hover:scale-105 transition-transform duration-500"
               />
               <div className="absolute bottom-2 left-2 bg-[#00153D]/90 text-white text-[10px] font-black px-2.5 py-1 rounded-full backdrop-blur-xs flex items-center gap-1.5">
-                <Ship className="w-3 h-3 text-[#FFDE03]" />
+                <Ship className="w-3 h-3 text-[#F2CE63]" />
                 <span>Global Fleet Placement</span>
               </div>
             </div>
@@ -127,7 +127,7 @@ export default function Stats() {
           </StaggerItem>
 
           {/* Card 3: Electric Lime Card (lg:col-span-4) matching reference */}
-          <StaggerItem className="lg:col-span-4 bg-[#FFDE03] text-[#00153D] rounded-[32px] p-8 shadow-xl flex flex-col justify-between space-y-6 relative overflow-hidden group">
+          <StaggerItem className="lg:col-span-4 gold-metallic text-[#00153D] rounded-[32px] p-8 shadow-xl flex flex-col justify-between space-y-6 relative overflow-hidden group">
             <div className="space-y-4">
               <span className="inline-block text-[11px] font-black uppercase tracking-wider text-[#00153D] bg-white/70 px-3 py-1 rounded-full border border-black/10">
                 Global Hospitality Careers
@@ -165,7 +165,7 @@ export default function Stats() {
                 className="w-full inline-flex items-center justify-center gap-2 bg-[#00153D] hover:bg-black text-white font-black text-xs sm:text-sm py-4 px-6 rounded-full shadow-lg transition-all duration-200 active:scale-95"
               >
                 <span>Explore Placement Pathways</span>
-                <AnimatedArrow size={15} className="text-[#FFDE03]" />
+                <AnimatedArrow size={15} className="text-[#F2CE63]" />
               </Link>
             </div>
           </StaggerItem>

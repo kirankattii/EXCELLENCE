@@ -124,7 +124,7 @@ export default function CoursesCatalog() {
                   onClick={() => setActiveTrack(tab.id)}
                   className={`text-xs font-black px-4 py-2.5 rounded-full transition-all duration-200 cursor-pointer flex items-center gap-2 shrink-0 whitespace-nowrap active:scale-95 ${
                     isActive
-                      ? "bg-[#00153D] text-[#FFDE03] shadow-md shadow-slate-950/10 ring-2 ring-[#00153D]/10"
+                      ? "bg-[#00153D] text-[#F2CE63] shadow-md shadow-slate-950/10 ring-2 ring-[#00153D]/10"
                       : "bg-white text-slate-700 border border-slate-200/90 hover:border-[#022653]/40 hover:text-[#022653] shadow-2xs"
                   }`}
                 >
@@ -132,7 +132,7 @@ export default function CoursesCatalog() {
                   <span
                     className={`text-[10px] font-black px-2 py-0.5 rounded-full min-w-[20px] text-center transition-colors ${
                       isActive
-                        ? "bg-[#FFDE03] text-[#00153D]"
+                        ? "gold-metallic text-[#00153D]"
                         : "bg-slate-100 text-slate-600"
                     }`}
                   >
@@ -166,7 +166,7 @@ export default function CoursesCatalog() {
                 <div className="absolute inset-0 bg-gradient-to-t from-[#00153D]/70 via-transparent to-transparent" />
 
                 <div className="absolute top-4 left-4 right-4 flex items-center justify-between gap-2">
-                  <span className="inline-flex items-center gap-1.5 bg-[#FFDE03] text-[#00153D] px-3 py-1 rounded-full text-xs font-black shadow-sm">
+                  <span className="inline-flex items-center gap-1.5 gold-metallic text-[#00153D] px-3 py-1 rounded-full text-xs font-black shadow-sm">
                     <Award className="w-3.5 h-3.5" aria-hidden="true" />
                     <span>{course.level}</span>
                   </span>
@@ -270,7 +270,7 @@ export default function CoursesCatalog() {
                 className="w-full inline-flex items-center justify-center gap-1.5 bg-[#00153D] hover:bg-[#00153D] text-white font-black text-xs py-2.5 px-3 rounded-full shadow-sm transition-all duration-200 active:scale-95"
               >
                 <span>Enroll</span>
-                <span className="w-4 h-4 rounded-full bg-[#FFDE03] text-[#00153D] flex items-center justify-center overflow-hidden flex-shrink-0">
+                <span className="w-4 h-4 rounded-full gold-metallic text-[#00153D] flex items-center justify-center overflow-hidden flex-shrink-0">
                   <AnimatedArrow size={10} boxClassName="h-2.5 w-2.5" />
                 </span>
               </Link>

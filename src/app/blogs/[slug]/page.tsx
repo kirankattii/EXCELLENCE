@@ -208,7 +208,7 @@ export default async function BlogPostDetailPage({ params }: PageProps) {
             aria-hidden="true"
           />
           <div
-            className="absolute top-20 right-10 w-80 h-80 rounded-full bg-[#FFDE03]/5 blur-[120px] pointer-events-none"
+            className="absolute top-20 right-10 w-80 h-80 rounded-full bg-[#F2CE63]/5 blur-[120px] pointer-events-none"
             aria-hidden="true"
           />
 
@@ -227,15 +227,15 @@ export default async function BlogPostDetailPage({ params }: PageProps) {
                   Journal
                 </Link>
                 <ChevronRight className="w-3.5 h-3.5 text-slate-600" />
-                <span className="text-[#FFDE03] font-black">{post.category}</span>
+                <span className="text-[#F2CE63] font-black">{post.category}</span>
               </nav>
 
               <div className="flex items-center gap-2 text-xs font-bold">
-                <span className="bg-[#FFDE03] text-[#00153D] px-3 py-1 rounded-full text-[11px] font-black uppercase tracking-wider shadow-sm">
+                <span className="gold-metallic text-[#00153D] px-3 py-1 rounded-full text-[11px] font-black uppercase tracking-wider shadow-sm">
                   {post.category}
                 </span>
                 <span className="px-3 py-1 rounded-full bg-white/10 text-slate-300 font-semibold text-[11px] flex items-center gap-1.5">
-                  <Clock className="w-3 h-3 text-[#FFDE03]" />
+                  <Clock className="w-3 h-3 text-[#F2CE63]" />
                   <span>{post.readTime}</span>
                 </span>
                 <span className="hidden sm:flex px-3 py-1 rounded-full bg-white/10 text-slate-300 font-semibold text-[11px] items-center gap-1.5">
@@ -273,7 +273,7 @@ export default async function BlogPostDetailPage({ params }: PageProps) {
                       {post.author.name}
                     </p>
                     <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-[#00153D]/30 border border-[#022653]/50 text-[10px] font-black text-blue-200 uppercase tracking-wider">
-                      <ShieldCheck className="w-3 h-3 text-[#FFDE03]" />
+                      <ShieldCheck className="w-3 h-3 text-[#F2CE63]" />
                       <span>CTH Lead Chef</span>
                     </span>
                   </div>
@@ -308,7 +308,7 @@ export default async function BlogPostDetailPage({ params }: PageProps) {
                 {relatedCourse && (
                   <Link
                     href={`/courses/${relatedCourse.slug}`}
-                    className="self-start sm:self-auto inline-flex items-center gap-1.5 bg-[#FFDE03] text-[#00153D] px-3.5 py-1.5 rounded-full text-xs font-black shadow-lg hover:bg-white transition-colors shrink-0"
+                    className="self-start sm:self-auto inline-flex items-center gap-1.5 gold-metallic text-[#00153D] px-3.5 py-1.5 rounded-full text-xs font-black shadow-lg hover:bg-white transition-colors shrink-0"
                   >
                     <span>Course: {relatedCourse.shortTitle}</span>
                     <ChevronRight className="w-3.5 h-3.5" />
@@ -447,7 +447,7 @@ export default async function BlogPostDetailPage({ params }: PageProps) {
                         <div
                           className={`my-6 p-6 rounded-2xl border flex items-start gap-4 ${
                             section.callout.type === "highlight"
-                              ? "bg-[#FFDE03]/15 border-[#FFDE03]/80 text-slate-900"
+                              ? "bg-[#F2CE63]/15 border-[#F2CE63]/80 text-slate-900"
                               : section.callout.type === "tip"
                               ? "bg-amber-50/70 border-amber-300 text-slate-900"
                               : "bg-[#EEF2F9] border-[#022653]/30 text-slate-900"
@@ -591,7 +591,7 @@ export default async function BlogPostDetailPage({ params }: PageProps) {
                   {relatedCourse && (
                     <div className="bg-gradient-to-br from-[#00153D] via-[#10305D] to-[#022653] rounded-3xl p-6 text-white space-y-4 shadow-lg border border-slate-800">
                       <div className="flex items-center justify-between">
-                        <span className="text-[11px] font-black uppercase tracking-wider text-[#FFDE03] bg-[#FFDE03]/15 px-2.5 py-1 rounded-full border border-[#FFDE03]/30">
+                        <span className="text-[11px] font-black uppercase tracking-wider text-[#F2CE63] bg-[#F2CE63]/15 px-2.5 py-1 rounded-full border border-[#F2CE63]/30">
                           {relatedCourse.level}
                         </span>
                         <span className="text-xs text-slate-300 font-semibold">
@@ -615,7 +615,7 @@ export default async function BlogPostDetailPage({ params }: PageProps) {
                       <div className="space-y-2 pt-2 border-t border-white/10">
                         <Link
                           href={`/enroll?course=${relatedCourse.id}`}
-                          className="w-full inline-flex items-center justify-center gap-2 bg-[#FFDE03] text-[#00153D] hover:bg-white font-black text-xs py-3 px-4 rounded-full shadow-sm transition-all"
+                          className="w-full inline-flex items-center justify-center gap-2 gold-metallic text-[#00153D] hover:bg-white font-black text-xs py-3 px-4 rounded-full shadow-sm transition-all"
                         >
                           <span>Apply for This Course</span>
                           <AnimatedArrow size={12} />
@@ -713,7 +713,7 @@ export default async function BlogPostDetailPage({ params }: PageProps) {
                         className="object-cover group-hover:scale-105 transition-transform duration-500"
                         sizes="(max-width: 768px) 100vw, 33vw"
                       />
-                      <div className="absolute top-3 left-3 bg-[#FFDE03] text-[#00153D] px-3 py-0.5 rounded-full text-[11px] font-black shadow-sm">
+                      <div className="absolute top-3 left-3 gold-metallic text-[#00153D] px-3 py-0.5 rounded-full text-[11px] font-black shadow-sm">
                         {rel.category}
                       </div>
                     </div>
@@ -741,7 +741,7 @@ export default async function BlogPostDetailPage({ params }: PageProps) {
                     <Link
                       href={`/blogs/${rel.slug}`}
                       aria-label={`Read ${rel.title}`}
-                      className="w-7 h-7 rounded-full bg-[#EEF2F9] flex items-center justify-center group-hover:bg-[#FFDE03] group-hover:text-[#00153D] transition-colors"
+                      className="w-7 h-7 rounded-full bg-[#EEF2F9] flex items-center justify-center group-hover:gold-metallic group-hover:text-[#00153D] transition-colors"
                     >
                       <AnimatedArrow size={12} />
                     </Link>

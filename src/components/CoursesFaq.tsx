@@ -72,7 +72,7 @@ export default function CoursesFaq({ faqs }: { faqs: FaqItem[] }) {
                   <span
                     className={`w-9 h-9 rounded-full flex items-center justify-center shrink-0 transition-all duration-200 ${
                       isOpen
-                        ? "bg-[#FFDE03] text-[#00153D] rotate-180"
+                        ? "gold-metallic text-[#00153D] rotate-180"
                         : "bg-slate-100 text-slate-600"
                     }`}
                   >
@@ -117,7 +117,7 @@ export default function CoursesFaq({ faqs }: { faqs: FaqItem[] }) {
           <div className="flex flex-wrap items-center justify-center gap-3 shrink-0">
             <Link
               href="/enroll"
-              className="group inline-flex items-center gap-2 bg-[#FFDE03] hover:bg-[#DAB040] text-[#00153D] font-black text-xs sm:text-sm px-5 py-3 rounded-full transition-colors"
+              className="group inline-flex items-center gap-2 gold-shine hover:brightness-105 text-[#00153D] font-black text-xs sm:text-sm px-5 py-3 rounded-full transition-colors"
             >
               <span>Apply Now</span>
               <AnimatedArrow size={14} />

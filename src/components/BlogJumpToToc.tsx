@@ -43,7 +43,7 @@ export default function BlogJumpToToc() {
       type="button"
       onClick={handleClick}
       aria-label="Scroll to Table of Contents"
-      className="inline-flex items-center gap-1.5 text-xs font-black text-[#FFDE03] hover:text-white px-3.5 py-1.5 rounded-full bg-white/5 border border-white/10 hover:bg-white/15 transition-all cursor-pointer"
+      className="inline-flex items-center gap-1.5 text-xs font-black text-[#F2CE63] hover:text-white px-3.5 py-1.5 rounded-full bg-white/5 border border-white/10 hover:bg-white/15 transition-all cursor-pointer"
     >
       <List className="w-3.5 h-3.5" />
       <span>Jump to Contents</span>

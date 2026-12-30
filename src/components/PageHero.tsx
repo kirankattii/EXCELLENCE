@@ -26,24 +26,24 @@ export default function PageHero({
           aria-label="Breadcrumb"
           className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/15 border border-white/25 backdrop-blur-md text-xs font-bold text-white/95"
         >
-          <Link href="/" className="hover:text-[#FFDE03] transition-colors">
+          <Link href="/" className="hover:text-[#F2CE63] transition-colors">
             Home
           </Link>
           <ChevronRight
-            className="w-3.5 h-3.5 text-[#FFDE03]"
+            className="w-3.5 h-3.5 text-[#F2CE63]"
             aria-hidden="true"
           />
-          <span className="text-[#FFDE03] font-black">{breadcrumbLabel}</span>
+          <span className="text-[#F2CE63] font-black">{breadcrumbLabel}</span>
         </nav>
 
         <div className="space-y-4 max-w-6xl mx-auto">
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#00153D]/30 border border-white/25 backdrop-blur-md text-[11px] font-black uppercase tracking-widest text-[#FFDE03]">
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#00153D]/30 border border-white/25 backdrop-blur-md text-[11px] font-black uppercase tracking-widest text-[#F2CE63]">
             <Sparkles className="w-3.5 h-3.5" aria-hidden="true" />
             <span>{eyebrow}</span>
           </div>
 
           <h1 className="text-4xl sm:text-6xl lg:text-7xl font-black tracking-tight text-white leading-[1.05] drop-shadow-[0_4px_24px_rgba(0,0,0,0.3)]">
-            {title} <span className="text-[#FFDE03]">{highlight}</span>
+            {title} <span className="text-[#F2CE63]">{highlight}</span>
           </h1>
 
           <p className="text-base sm:text-xl text-white/95 max-w-4xl mx-auto font-medium leading-relaxed">

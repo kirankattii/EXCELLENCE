@@ -7,7 +7,7 @@
   --sky-light: #2B4775;
   --sky-dark: #00153D;
   --sky-subtle: #D7E2FF;
-  --lime: #FFDE03;
+  --lime: #F2CE63;
   --lime-light: #FFDF96;
   --lime-dark: #DAB040;
   --lime-subtle: #FFF8E6;
@@ -23,7 +23,7 @@
   --color-sky-light: #2B4775;
   --color-sky-dark: #00153D;
   --color-sky-subtle: #D7E2FF;
-  --color-lime: #FFDE03;
+  --color-lime: #F2CE63;
   --color-lime-light: #FFDF96;
   --color-lime-dark: #DAB040;
   --color-lime-subtle: #FFF8E6;
@@ -377,5 +377,66 @@ dialog.gallery-lightbox:is([open]):where(:not([data-closing]))::backdrop {
     button:not(:disabled):not([aria-disabled="true"]):is(:hover, :focus-visible) .lucide-chevron-left {
       translate: -2.5px 0;
     }
+  }
+}
+
+@keyframes gold-shimmer {
+  0% {
+    background-position: 200% 50%;
+  }
+  100% {
+    background-position: -200% 50%;
+  }
+}
+
+.gold-metallic {
+  background-image: linear-gradient(
+    125deg,
+    #C9961A 0%,
+    #E5B73B 22%,
+    #F9DF7B 45%,
+    #FFF5BF 55%,
+    #F2CE63 72%,
+    #C9961A 100%
+  );
+  box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.65);
+}
+
+.gold-shine {
+  background-image: linear-gradient(
+    110deg,
+    #C9961A 0%,
+    #E5B73B 22%,
+    #F9DF7B 38%,
+    #FFF6C9 48%,
+    #F5D266 58%,
+    #D4A024 80%,
+    #C9961A 100%
+  );
+  background-size: 220% 100%;
+  box-shadow:
+    inset 0 1px 1px rgba(255, 255, 255, 0.65),
+    0 8px 24px rgba(229, 183, 59, 0.42);
+}
+
+.gold-text-shine {
+  background-image: linear-gradient(
+    110deg,
+    #E5B73B 0%,
+    #F9DF7B 35%,
+    #FFF6C9 50%,
+    #F5D266 65%,
+    #D4A024 100%
+  );
+  background-size: 220% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .gold-shine,
+  .gold-text-shine {
+    animation: gold-shimmer 4.5s ease-in-out infinite;
   }
 }

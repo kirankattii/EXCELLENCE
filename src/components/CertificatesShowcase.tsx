@@ -419,7 +419,7 @@ export default function CertificatesShowcase({
             <div className="lg:col-span-5 p-6 sm:p-8 flex flex-col justify-between gap-6 overflow-y-auto bg-[#00153D]">
               <div className="space-y-5">
                 <div className="flex items-start justify-between gap-4">
-                  <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#FFDE03]/15 border border-[#FFDE03]/30 text-[11px] font-black text-[#FFDE03]">
+                  <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#F2CE63]/15 border border-[#F2CE63]/30 text-[11px] font-black text-[#F2CE63]">
                     <ShieldCheck className="w-3.5 h-3.5" aria-hidden="true" />
                     <span>Ofqual Regulated • UK</span>
                   </div>
@@ -437,7 +437,7 @@ export default function CertificatesShowcase({
 
                 <div className="space-y-4">
                   <div>
-                    <p className="text-xs font-bold text-[#FFDE03] uppercase tracking-wider">
+                    <p className="text-xs font-bold text-[#F2CE63] uppercase tracking-wider">
                       {activeCertificate.categoryLabel}
                     </p>
                     <h2
@@ -458,7 +458,7 @@ export default function CertificatesShowcase({
                       </dt>
                       <dd className="text-white font-bold mt-0.5 inline-flex items-center gap-1">
                         <Hash
-                          className="w-3 h-3 text-[#FFDE03]"
+                          className="w-3 h-3 text-[#F2CE63]"
                           aria-hidden="true"
                         />
                         {activeCertificate.certificateNumber}
@@ -492,7 +492,7 @@ export default function CertificatesShowcase({
 
                   <div className="flex items-start gap-2.5 text-xs text-slate-300 bg-[#00153D]/15 border border-[#022653]/30 rounded-xl p-3.5">
                     <QrCode
-                      className="w-4 h-4 text-[#FFDE03] shrink-0 mt-0.5"
+                      className="w-4 h-4 text-[#F2CE63] shrink-0 mt-0.5"
                       aria-hidden="true"
                     />
                     <span>
@@ -514,7 +514,7 @@ export default function CertificatesShowcase({
                       : "/courses"
                   }
                   onClick={closeLightbox}
-                  className="group inline-flex items-center gap-2 bg-[#FFDE03] hover:bg-[#DAB040] text-[#00153D] font-black text-xs sm:text-sm px-5 py-2.5 rounded-full transition-colors"
+                  className="group inline-flex items-center gap-2 gold-shine hover:brightness-105 text-[#00153D] font-black text-xs sm:text-sm px-5 py-2.5 rounded-full transition-colors"
                 >
                   <span>
                     {activeCertificate

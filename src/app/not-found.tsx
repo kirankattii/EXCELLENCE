@@ -40,9 +40,9 @@ export default function NotFound() {
               href="/"
               className="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-full bg-[#00153D] hover:bg-[#10305D] text-white font-bold text-sm shadow-lg transition-all"
             >
-              <Home className="w-4 h-4 text-[#FFDE03]" aria-hidden="true" />
+              <Home className="w-4 h-4 text-[#F2CE63]" aria-hidden="true" />
               <span>Back to Home</span>
-              <AnimatedArrow className="w-4 h-4 text-[#FFDE03]" />
+              <AnimatedArrow className="w-4 h-4 text-[#F2CE63]" />
             </Link>
 
             <Link
