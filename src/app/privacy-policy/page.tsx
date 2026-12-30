@@ -12,8 +12,6 @@ import {
   ShieldCheck,
   UserCheck,
 } from "lucide-react";
-import Header from "@/components/Header";
-import Footer from "@/components/Footer";
 import PageHero from "@/components/PageHero";
 import { buildPageMetadata } from "@/lib/seo";
 import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
@@ -149,7 +147,6 @@ export default function PrivacyPolicyPage() {
           { name: "Privacy Policy", path: "/privacy-policy" },
         ]}
       />
-      <Header />
 
       <main className="flex-grow">
         <PageHero
@@ -171,7 +168,7 @@ export default function PrivacyPolicyPage() {
                     key={item.title}
                     className="rounded-2xl sm:rounded-3xl bg-[#FAF9FD] border border-slate-200/90 p-5 sm:p-6 flex items-start gap-3.5"
                   >
-                    <div className="w-10 h-10 rounded-xl bg-[#FFD25E] text-[#00153D] flex items-center justify-center shrink-0">
+                    <div className="w-10 h-10 rounded-xl bg-[#FFDE03] text-[#00153D] flex items-center justify-center shrink-0">
                       <Icon className="w-5 h-5" aria-hidden="true" />
                     </div>
                     <div className="space-y-1">
@@ -244,7 +241,7 @@ export default function PrivacyPolicyPage() {
                 {/* Privacy Office Contact Card */}
                 <div className="bg-[#00153D] text-white rounded-3xl sm:rounded-[28px] p-5 sm:p-6 space-y-4 shadow-xl">
                   <div className="space-y-1">
-                    <span className="text-[10px] font-black uppercase tracking-widest text-[#FFD25E]">
+                    <span className="text-[10px] font-black uppercase tracking-widest text-[#FFDE03]">
                       Admissions &amp; Privacy Desk
                     </span>
                     <h2 className="text-lg font-black tracking-tight">
@@ -255,7 +252,7 @@ export default function PrivacyPolicyPage() {
                   <div className="space-y-2.5 text-xs text-slate-300">
                     <p className="flex items-start gap-2.5">
                       <MapPin
-                        className="w-4 h-4 text-[#FFD25E] shrink-0 mt-0.5"
+                        className="w-4 h-4 text-[#FFDE03] shrink-0 mt-0.5"
                         aria-hidden="true"
                       />
                       <span>
@@ -264,31 +261,31 @@ export default function PrivacyPolicyPage() {
                     </p>
                     <p className="flex items-center gap-2.5">
                       <Phone
-                        className="w-4 h-4 text-[#FFD25E] shrink-0"
+                        className="w-4 h-4 text-[#FFDE03] shrink-0"
                         aria-hidden="true"
                       />
                       <a
                         href="tel:+918329208271"
-                        className="font-bold text-white hover:text-[#FFD25E]"
+                        className="font-bold text-white hover:text-[#FFDE03]"
                       >
                         +91 8329208271
                       </a>
                     </p>
                     <p className="flex items-center gap-2.5">
                       <Mail
-                        className="w-4 h-4 text-[#FFD25E] shrink-0"
+                        className="w-4 h-4 text-[#FFDE03] shrink-0"
                         aria-hidden="true"
                       />
                       <a
                         href="mailto:contact@exceleduacademy.com"
-                        className="font-bold text-white hover:text-[#FFD25E] break-all"
+                        className="font-bold text-white hover:text-[#FFDE03] break-all"
                       >
                         contact@exceleduacademy.com
                       </a>
                     </p>
                     <p className="flex items-center gap-2.5">
                       <Clock
-                        className="w-4 h-4 text-[#FFD25E] shrink-0"
+                        className="w-4 h-4 text-[#FFDE03] shrink-0"
                         aria-hidden="true"
                       />
                       <span>Mon – Sat: 10:00 AM – 5:00 PM</span>
@@ -301,14 +298,14 @@ export default function PrivacyPolicyPage() {
                       className="w-full inline-flex items-center justify-between gap-2 px-4 py-2.5 rounded-full bg-white/10 hover:bg-white/15 text-white font-bold text-xs transition-colors"
                     >
                       <span className="inline-flex items-center gap-2">
-                        <FileText className="w-3.5 h-3.5 text-[#FFD25E]" aria-hidden="true" />
+                        <FileText className="w-3.5 h-3.5 text-[#FFDE03]" aria-hidden="true" />
                         <span>Read Terms of Admission</span>
                       </span>
                       <AnimatedArrow size={14} boxClassName="h-4 w-4" />
                     </Link>
                     <Link
                       href="/enroll"
-                      className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-full bg-[#FFD25E] hover:bg-[#EDC14F] text-[#00153D] font-black text-xs transition-colors"
+                      className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-full bg-[#FFDE03] hover:bg-[#DAB040] text-[#00153D] font-black text-xs transition-colors"
                     >
                       <span>Apply for a Program</span>
                       <AnimatedArrow size={14} boxClassName="h-4 w-4" />
@@ -326,7 +323,7 @@ export default function PrivacyPolicyPage() {
                     className="scroll-mt-24 sm:scroll-mt-28 bg-white rounded-2xl sm:rounded-[28px] p-5 sm:p-8 border border-slate-200/90 shadow-[0_4px_20px_rgba(0,21,61,0.04)] space-y-3 sm:space-y-4"
                   >
                     <div className="flex items-center gap-3">
-                      <span className="inline-flex items-center justify-center px-2.5 py-1 rounded-full bg-[#FFD25E] text-[#00153D] text-[11px] font-black">
+                      <span className="inline-flex items-center justify-center px-2.5 py-1 rounded-full bg-[#FFDE03] text-[#00153D] text-[11px] font-black">
                         {sec.number}
                       </span>
                       <h2 className="text-lg sm:text-2xl font-black text-slate-950 tracking-tight">
@@ -361,7 +358,6 @@ export default function PrivacyPolicyPage() {
         </section>
       </main>
 
-      <Footer />
     </div>
   );
 }

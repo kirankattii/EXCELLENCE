@@ -46,7 +46,7 @@ export default function AccreditationBanner() {
   return (
     <section
       id="accreditation"
-      className="relative py-10 sm:py-14 bg-[#0A1D47] text-white overflow-hidden"
+      className="relative py-10 sm:py-14 bg-[#00153D] text-white overflow-hidden"
       aria-labelledby="accreditation-title"
     >
       {/* Big Ben & London Bridge Background Imagery */}
@@ -59,7 +59,7 @@ export default function AccreditationBanner() {
         aria-hidden="true"
       />
       <div
-        className="absolute inset-0 bg-gradient-to-b from-[#081A42]/80 via-[#0E3A8A]/65 to-[#081A42]/85 pointer-events-none"
+        className="absolute inset-0 bg-gradient-to-b from-[#00153D]/80 via-[#00153D]/65 to-[#00153D]/85 pointer-events-none"
         aria-hidden="true"
       />
 
@@ -86,17 +86,17 @@ export default function AccreditationBanner() {
           {/* Top Status & Brand Row */}
           <div className="flex flex-wrap items-center justify-center gap-2.5 sm:gap-3">
             {/* Live Approval Pill */}
-            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-white/20 border border-white/30 backdrop-blur-md text-[11px] font-black text-[#FFD25E] shadow-xs">
+            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-white/20 border border-white/30 backdrop-blur-md text-[11px] font-black text-[#FFDE03] shadow-xs">
               <span className="relative flex h-2 w-2">
-                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#FFD25E] opacity-75" />
-                <span className="relative inline-flex rounded-full h-2 w-2 bg-[#FFD25E]" />
+                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#FFDE03] opacity-75" />
+                <span className="relative inline-flex rounded-full h-2 w-2 bg-[#FFDE03]" />
               </span>
               <span>Official CTH Approved Centre • UK</span>
             </div>
 
             {/* Micro Ofqual Pill */}
             <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/15 border border-white/25 text-[11px] font-bold text-white">
-              <Sparkles className="w-3 h-3 text-[#FFD25E]" />
+              <Sparkles className="w-3 h-3 text-[#FFDE03]" />
               <span>British Regulated Standard</span>
             </div>
           </div>
@@ -140,7 +140,7 @@ export default function AccreditationBanner() {
               className="text-xl sm:text-2xl lg:text-3xl font-black tracking-tight text-white leading-snug drop-shadow-sm"
             >
               Excellence Education Academy - Affiliated Centre of{" "}
-              <span className="text-[#FFD25E] underline decoration-white/40 decoration-wavy decoration-1 underline-offset-4 whitespace-nowrap">
+              <span className="text-[#FFDE03] underline decoration-white/40 decoration-wavy decoration-1 underline-offset-4 whitespace-nowrap">
                 CTH (UK)
               </span>
             </h2>
@@ -168,7 +168,7 @@ export default function AccreditationBanner() {
               >
                 {/* Header Row: Icon + Step + Badge */}
                 <div className="flex items-center justify-between">
-                  <div className="w-8 h-8 rounded-xl bg-[#FFD25E] text-[#00153D] flex items-center justify-center font-black shadow-xs group-hover:scale-105 transition-transform">
+                  <div className="w-8 h-8 rounded-xl bg-[#FFDE03] text-[#00153D] flex items-center justify-center font-black shadow-xs group-hover:scale-105 transition-transform">
                     <Icon className="w-4 h-4" aria-hidden="true" />
                   </div>
 
@@ -179,7 +179,7 @@ export default function AccreditationBanner() {
 
                 {/* Content */}
                 <div className="space-y-1">
-                  <h3 className="text-sm sm:text-base font-bold text-white group-hover:text-[#FFD25E] transition-colors leading-snug">
+                  <h3 className="text-sm sm:text-base font-bold text-white group-hover:text-[#FFDE03] transition-colors leading-snug">
                     {item.title}
                   </h3>
                   <p className="text-xs text-white/90 leading-relaxed font-normal">
@@ -189,7 +189,7 @@ export default function AccreditationBanner() {
 
                 {/* Footer Micro Tag */}
                 <div className="pt-2 border-t border-white/15 flex items-center gap-1.5 text-[11px] font-medium text-white/80">
-                  <CheckCircle2 className="w-3 h-3 text-[#FFD25E] shrink-0" />
+                  <CheckCircle2 className="w-3 h-3 text-[#FFDE03] shrink-0" />
                   <span>{item.tag}</span>
                 </div>
               </StaggerItem>
@@ -204,11 +204,11 @@ export default function AccreditationBanner() {
           className="max-w-6xl mx-auto rounded-2xl bg-[#00153D]/35 border border-white/25 p-3 sm:px-5 sm:py-3.5 backdrop-blur-md flex flex-col sm:flex-row items-center justify-between gap-3 sm:gap-4 shadow-sm"
         >
           <div className="flex items-center gap-2.5 text-center sm:text-left text-xs text-white/95">
-            <div className="w-7 h-7 rounded-lg bg-[#FFD25E]/20 text-[#FFD25E] flex items-center justify-center shrink-0 hidden sm:flex">
+            <div className="w-7 h-7 rounded-lg bg-[#FFDE03]/20 text-[#FFDE03] flex items-center justify-center shrink-0 hidden sm:flex">
               <ShieldCheck className="w-4 h-4" aria-hidden="true" />
             </div>
             <p className="leading-snug">
-              <span className="font-bold text-[#FFD25E]">
+              <span className="font-bold text-[#FFDE03]">
                 Campus &amp; Awarding Roles:
               </span>{" "}
               Practical culinary training at Goa campus • Qualification verified
@@ -218,14 +218,14 @@ export default function AccreditationBanner() {
 
           <Link
             href="/courses"
-            className="group shrink-0 inline-flex items-center justify-center gap-2 bg-[#FFD25E] hover:bg-[#EDC14F] text-[#00153D] font-black text-xs sm:text-sm px-5 py-2.5 rounded-full shadow-[0_8px_24px_rgba(255,210,94,0.4)] hover:shadow-[0_12px_32px_rgba(255,210,94,0.6)] transition-all duration-200 active:scale-95 w-full sm:w-auto"
+            className="group shrink-0 inline-flex items-center justify-center gap-2 bg-[#FFDE03] hover:bg-[#DAB040] text-[#00153D] font-black text-xs sm:text-sm px-5 py-2.5 rounded-full shadow-[0_8px_24px_rgba(255,222,3,0.4)] hover:shadow-[0_12px_32px_rgba(255,222,3,0.6)] transition-all duration-200 active:scale-95 w-full sm:w-auto"
           >
             <span>Explore CTH Programs</span>
             <div className="w-4 h-4 rounded-full bg-[#00153D] flex items-center justify-center overflow-hidden">
               <AnimatedArrow
                 size={10}
                 boxClassName="h-3 w-3"
-                className="text-[#FFD25E]"
+                className="text-[#FFDE03]"
               />
             </div>
           </Link>

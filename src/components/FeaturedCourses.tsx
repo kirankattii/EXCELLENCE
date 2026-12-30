@@ -88,7 +88,7 @@ export default function FeaturedCourses() {
                     fill
                     className="object-cover group-hover:scale-105 transition-transform duration-500"
                   />
-                  <div className="absolute top-4 left-4 bg-[#FFD25E] text-[#00153D] px-3.5 py-1 rounded-full text-xs font-black shadow-sm">
+                  <div className="absolute top-4 left-4 bg-[#FFDE03] text-[#00153D] px-3.5 py-1 rounded-full text-xs font-black shadow-sm">
                     {card.tag}
                   </div>
                 </Link>
@@ -133,13 +133,13 @@ export default function FeaturedCourses() {
               <div className="p-4 sm:p-7 pt-0">
                 <Link
                   href={card.link}
-                  className="w-full inline-flex items-center justify-center gap-2 bg-[#00153D] hover:bg-black text-white font-black text-xs sm:text-sm py-4 px-6 rounded-full shadow-md transition-all duration-200 active:scale-95 group-hover:bg-[#022653]"
+                  className="w-full inline-flex items-center justify-center gap-2 bg-[#00153D] hover:bg-black text-white font-black text-xs sm:text-sm py-4 px-6 rounded-full shadow-md transition-all duration-200 active:scale-95 group-hover:bg-[#00153D]"
                 >
                   <span>Enroll Now</span>
                   <AnimatedArrow
                     direction="right"
                     size={15}
-                    className="text-[#FFD25E] group-hover:text-white"
+                    className="text-[#FFDE03] group-hover:text-white"
                   />
                 </Link>
               </div>

@@ -1,6 +1,4 @@
 import type { Metadata } from "next";
-import Header from "@/components/Header";
-import Footer from "@/components/Footer";
 import PageHero from "@/components/PageHero";
 import GallerySection from "@/components/GallerySection";
 import { buildPageMetadata } from "@/lib/seo";
@@ -31,7 +29,6 @@ export default function GalleryPage() {
           { name: "Gallery", path: "/gallery" },
         ]}
       />
-      <Header />
 
       <main className="flex-grow">
         <PageHero
@@ -45,7 +42,6 @@ export default function GalleryPage() {
         <GallerySection showMosaic showAllByDefault />
       </main>
 
-      <Footer />
     </div>
   );
 }

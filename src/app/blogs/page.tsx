@@ -14,8 +14,6 @@ import {
   Clock,
   ArrowRight,
 } from "lucide-react";
-import Header from "@/components/Header";
-import Footer from "@/components/Footer";
 import { AnimatedArrow } from "@/components/ui/AnimatedArrow";
 import { BLOG_POSTS } from "@/data/blogs";
 import BlogsClient from "./BlogsClient";
@@ -76,7 +74,6 @@ export default function BlogsPage() {
           { name: "Culinary Journal", path: "/blogs" },
         ]}
       />
-      <Header />
 
       <main className="flex-grow">
         {/* Distinctive Dark Obsidian Culinary Journal Masthead */}
@@ -93,7 +90,7 @@ export default function BlogsPage() {
           />
           {/* Electric Lime Accent Glow (Bottom Right) */}
           <div
-            className="absolute -bottom-32 -right-20 w-[500px] h-[500px] rounded-full bg-[#FFD25E]/10 blur-[140px] pointer-events-none"
+            className="absolute -bottom-32 -right-20 w-[500px] h-[500px] rounded-full bg-[#FFDE03]/10 blur-[140px] pointer-events-none"
             aria-hidden="true"
           />
 
@@ -101,18 +98,18 @@ export default function BlogsPage() {
             {/* Masthead Top Bar: Breadcrumb + Edition Metadata */}
             <div className="flex flex-wrap items-center justify-between gap-4 pb-6 border-b border-white/10 text-xs">
               <nav aria-label="Breadcrumb" className="inline-flex items-center gap-2 font-bold text-slate-300">
-                <Link href="/" className="hover:text-[#FFD25E] transition-colors">
+                <Link href="/" className="hover:text-[#FFDE03] transition-colors">
                   Home
                 </Link>
                 <ChevronRight className="w-3.5 h-3.5 text-slate-500" aria-hidden="true" />
-                <span className="text-[#FFD25E] font-black uppercase tracking-wider">
+                <span className="text-[#FFDE03] font-black uppercase tracking-wider">
                   The Culinary Journal
                 </span>
               </nav>
 
               <div className="flex items-center gap-3 text-slate-400 font-semibold text-[11px] uppercase tracking-wider">
                 <span className="inline-flex items-center gap-1.5 text-white/90">
-                  <span className="w-2 h-2 rounded-full bg-[#FFD25E] animate-pulse" />
+                  <span className="w-2 h-2 rounded-full bg-[#FFDE03] animate-pulse" />
                   <span>Goa Campus Editorial</span>
                 </span>
                 <span>•</span>
@@ -124,7 +121,7 @@ export default function BlogsPage() {
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
               {/* Left Column: Publication Title & Manifesto */}
               <div className="lg:col-span-7 space-y-6">
-                <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/5 border border-white/15 text-[11px] font-black uppercase tracking-widest text-[#FFD25E]">
+                <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/5 border border-white/15 text-[11px] font-black uppercase tracking-widest text-[#FFDE03]">
                   <Sparkles className="w-3.5 h-3.5" aria-hidden="true" />
                   <span>MASTERCLASSES, TECHNIQUE &amp; MARITIME PATHWAYS</span>
                 </div>
@@ -133,7 +130,7 @@ export default function BlogsPage() {
                   <h1 className="text-4xl sm:text-6xl lg:text-7xl font-black tracking-tight text-white leading-[1.05]">
                     Stories From <br className="hidden sm:inline" />
                     The Pass:{" "}
-                    <span className="text-[#FFD25E]">The Culinary Journal</span>
+                    <span className="text-[#FFDE03]">The Culinary Journal</span>
                   </h1>
                   <p className="text-base sm:text-lg text-slate-300 font-normal leading-relaxed max-w-2xl">
                     Straight from our commercial training kitchens in Alto Porvorim, Goa. Explore classical French kitchen techniques, high-earning cruise ship placements, patisserie chemistry, and Ofqual UK vocational pathways.
@@ -143,7 +140,7 @@ export default function BlogsPage() {
                 {/* Trending Topic Pills */}
                 <div className="pt-2 flex flex-wrap items-center gap-2">
                   <span className="text-xs font-bold text-slate-400 mr-1 flex items-center gap-1">
-                    <TrendingUp className="w-3.5 h-3.5 text-[#FFD25E]" />
+                    <TrendingUp className="w-3.5 h-3.5 text-[#FFDE03]" />
                     <span>Trending:</span>
                   </span>
                   <Link
@@ -175,9 +172,9 @@ export default function BlogsPage() {
 
               {/* Right Column: Hero Spotlight Feature Card */}
               <div className="lg:col-span-5">
-                <div className="bg-gradient-to-b from-slate-900 to-[#00153D] rounded-3xl p-6 border-2 border-white/10 hover:border-[#FFD25E]/50 transition-all duration-300 shadow-2xl relative group overflow-hidden">
+                <div className="bg-gradient-to-b from-slate-900 to-[#00153D] rounded-3xl p-6 border-2 border-white/10 hover:border-[#FFDE03]/50 transition-all duration-300 shadow-2xl relative group overflow-hidden">
                   <div className="flex items-center justify-between pb-4 border-b border-white/10 text-xs">
-                    <span className="inline-flex items-center gap-1.5 text-[11px] font-black uppercase tracking-wider text-[#FFD25E]">
+                    <span className="inline-flex items-center gap-1.5 text-[11px] font-black uppercase tracking-wider text-[#FFDE03]">
                       <Sparkles className="w-3.5 h-3.5" />
                       <span>EDITOR&apos;S SPOTLIGHT</span>
                     </span>
@@ -194,13 +191,13 @@ export default function BlogsPage() {
                         className="object-cover group-hover:scale-105 transition-transform duration-500"
                         sizes="(max-width: 1024px) 100vw, 35vw"
                       />
-                      <div className="absolute top-3 left-3 bg-[#FFD25E] text-[#00153D] px-3 py-0.5 rounded-full text-[11px] font-black shadow-sm">
+                      <div className="absolute top-3 left-3 bg-[#FFDE03] text-[#00153D] px-3 py-0.5 rounded-full text-[11px] font-black shadow-sm">
                         {spotlightPost.category}
                       </div>
                     </div>
 
                     <div className="space-y-2">
-                      <h3 className="text-xl font-black text-white group-hover:text-[#FFD25E] transition-colors leading-snug">
+                      <h3 className="text-xl font-black text-white group-hover:text-[#FFDE03] transition-colors leading-snug">
                         {spotlightPost.title}
                       </h3>
                       <p className="text-xs sm:text-sm text-slate-400 line-clamp-2 leading-relaxed font-normal">
@@ -226,7 +223,7 @@ export default function BlogsPage() {
 
                     <Link
                       href={`/blogs/${spotlightPost.slug}`}
-                      className="inline-flex items-center gap-1.5 text-xs font-black text-[#FFD25E] hover:underline"
+                      className="inline-flex items-center gap-1.5 text-xs font-black text-[#FFDE03] hover:underline"
                     >
                       <span>Read Spotlight</span>
                       <AnimatedArrow size={12} />
@@ -239,19 +236,19 @@ export default function BlogsPage() {
             {/* Bottom Trust Row Strip */}
             <div className="pt-6 border-t border-white/10 grid grid-cols-2 md:grid-cols-4 gap-4 text-xs font-bold text-slate-300">
               <div className="flex items-center gap-2.5 p-3 rounded-2xl bg-white/5 border border-white/10">
-                <BookOpen className="w-4 h-4 text-[#FFD25E] shrink-0" />
+                <BookOpen className="w-4 h-4 text-[#FFDE03] shrink-0" />
                 <span>10 Complete Masterclasses</span>
               </div>
               <div className="flex items-center gap-2.5 p-3 rounded-2xl bg-white/5 border border-white/10">
-                <Award className="w-4 h-4 text-[#FFD25E] shrink-0" />
+                <Award className="w-4 h-4 text-[#FFDE03] shrink-0" />
                 <span>British Ofqual UK Regulated</span>
               </div>
               <div className="flex items-center gap-2.5 p-3 rounded-2xl bg-white/5 border border-white/10">
-                <Ship className="w-4 h-4 text-[#FFD25E] shrink-0" />
+                <Ship className="w-4 h-4 text-[#FFDE03] shrink-0" />
                 <span>Maritime Cruise Placements</span>
               </div>
               <div className="flex items-center gap-2.5 p-3 rounded-2xl bg-white/5 border border-white/10">
-                <GraduationCap className="w-4 h-4 text-[#FFD25E] shrink-0" />
+                <GraduationCap className="w-4 h-4 text-[#FFDE03] shrink-0" />
                 <span>Executive Chef Mentorship</span>
               </div>
             </div>
@@ -262,7 +259,6 @@ export default function BlogsPage() {
         <BlogsClient />
       </main>
 
-      <Footer />
     </div>
   );
 }

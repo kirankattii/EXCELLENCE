@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import WhyJoinUs from "@/components/WhyJoinUs";
 // import GallerySection from "@/components/GallerySection";
@@ -8,7 +7,6 @@ import Testimonials from "@/components/Testimonials";
 import Stats from "@/components/Stats";
 // import BlogSection from "@/components/BlogSection";
 import AdmissionForm from "@/components/AdmissionForm";
-import Footer from "@/components/Footer";
 import { buildPageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildPageMetadata({
@@ -35,7 +33,6 @@ export const metadata: Metadata = buildPageMetadata({
 export default function Home() {
   return (
     <div className="min-h-screen flex flex-col bg-white">
-      <Header />
       <main className="flex-grow">
         {/* 1. Premium Hero — Academy introduction and admissions CTA */}
         <Hero />
@@ -61,7 +58,6 @@ export default function Home() {
         {/* 9. Admissions & Campus Visit — Short enquiry form, WhatsApp and contact information */}
         <AdmissionForm />
       </main>
-      <Footer />
     </div>
   );
 }

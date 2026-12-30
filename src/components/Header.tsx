@@ -109,21 +109,19 @@ export default function Header() {
           </Link>
 
           <span
-            className={`text-lg sm:text-xl font-light select-none leading-none transition-colors ${
-              isScrolled ? "text-slate-300" : "text-white/50"
+            className={`h-7 sm:h-8 md:h-9 w-[2px] rounded-full shrink-0 transition-colors ${
+              isScrolled ? "bg-slate-300" : "bg-white/50"
             }`}
             aria-hidden="true"
-          >
-            |
-          </span>
+          />
 
-          <div className="inline-flex items-center bg-white px-2 sm:px-2.5 py-1 rounded-lg border border-slate-200/80 shadow-xs flex-shrink-0">
+          <div className="inline-flex items-center flex-shrink-0">
             <Image
-              src="/cth-logo2.png"
+              src={isScrolled ? "/cth-logo2.png" : "/cth-logo2-white.png"}
               alt="CTH - Confederation of Tourism & Hospitality"
-              width={140}
-              height={42}
-              className="h-5 sm:h-6 md:h-7 w-auto object-contain"
+              width={220}
+              height={66}
+              className="h-8 sm:h-10 md:h-11 w-auto object-contain"
               priority
             />
           </div>
@@ -149,7 +147,7 @@ export default function Header() {
               pathname === "/about"
                 ? isScrolled
                   ? "text-[#022653] font-bold"
-                  : "text-[#FFD25E] font-bold"
+                  : "text-[#FFDE03] font-bold"
                 : isScrolled
                   ? "hover:text-[#022653]"
                   : "hover:text-white"
@@ -164,7 +162,7 @@ export default function Header() {
               pathname === "/courses"
                 ? isScrolled
                   ? "text-[#022653] font-bold"
-                  : "text-[#FFD25E] font-bold"
+                  : "text-[#FFDE03] font-bold"
                 : isScrolled
                   ? "hover:text-[#022653]"
                   : "hover:text-white"
@@ -179,7 +177,7 @@ export default function Header() {
               pathname === "/gallery"
                 ? isScrolled
                   ? "text-[#022653] font-bold"
-                  : "text-[#FFD25E] font-bold"
+                  : "text-[#FFDE03] font-bold"
                 : isScrolled
                   ? "hover:text-[#022653]"
                   : "hover:text-white"
@@ -193,7 +191,7 @@ export default function Header() {
               pathname?.startsWith("/blogs")
                 ? isScrolled
                   ? "text-[#022653] font-bold"
-                  : "text-[#FFD25E] font-bold"
+                  : "text-[#FFDE03] font-bold"
                 : isScrolled
                   ? "hover:text-[#022653]"
                   : "hover:text-white"
@@ -207,7 +205,7 @@ export default function Header() {
               pathname === "/why-us"
                 ? isScrolled
                   ? "text-[#022653] font-bold"
-                  : "text-[#FFD25E] font-bold"
+                  : "text-[#FFDE03] font-bold"
                 : isScrolled
                   ? "hover:text-[#022653]"
                   : "hover:text-white"
@@ -221,7 +219,7 @@ export default function Header() {
               pathname === "/contact"
                 ? isScrolled
                   ? "text-[#022653] font-bold"
-                  : "text-[#FFD25E] font-bold"
+                  : "text-[#FFDE03] font-bold"
                 : isScrolled
                   ? "hover:text-[#022653]"
                   : "hover:text-white"
@@ -241,21 +239,21 @@ export default function Header() {
                 : "text-white/95 border border-white/30 hover:bg-white/15"
             }`}
           >
-            <Phone className="w-3.5 h-3.5 text-[#FFD25E]" />
+            <Phone className="w-3.5 h-3.5 text-[#FFDE03]" />
             <span>+91 8329208271</span>
           </a>
 
           {/* Electric Lime Pill Button: Strictly hidden on mobile, visible on sm+ */}
           <Link
             href="/enroll"
-            className="hidden sm:inline-flex items-center gap-1.5 px-4.5 sm:px-5 py-2 sm:py-2.5 rounded-full bg-[#FFD25E] hover:bg-[#EDC14F] text-[#00153D] font-black text-xs sm:text-sm shadow-[0_4px_16px_rgba(255,210,94,0.45)] hover:shadow-[0_6px_22px_rgba(255,210,94,0.55)] transition-all active:scale-95 hover:scale-105"
+            className="hidden sm:inline-flex items-center gap-1.5 px-4.5 sm:px-5 py-2 sm:py-2.5 rounded-full bg-[#FFDE03] hover:bg-[#DAB040] text-[#00153D] font-black text-xs sm:text-sm shadow-[0_4px_16px_rgba(255,222,3,0.45)] hover:shadow-[0_6px_22px_rgba(255,222,3,0.55)] transition-all active:scale-95 hover:scale-105"
           >
             <span>Apply Now</span>
             <div className="w-4 h-4 rounded-full bg-[#00153D] flex items-center justify-center overflow-hidden">
               <AnimatedArrow
                 size={11}
                 boxClassName="h-3.5 w-3.5"
-                className="text-[#FFD25E]"
+                className="text-[#FFDE03]"
               />
             </div>
           </Link>
@@ -355,7 +353,7 @@ export default function Header() {
                 <Link
                   href="/enroll"
                   onClick={() => setMobileMenuOpen(false)}
-                  className="flex items-center justify-center gap-2 bg-[#FFD25E] text-[#00153D] font-black text-xs py-3 rounded-full shadow-md hover:bg-[#EDC14F]"
+                  className="flex items-center justify-center gap-2 bg-[#FFDE03] text-[#00153D] font-black text-xs py-3 rounded-full shadow-md hover:bg-[#DAB040]"
                 >
                   <span>Apply / Enroll Now</span>
                   <AnimatedArrow size={15} />

@@ -75,7 +75,7 @@ export default function Hero() {
 
   return (
     <>
-      <section className="relative pt-20 sm:pt-36 overflow-hidden text-white bg-gradient-to-b from-[#00153D] via-[#022653] to-[#10305D]">
+      <section className="relative pt-20 sm:pt-36 overflow-hidden text-white bg-gradient-to-b bg-[#00153D]">
         {/* Faded White Globe, UK Flag & Cruise Ship Atmosphere */}
         <HeroAtmosphere variant="home" />
         {/* Floating Side Action Icons (Right Edge on Desktop, Bottom Right on Mobile) */}
@@ -85,7 +85,7 @@ export default function Hero() {
         >
           <a
             href="tel:+918329208271"
-            className="w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-[#00153D] hover:bg-[#10305D] text-[#FFD25E] flex items-center justify-center shadow-2xl hover:scale-110 transition-all focus-visible:outline-2 focus-visible:outline-[#FFD25E]"
+            className="w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-[#00153D] hover:bg-[#10305D] text-[#FFDE03] flex items-center justify-center shadow-2xl hover:scale-110 transition-all focus-visible:outline-2 focus-visible:outline-[#FFDE03]"
             aria-label="Call Admissions Directly"
             title="Call Admissions: +91 8329208271"
           >
@@ -106,7 +106,7 @@ export default function Hero() {
         <div className="max-w-7xl mx-auto px-1 sm:px-8 relative z-10 text-center space-y-7 pt-4">
           {/* Eyebrow Pill */}
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/20 border border-white/35 backdrop-blur-md text-xs font-black text-white shadow-md">
-            <span className="w-2 h-2 rounded-full bg-[#FFD25E] animate-pulse" />
+            <span className="w-2 h-2 rounded-full bg-[#FFDE03] animate-pulse" />
             <span>EXCELLENCE EDUCATION ACADEMY • GOA</span>
           </div>
 
@@ -114,7 +114,7 @@ export default function Hero() {
           <div className="space-y-4 max-w-6xl mx-auto">
             <h1 className="text-4xl sm:text-6xl lg:text-7xl font-black tracking-tight text-white leading-[1.08] drop-shadow-[0_4px_24px_rgba(0,0,0,0.35)]">
               Craft Your Skills.{" "}
-              <span className="text-[#FFD25E] drop-shadow-[0_4px_28px_rgba(255,210,94,0.45)] underline decoration-white/40 decoration-wavy decoration-1 underline-offset-8">
+              <span className="text-[#FFDE03] drop-shadow-[0_4px_28px_rgba(255,222,3,0.45)] underline decoration-white/40 decoration-wavy decoration-1 underline-offset-8">
                 Shape Your Future.
               </span>
             </h1>
@@ -134,14 +134,14 @@ export default function Hero() {
           <div className="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 pt-1 w-full max-w-[280px] mx-auto sm:max-w-none sm:w-auto">
             <Link
               href="/courses"
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-[#FFD25E] hover:bg-[#EDC14F] text-[#00153D] font-black text-sm sm:text-base py-3 px-6 sm:py-4 sm:px-8 rounded-full shadow-[0_8px_24px_rgba(255,210,94,0.5)] hover:shadow-[0_16px_40px_rgba(255,210,94,0.7)] transition-all duration-200 hover:-translate-y-0.5 active:scale-95 hover:scale-105"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-[#FFDE03] hover:bg-[#DAB040] text-[#00153D] font-black text-sm sm:text-base py-3 px-6 sm:py-4 sm:px-8 rounded-full shadow-[0_8px_24px_rgba(255,222,3,0.5)] hover:shadow-[0_16px_40px_rgba(255,222,3,0.7)] transition-all duration-200 hover:-translate-y-0.5 active:scale-95 hover:scale-105"
             >
               <span>Explore Our Courses</span>
               <div className="w-4 h-4 sm:w-5 sm:h-5 rounded-full bg-[#00153D] flex items-center justify-center overflow-hidden">
                 <AnimatedArrow
                   size={12}
                   boxClassName="h-3.5 w-3.5"
-                  className="text-[#FFD25E]"
+                  className="text-[#FFDE03]"
                 />
               </div>
             </Link>
@@ -157,19 +157,19 @@ export default function Hero() {
           {/* Trust Badges (hidden)
           <div className="flex flex-wrap items-center justify-center gap-5 sm:gap-6 pt-1 text-xs text-white font-extrabold drop-shadow-[0_1px_6px_rgba(0,0,0,0.4)]">
             <span className="flex items-center gap-1.5">
-              <CheckCircle2 className="w-4 h-4 text-[#FFD25E]" />
+              <CheckCircle2 className="w-4 h-4 text-[#FFDE03]" />
               <span>40+ Years Trusted UK Awarding Body</span>
             </span>
             <span className="flex items-center gap-1.5">
-              <CheckCircle2 className="w-4 h-4 text-[#FFD25E]" />
+              <CheckCircle2 className="w-4 h-4 text-[#FFDE03]" />
               <span>100+ Countries Global Reach</span>
             </span>
             <span className="flex items-center gap-1.5">
-              <CheckCircle2 className="w-4 h-4 text-[#FFD25E]" />
+              <CheckCircle2 className="w-4 h-4 text-[#FFDE03]" />
               <span>100% CTH-UK Certification</span>
             </span>
             <span className="flex items-center gap-1.5">
-              <CheckCircle2 className="w-4 h-4 text-[#FFD25E]" />
+              <CheckCircle2 className="w-4 h-4 text-[#FFDE03]" />
               <span>100+ Partner Institutions</span>
             </span>
           </div>
@@ -221,7 +221,7 @@ export default function Hero() {
                     />
                   ) : (
                     <>
-                      <span className="w-1.5 h-1.5 rounded-full bg-[#022653]" />
+                      <span className="w-1.5 h-1.5 rounded-full bg-[#00153D]" />
                       <span className="text-slate-900 font-extrabold">
                         {p.name}
                       </span>
@@ -254,7 +254,7 @@ export default function Hero() {
                     />
                   ) : (
                     <>
-                      <span className="w-1.5 h-1.5 rounded-full bg-[#022653]" />
+                      <span className="w-1.5 h-1.5 rounded-full bg-[#00153D]" />
                       <span className="text-slate-900 font-extrabold">
                         {p.name}
                       </span>

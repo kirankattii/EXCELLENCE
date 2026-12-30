@@ -58,7 +58,7 @@ export default function CoursesFaq({ faqs }: { faqs: FaqItem[] }) {
                     <span
                       className={`w-8 h-8 rounded-xl text-xs font-black flex items-center justify-center shrink-0 transition-colors ${
                         isOpen
-                          ? "bg-[#022653] text-white"
+                          ? "bg-[#00153D] text-white"
                           : "bg-[#EEF2F9] text-[#022653]"
                       }`}
                     >
@@ -72,7 +72,7 @@ export default function CoursesFaq({ faqs }: { faqs: FaqItem[] }) {
                   <span
                     className={`w-9 h-9 rounded-full flex items-center justify-center shrink-0 transition-all duration-200 ${
                       isOpen
-                        ? "bg-[#FFD25E] text-[#00153D] rotate-180"
+                        ? "bg-[#FFDE03] text-[#00153D] rotate-180"
                         : "bg-slate-100 text-slate-600"
                     }`}
                   >
@@ -117,7 +117,7 @@ export default function CoursesFaq({ faqs }: { faqs: FaqItem[] }) {
           <div className="flex flex-wrap items-center justify-center gap-3 shrink-0">
             <Link
               href="/enroll"
-              className="group inline-flex items-center gap-2 bg-[#FFD25E] hover:bg-[#EDC14F] text-[#00153D] font-black text-xs sm:text-sm px-5 py-3 rounded-full transition-colors"
+              className="group inline-flex items-center gap-2 bg-[#FFDE03] hover:bg-[#DAB040] text-[#00153D] font-black text-xs sm:text-sm px-5 py-3 rounded-full transition-colors"
             >
               <span>Apply Now</span>
               <AnimatedArrow size={14} />

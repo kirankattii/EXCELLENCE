@@ -1,7 +1,5 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import Header from "@/components/Header";
-import Footer from "@/components/Footer";
 import { AnimatedArrow } from "@/components/ui/AnimatedArrow";
 import { BookOpen, Compass, Home, Phone } from "lucide-react";
 
@@ -18,11 +16,10 @@ export const metadata: Metadata = {
 export default function NotFound() {
   return (
     <div className="min-h-screen flex flex-col bg-white">
-      <Header />
 
       <main className="flex-grow flex items-center justify-center pt-28 pb-20 px-4 sm:px-6 bg-gradient-to-b from-slate-50 via-white to-slate-50">
         <div className="max-w-2xl w-full text-center space-y-8">
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#022653]/10 border border-[#022653]/20 text-xs font-black tracking-wider uppercase text-[#001B3F]">
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#00153D]/10 border border-[#022653]/20 text-xs font-black tracking-wider uppercase text-[#001B3F]">
             <span>Error 404 • Page Not Found</span>
           </div>
 
@@ -43,14 +40,14 @@ export default function NotFound() {
               href="/"
               className="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-full bg-[#00153D] hover:bg-[#10305D] text-white font-bold text-sm shadow-lg transition-all"
             >
-              <Home className="w-4 h-4 text-[#FFD25E]" aria-hidden="true" />
+              <Home className="w-4 h-4 text-[#FFDE03]" aria-hidden="true" />
               <span>Back to Home</span>
-              <AnimatedArrow className="w-4 h-4 text-[#FFD25E]" />
+              <AnimatedArrow className="w-4 h-4 text-[#FFDE03]" />
             </Link>
 
             <Link
               href="/courses"
-              className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-[#001B3F] hover:bg-[#10305D] text-white font-bold text-sm shadow-lg transition-all"
+              className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-[#00153D] hover:bg-[#10305D] text-white font-bold text-sm shadow-lg transition-all"
             >
               <Compass className="w-4 h-4" aria-hidden="true" />
               <span>Explore Courses</span>
@@ -102,7 +99,6 @@ export default function NotFound() {
         </div>
       </main>
 
-      <Footer />
     </div>
   );
 }

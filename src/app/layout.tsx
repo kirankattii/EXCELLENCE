@@ -1,6 +1,8 @@
 import type { Metadata, Viewport } from "next";
 import { Inter, JetBrains_Mono } from "next/font/google";
 import ScrollManager from "@/components/ScrollManager";
+import Header from "@/components/Header";
+import Footer from "@/components/Footer";
 import { SITE_NAME, SITE_URL } from "@/lib/seo";
 import "./globals.css";
 
@@ -157,7 +159,7 @@ export default function RootLayout({
       lang="en"
       className={`${inter.variable} ${jetbrainsMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col bg-[#FAF9FD] text-[#1A1B1F] selection:bg-[#FFD25E] selection:text-[#3E2E00]">
+      <body className="min-h-full flex flex-col bg-[#FAF9FD] text-[#1A1B1F] selection:bg-[#FFDE03] selection:text-[#3E2E00]">
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
@@ -165,7 +167,9 @@ export default function RootLayout({
           }}
         />
         <ScrollManager />
-        {children}
+        <Header />
+        <div className="flex-1 flex flex-col">{children}</div>
+        <Footer />
       </body>
     </html>
   );

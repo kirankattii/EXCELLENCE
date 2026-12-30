@@ -225,7 +225,7 @@ export default function CertificatesShowcase({
     >
       {/* Subtle Background Accent */}
       <div
-        className="absolute top-0 left-1/2 -translate-x-1/2 w-[720px] h-[320px] bg-[#022653]/[0.04] rounded-full blur-3xl pointer-events-none"
+        className="absolute top-0 left-1/2 -translate-x-1/2 w-[720px] h-[320px] bg-[#00153D]/[0.04] rounded-full blur-3xl pointer-events-none"
         aria-hidden="true"
       />
 
@@ -284,7 +284,7 @@ export default function CertificatesShowcase({
                       onClick={() => setActiveFilter(tab.value)}
                       className={`inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs font-bold transition-all ${
                         isActive
-                          ? "bg-[#022653] text-white shadow-[0_6px_18px_rgba(2,38,83,0.28)]"
+                          ? "bg-[#00153D] text-white shadow-[0_6px_18px_rgba(2,38,83,0.28)]"
                           : "bg-slate-100 text-slate-700 hover:bg-slate-200/80"
                       }`}
                     >
@@ -399,7 +399,7 @@ export default function CertificatesShowcase({
                       type="button"
                       onClick={() => stepLightbox(-1)}
                       aria-label="Previous certificate"
-                      className="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-[#00153D]/80 hover:bg-[#022653] text-white border border-white/20 flex items-center justify-center backdrop-blur-md transition-colors"
+                      className="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-[#00153D]/80 hover:bg-[#00153D] text-white border border-white/20 flex items-center justify-center backdrop-blur-md transition-colors"
                     >
                       <ChevronLeft className="w-5 h-5" aria-hidden="true" />
                     </button>
@@ -407,7 +407,7 @@ export default function CertificatesShowcase({
                       type="button"
                       onClick={() => stepLightbox(1)}
                       aria-label="Next certificate"
-                      className="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-[#00153D]/80 hover:bg-[#022653] text-white border border-white/20 flex items-center justify-center backdrop-blur-md transition-colors"
+                      className="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-[#00153D]/80 hover:bg-[#00153D] text-white border border-white/20 flex items-center justify-center backdrop-blur-md transition-colors"
                     >
                       <ChevronRight className="w-5 h-5" aria-hidden="true" />
                     </button>
@@ -419,7 +419,7 @@ export default function CertificatesShowcase({
             <div className="lg:col-span-5 p-6 sm:p-8 flex flex-col justify-between gap-6 overflow-y-auto bg-[#00153D]">
               <div className="space-y-5">
                 <div className="flex items-start justify-between gap-4">
-                  <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#FFD25E]/15 border border-[#FFD25E]/30 text-[11px] font-black text-[#FFD25E]">
+                  <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#FFDE03]/15 border border-[#FFDE03]/30 text-[11px] font-black text-[#FFDE03]">
                     <ShieldCheck className="w-3.5 h-3.5" aria-hidden="true" />
                     <span>Ofqual Regulated • UK</span>
                   </div>
@@ -437,7 +437,7 @@ export default function CertificatesShowcase({
 
                 <div className="space-y-4">
                   <div>
-                    <p className="text-xs font-bold text-[#FFD25E] uppercase tracking-wider">
+                    <p className="text-xs font-bold text-[#FFDE03] uppercase tracking-wider">
                       {activeCertificate.categoryLabel}
                     </p>
                     <h2
@@ -458,7 +458,7 @@ export default function CertificatesShowcase({
                       </dt>
                       <dd className="text-white font-bold mt-0.5 inline-flex items-center gap-1">
                         <Hash
-                          className="w-3 h-3 text-[#FFD25E]"
+                          className="w-3 h-3 text-[#FFDE03]"
                           aria-hidden="true"
                         />
                         {activeCertificate.certificateNumber}
@@ -490,9 +490,9 @@ export default function CertificatesShowcase({
                     </div>
                   </dl>
 
-                  <div className="flex items-start gap-2.5 text-xs text-slate-300 bg-[#022653]/15 border border-[#022653]/30 rounded-xl p-3.5">
+                  <div className="flex items-start gap-2.5 text-xs text-slate-300 bg-[#00153D]/15 border border-[#022653]/30 rounded-xl p-3.5">
                     <QrCode
-                      className="w-4 h-4 text-[#FFD25E] shrink-0 mt-0.5"
+                      className="w-4 h-4 text-[#FFDE03] shrink-0 mt-0.5"
                       aria-hidden="true"
                     />
                     <span>
@@ -514,7 +514,7 @@ export default function CertificatesShowcase({
                       : "/courses"
                   }
                   onClick={closeLightbox}
-                  className="group inline-flex items-center gap-2 bg-[#FFD25E] hover:bg-[#EDC14F] text-[#00153D] font-black text-xs sm:text-sm px-5 py-2.5 rounded-full transition-colors"
+                  className="group inline-flex items-center gap-2 bg-[#FFDE03] hover:bg-[#DAB040] text-[#00153D] font-black text-xs sm:text-sm px-5 py-2.5 rounded-full transition-colors"
                 >
                   <span>
                     {activeCertificate

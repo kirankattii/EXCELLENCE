@@ -80,7 +80,7 @@ export default function WhyJoinUs() {
                 <div className="space-y-3 sm:space-y-3.5">
                   <div className="flex items-center gap-3.5">
                     {/* Electric Lime Square Badge */}
-                    <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-2xl bg-[#FFD25E] text-[#00153D] flex items-center justify-center shrink-0 font-black shadow-sm group-hover:scale-105 transition-transform">
+                    <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-2xl bg-[#FFDE03] text-[#00153D] flex items-center justify-center shrink-0 font-black shadow-sm group-hover:scale-105 transition-transform">
                       <Icon className="w-5 h-5 sm:w-6 sm:h-6" />
                     </div>
                     <h3 className="text-lg sm:text-xl font-black text-slate-950 tracking-tight leading-snug">
@@ -185,7 +185,7 @@ export default function WhyJoinUs() {
           >
             <div className="space-y-3.5 sm:space-y-4">
               <div className="flex items-center gap-3.5 sm:gap-4">
-                <div className="w-11 h-11 sm:w-12 sm:h-12 shrink-0 rounded-2xl bg-[#FFD25E] text-[#00153D] flex items-center justify-center shadow-xs">
+                <div className="w-11 h-11 sm:w-12 sm:h-12 shrink-0 rounded-2xl bg-[#FFDE03] text-[#00153D] flex items-center justify-center shadow-xs">
                   <Globe2 className="w-5 h-5 sm:w-6 sm:h-6" aria-hidden="true" />
                 </div>
 

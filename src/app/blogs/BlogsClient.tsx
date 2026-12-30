@@ -103,7 +103,7 @@ export default function BlogsClient() {
 
             {/* Quick stats counter */}
             <div className="flex items-center gap-2 text-xs font-bold text-slate-500 self-end md:self-auto">
-              <span className="w-2 h-2 rounded-full bg-[#022653]" />
+              <span className="w-2 h-2 rounded-full bg-[#00153D]" />
               <span>
                 Showing {filteredPosts.length} of {BLOG_POSTS.length} Articles
               </span>
@@ -125,7 +125,7 @@ export default function BlogsClient() {
                   <span className="text-[#022653]">{activeCategoryObj.label}</span>
                 </div>
                 <div className="flex items-center gap-1.5">
-                  <span className="text-[10px] font-black bg-[#022653] text-white px-2 py-0.5 rounded-full">
+                  <span className="text-[10px] font-black bg-[#00153D] text-white px-2 py-0.5 rounded-full">
                     {selectedCategory === "all"
                       ? BLOG_POSTS.length
                       : BLOG_POSTS.filter((p) => p.categorySlug === selectedCategory).length}
@@ -162,7 +162,7 @@ export default function BlogsClient() {
                     onClick={() => setSelectedCategory(cat.id)}
                     className={`whitespace-nowrap text-xs font-black px-3.5 py-1.5 rounded-full transition-all shrink-0 cursor-pointer flex items-center gap-1.5 ${
                       isSelected
-                        ? "bg-[#022653] text-white shadow-xs"
+                        ? "bg-[#00153D] text-white shadow-xs"
                         : "bg-slate-100 text-slate-700 hover:bg-slate-200"
                     }`}
                   >
@@ -201,7 +201,7 @@ export default function BlogsClient() {
                   onClick={() => setSelectedCategory(cat.id)}
                   className={`text-xs font-black px-4 py-2 rounded-full transition-all duration-200 cursor-pointer flex items-center gap-1.5 ${
                     isSelected
-                      ? "bg-[#022653] text-white shadow-sm"
+                      ? "bg-[#00153D] text-white shadow-sm"
                       : "bg-slate-100 hover:bg-slate-200/80 text-slate-700"
                   }`}
                 >
@@ -286,7 +286,7 @@ export default function BlogsClient() {
                         <div
                           className={`w-5 h-5 rounded-full flex items-center justify-center border transition-all ${
                             isSelected
-                              ? "bg-[#022653] border-[#022653] text-white"
+                              ? "bg-[#00153D] border-[#022653] text-white"
                               : "border-slate-300 bg-white"
                           }`}
                         >
@@ -298,7 +298,7 @@ export default function BlogsClient() {
                       <span
                         className={`text-xs px-2.5 py-0.5 rounded-full font-black ${
                           isSelected
-                            ? "bg-[#022653] text-white"
+                            ? "bg-[#00153D] text-white"
                             : "bg-slate-100 text-slate-600"
                         }`}
                       >
@@ -324,7 +324,7 @@ export default function BlogsClient() {
                 <button
                   type="button"
                   onClick={() => setIsMobilePopupOpen(false)}
-                  className="w-1/2 py-3 rounded-xl bg-[#022653] hover:bg-[#001B3F] text-white font-black text-xs shadow-sm transition-colors"
+                  className="w-1/2 py-3 rounded-xl bg-[#00153D] hover:bg-[#10305D] text-white font-black text-xs shadow-sm transition-colors"
                 >
                   Apply Filter
                 </button>
@@ -349,7 +349,7 @@ export default function BlogsClient() {
                     sizes="(max-width: 1024px) 100vw, 60vw"
                   />
                   <div className="absolute top-5 left-5 flex items-center gap-2">
-                    <span className="bg-[#FFD25E] text-[#00153D] px-3.5 py-1 rounded-full text-xs font-black shadow-sm flex items-center gap-1.5">
+                    <span className="bg-[#FFDE03] text-[#00153D] px-3.5 py-1 rounded-full text-xs font-black shadow-sm flex items-center gap-1.5">
                       <Sparkles className="w-3.5 h-3.5" />
                       <span>FEATURED GUIDE</span>
                     </span>
@@ -413,7 +413,7 @@ export default function BlogsClient() {
 
                     <Link
                       href={`/blogs/${featuredPost.slug}`}
-                      className="inline-flex items-center gap-2 bg-[#022653] hover:bg-[#001B3F] text-white font-black text-xs sm:text-sm px-5 py-2.5 rounded-full shadow-sm transition-all duration-200"
+                      className="inline-flex items-center gap-2 bg-[#00153D] hover:bg-[#10305D] text-white font-black text-xs sm:text-sm px-5 py-2.5 rounded-full shadow-sm transition-all duration-200"
                     >
                       <span>Read Guide</span>
                       <AnimatedArrow size={13} />
@@ -468,7 +468,7 @@ export default function BlogsClient() {
                         className="object-cover group-hover:scale-105 transition-transform duration-500"
                         sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                       />
-                      <div className="absolute top-4 left-4 bg-[#FFD25E] text-[#00153D] px-3.5 py-1 rounded-full text-xs font-black shadow-sm">
+                      <div className="absolute top-4 left-4 bg-[#FFDE03] text-[#00153D] px-3.5 py-1 rounded-full text-xs font-black shadow-sm">
                         {post.category}
                       </div>
                     </div>
@@ -507,7 +507,7 @@ export default function BlogsClient() {
                   <Link
                     href={`/blogs/${post.slug}`}
                     aria-label={`Read ${post.title}`}
-                    className="w-8 h-8 rounded-full bg-[#EEF2F9] flex items-center justify-center group-hover:bg-[#FFD25E] group-hover:text-[#00153D] group-hover:scale-110 transition-all duration-200 overflow-hidden"
+                    className="w-8 h-8 rounded-full bg-[#EEF2F9] flex items-center justify-center group-hover:bg-[#FFDE03] group-hover:text-[#00153D] group-hover:scale-110 transition-all duration-200 overflow-hidden"
                   >
                     <AnimatedArrow trigger="card" size={15} />
                   </Link>
@@ -521,14 +521,14 @@ export default function BlogsClient() {
         <ScrollReveal variant="fade-up">
           <div className="bg-gradient-to-br from-[#00153D] via-[#10305D] to-[#00153D] rounded-[36px] p-8 sm:p-14 text-white relative overflow-hidden shadow-xl">
             <div className="max-w-3xl space-y-6 relative z-10">
-              <span className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#FFD25E] text-[#00153D] text-xs font-black uppercase tracking-wider">
+              <span className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#FFDE03] text-[#00153D] text-xs font-black uppercase tracking-wider">
                 <Sparkles className="w-3.5 h-3.5" />
                 <span>ADMISSIONS &amp; CAMPUS TOURS</span>
               </span>
 
               <h3 className="text-2xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-tight">
                 Turn Culinary Passion into a{" "}
-                <span className="text-[#FFD25E]">World-Class Career</span>
+                <span className="text-[#FFDE03]">World-Class Career</span>
               </h3>
 
               <p className="text-slate-300 text-sm sm:text-base leading-relaxed max-w-2xl font-normal">
@@ -538,7 +538,7 @@ export default function BlogsClient() {
               <div className="flex flex-wrap items-center gap-4 pt-2">
                 <Link
                   href="/enroll"
-                  className="inline-flex items-center gap-2 bg-[#FFD25E] text-[#00153D] hover:bg-white font-black text-sm px-7 py-3.5 rounded-full shadow-md transition-all duration-200 hover:-translate-y-0.5"
+                  className="inline-flex items-center gap-2 bg-[#FFDE03] text-[#00153D] hover:bg-white font-black text-sm px-7 py-3.5 rounded-full shadow-md transition-all duration-200 hover:-translate-y-0.5"
                 >
                   <span>Apply for Admission</span>
                   <AnimatedArrow size={14} />
@@ -555,7 +555,7 @@ export default function BlogsClient() {
 
             {/* Background design elements */}
             <div
-              className="absolute -right-20 -bottom-20 w-80 h-80 rounded-full bg-[#022653]/20 blur-3xl pointer-events-none"
+              className="absolute -right-20 -bottom-20 w-80 h-80 rounded-full bg-[#00153D]/20 blur-3xl pointer-events-none"
               aria-hidden="true"
             />
           </div>

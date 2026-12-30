@@ -17,7 +17,7 @@ export default function BackToTopButton() {
     <button
       type="button"
       onClick={handleBackToTop}
-      className="hover:text-[#FFD25E] transition-colors flex items-center gap-1 font-bold text-slate-400 cursor-pointer"
+      className="hover:text-[#FFDE03] transition-colors flex items-center gap-1 font-bold text-slate-400 cursor-pointer"
     >
       <span>Back to Top</span>
       <AnimatedArrow direction="up" size={14} boxClassName="h-4 w-4" />

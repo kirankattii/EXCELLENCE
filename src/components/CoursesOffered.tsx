@@ -346,7 +346,7 @@ export default function CoursesOffered() {
                 onClick={() => scrollToStep(metrics.activeStep - 1)}
                 disabled={!metrics.canScrollPrev}
                 aria-label="Previous courses"
-                className="w-9 h-9 sm:w-11 sm:h-11 rounded-full bg-[#FFD25E] hover:bg-[#EDC14F] text-[#00153D] border border-[#00153D]/15 shadow-[0_4px_14px_rgba(255,210,94,0.45)] disabled:bg-slate-100 disabled:text-slate-300 disabled:border-slate-200 disabled:shadow-none disabled:pointer-events-none flex items-center justify-center transition-all cursor-pointer active:scale-95"
+                className="w-9 h-9 sm:w-11 sm:h-11 rounded-full bg-[#FFDE03] hover:bg-[#DAB040] text-[#00153D] border border-[#00153D]/15 shadow-[0_4px_14px_rgba(255,222,3,0.45)] disabled:bg-slate-100 disabled:text-slate-300 disabled:border-slate-200 disabled:shadow-none disabled:pointer-events-none flex items-center justify-center transition-all cursor-pointer active:scale-95"
               >
                 <ChevronLeft
                   className="w-4 h-4 sm:w-5 sm:h-5"
@@ -359,7 +359,7 @@ export default function CoursesOffered() {
                 onClick={() => scrollToStep(metrics.activeStep + 1)}
                 disabled={!metrics.canScrollNext}
                 aria-label="Next courses"
-                className="w-9 h-9 sm:w-11 sm:h-11 rounded-full bg-[#FFD25E] hover:bg-[#EDC14F] text-[#00153D] border border-[#00153D]/15 shadow-[0_4px_14px_rgba(255,210,94,0.45)] disabled:bg-slate-100 disabled:text-slate-300 disabled:border-slate-200 disabled:shadow-none disabled:pointer-events-none flex items-center justify-center transition-all cursor-pointer active:scale-95"
+                className="w-9 h-9 sm:w-11 sm:h-11 rounded-full bg-[#FFDE03] hover:bg-[#DAB040] text-[#00153D] border border-[#00153D]/15 shadow-[0_4px_14px_rgba(255,222,3,0.45)] disabled:bg-slate-100 disabled:text-slate-300 disabled:border-slate-200 disabled:shadow-none disabled:pointer-events-none flex items-center justify-center transition-all cursor-pointer active:scale-95"
               >
                 <ChevronRight
                   className="w-4 h-4 sm:w-5 sm:h-5"
@@ -401,13 +401,13 @@ export default function CoursesOffered() {
                   <div className="space-y-3 sm:space-y-5">
                     {/* Top Bar with Icon & Tag */}
                     <div className="flex items-center justify-between">
-                      <div className="w-9 h-9 sm:w-12 sm:h-12 rounded-xl sm:rounded-2xl bg-[#FFD25E] text-[#00153D] flex items-center justify-center font-black shadow-sm group-hover:scale-105 transition-transform">
+                      <div className="w-9 h-9 sm:w-12 sm:h-12 rounded-xl sm:rounded-2xl bg-[#FFDE03] text-[#00153D] flex items-center justify-center font-black shadow-sm group-hover:scale-105 transition-transform">
                         <Icon
                           className="w-4 h-4 sm:w-6 sm:h-6"
                           aria-hidden="true"
                         />
                       </div>
-                      <span className="text-[10px] sm:text-xs font-black text-[#00153D] bg-[#FFD25E] px-2.5 sm:px-3 py-0.5 sm:py-1 rounded-full">
+                      <span className="text-[10px] sm:text-xs font-black text-[#00153D] bg-[#FFDE03] px-2.5 sm:px-3 py-0.5 sm:py-1 rounded-full">
                         {course.tag}
                       </span>
                     </div>
@@ -467,13 +467,13 @@ export default function CoursesOffered() {
 
                     <Link
                       href={`/enroll?course=${course.id}`}
-                      className="w-full inline-flex items-center justify-center gap-1 sm:gap-1.5 bg-[#00153D] hover:bg-black text-white font-black text-[11px] sm:text-xs py-2.5 sm:py-3 px-2 sm:px-3 rounded-full shadow-md transition-all duration-200 active:scale-95 group-hover:bg-[#022653] text-center"
+                      className="w-full inline-flex items-center justify-center gap-1 sm:gap-1.5 bg-[#00153D] hover:bg-black text-white font-black text-[11px] sm:text-xs py-2.5 sm:py-3 px-2 sm:px-3 rounded-full shadow-md transition-all duration-200 active:scale-95 group-hover:bg-[#00153D] text-center"
                     >
                       <span className="truncate">Apply Now</span>
                       <AnimatedArrow
                         size={12}
                         boxClassName="h-3.5 w-3.5 shrink-0"
-                        className="text-[#FFD25E] group-hover:text-white"
+                        className="text-[#FFDE03] group-hover:text-white"
                       />
                     </Link>
                   </div>
@@ -495,7 +495,7 @@ export default function CoursesOffered() {
                   aria-current={isActive ? "true" : undefined}
                   className={`h-2 rounded-full transition-all duration-300 cursor-pointer ${
                     isActive
-                      ? "w-7 bg-[#022653]"
+                      ? "w-7 bg-[#00153D]"
                       : "w-2 bg-slate-300 hover:bg-slate-400"
                   }`}
                 />

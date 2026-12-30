@@ -1,7 +1,5 @@
 import { Suspense } from "react";
 import type { Metadata } from "next";
-import Header from "@/components/Header";
-import Footer from "@/components/Footer";
 import PageHero from "@/components/PageHero";
 import EnrollExperience from "@/components/EnrollExperience";
 import { buildPageMetadata } from "@/lib/seo";
@@ -40,7 +38,6 @@ export default function EnrollPage() {
           { name: "Enroll", path: "/enroll" },
         ]}
       />
-      <Header />
 
       <main className="flex-grow">
         <PageHero
@@ -56,7 +53,6 @@ export default function EnrollPage() {
         </Suspense>
       </main>
 
-      <Footer />
     </div>
   );
 }
