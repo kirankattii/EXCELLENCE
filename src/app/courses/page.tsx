@@ -6,7 +6,6 @@ import {
   ChevronRight,
   Sparkles,
 } from "lucide-react";
-import CoursesOffered from "@/components/CoursesOffered";
 import CoursesCatalog from "@/components/CoursesCatalog";
 import CoursesFaq from "@/components/CoursesFaq";
 import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
@@ -190,17 +189,14 @@ export default function CoursesPage() {
           />
         </section>
 
-        {/* 2. Courses Offered Overview */}
-        <CoursesOffered />
-
-        {/* 3. Interactive Course Catalog */}
+        {/* 2. Interactive Course Catalog */}
         <section className="py-10 sm:py-14 bg-white border-b border-slate-200/80">
           <div className="max-w-7xl mx-auto px-4 sm:px-8">
             <CoursesCatalog />
           </div>
         </section>
 
-        {/* 4. Frequently Asked Questions */}
+        {/* 3. Frequently Asked Questions */}
         <CoursesFaq faqs={COURSES_FAQS} />
       </main>
 

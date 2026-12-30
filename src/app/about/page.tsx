@@ -254,15 +254,17 @@ export default function AboutPage() {
                 {/* Key Highlights Strip */}
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2">
                   <div className="rounded-2xl bg-[#FAF9FD] border border-slate-200/90 p-4">
-                    <p className="text-2xl font-black text-[#022653]">Goa</p>
+                    <p className="text-2xl font-black text-[#022653]">
+                      1st in Goa
+                    </p>
                     <p className="text-xs font-bold text-slate-600 mt-1">
-                      Coastal Hospitality Hub
+                      CTH Accredited Centre
                     </p>
                   </div>
                   <div className="rounded-2xl bg-[#FAF9FD] border border-slate-200/90 p-4">
-                    <p className="text-2xl font-black text-slate-950">CTH UK</p>
+                    <p className="text-2xl font-black text-slate-950">100+</p>
                     <p className="text-xs font-bold text-slate-600 mt-1">
-                      100+ Countries Recognition
+                      Countries Recognition
                     </p>
                   </div>
                   <div className="rounded-2xl gold-metallic border border-[#DAB040]/25 p-4">
