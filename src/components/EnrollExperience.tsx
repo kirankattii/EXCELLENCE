@@ -542,7 +542,7 @@ function EnrollForm({
                       )}`}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-gradient-to-r from-[#F5D266] via-[#E5B73B] to-[#C9961A] hover:from-[#F8DC7C] hover:to-[#DAB040] text-[#00153D] font-black text-xs px-6 py-3.5 rounded-full shadow-md transition-colors"
+                      className="w-full sm:w-auto inline-flex items-center justify-center gap-2 gold-shine hover:brightness-105 text-[#00153D] font-black text-xs px-6 py-3.5 rounded-full shadow-md transition-colors"
                     >
                       <MessageCircle className="w-4 h-4" aria-hidden="true" />
                       <span>Fast-Track on WhatsApp</span>
@@ -915,7 +915,7 @@ function EnrollForm({
                     <button
                       type="submit"
                       disabled={submitting}
-                      className="w-full inline-flex items-center justify-center gap-2 bg-gradient-to-r from-[#F5D266] via-[#E5B73B] to-[#C9961A] hover:from-[#F8DC7C] hover:to-[#DAB040] disabled:opacity-70 text-[#00153D] font-black text-sm sm:text-base py-3 sm:py-4 px-5 sm:px-6 rounded-full shadow-[0_8px_24px_rgba(229,183,59,0.4)] hover:shadow-[0_12px_30px_rgba(229,183,59,0.5)] transition-all min-h-[44px] sm:min-h-[52px] active:scale-95 cursor-pointer"
+                      className="w-full inline-flex items-center justify-center gap-2 gold-shine hover:brightness-105 disabled:opacity-70 text-[#00153D] font-black text-sm sm:text-base py-3 sm:py-4 px-5 sm:px-6 rounded-full shadow-[0_8px_24px_rgba(229,183,59,0.4)] hover:shadow-[0_12px_30px_rgba(229,183,59,0.5)] transition-all min-h-[44px] sm:min-h-[52px] active:scale-95 cursor-pointer"
                     >
                       {submitting ? (
                         <span>Submitting Application...</span>

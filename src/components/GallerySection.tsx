@@ -540,7 +540,7 @@ export default function GallerySection({
                     <button
                       type="button"
                       onClick={() => openLightbox(safeSpotlightIndex)}
-                      className="inline-flex items-center gap-1.5 sm:gap-2 bg-gradient-to-r from-[#F5D266] via-[#E5B73B] to-[#C9961A] hover:from-[#F8DC7C] hover:to-[#DAB040] text-[#00153D] text-[11px] sm:text-xs font-black px-3.5 py-2 sm:px-4 sm:py-2.5 rounded-full shadow-md transition-colors cursor-pointer"
+                      className="inline-flex items-center gap-1.5 sm:gap-2 gold-shine hover:brightness-105 text-[#00153D] text-[11px] sm:text-xs font-black px-3.5 py-2 sm:px-4 sm:py-2.5 rounded-full shadow-md transition-colors cursor-pointer"
                     >
                       <Expand className="w-3.5 h-3.5" aria-hidden="true" />
                       <span>Inspect High-Res Photo</span>

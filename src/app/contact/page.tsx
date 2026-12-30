@@ -87,7 +87,7 @@ export default function ContactPage() {
             <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
               <a
                 href="tel:+918329208271"
-                className="inline-flex items-center gap-2 bg-gradient-to-r from-[#F5D266] via-[#E5B73B] to-[#C9961A] hover:from-[#F8DC7C] hover:to-[#DAB040] text-[#00153D] px-5 py-2.5 rounded-full text-xs sm:text-sm font-black shadow-md transition-transform hover:-translate-y-0.5"
+                className="inline-flex items-center gap-2 gold-shine hover:brightness-105 text-[#00153D] px-5 py-2.5 rounded-full text-xs sm:text-sm font-black shadow-md transition-transform hover:-translate-y-0.5"
               >
                 <Phone className="w-4 h-4" aria-hidden="true" />
                 <span>+91 8329208271</span>
@@ -190,7 +190,7 @@ export default function ContactPage() {
                       href={MAPS_URL}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-2 bg-gradient-to-r from-[#F5D266] via-[#E5B73B] to-[#C9961A] hover:from-[#F8DC7C] hover:to-[#DAB040] text-[#00153D] font-black text-xs sm:text-sm px-7 py-3.5 rounded-full shadow-lg transition-transform hover:-translate-y-0.5"
+                      className="inline-flex items-center gap-2 gold-shine hover:brightness-105 text-[#00153D] font-black text-xs sm:text-sm px-7 py-3.5 rounded-full shadow-lg transition-transform hover:-translate-y-0.5"
                     >
                       <span>Open in Google Maps</span>
                       <AnimatedArrow size={15} />
@@ -216,6 +216,19 @@ export default function ContactPage() {
                         <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
                         <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
                         <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+                      </svg>
+                    </a>
+                    <a
+                      href="https://www.youtube.com/channel/UCOQQlJnj3vWIcZ5EiPJ9-Hg"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label="YouTube"
+                      title="YouTube"
+                      className="w-10 h-10 rounded-full gold-metallic text-[#00153D] hover:brightness-110 shadow-sm flex items-center justify-center transition-all"
+                    >
+                      <svg className="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                        <path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17" />
+                        <path d="m10 15 5-3-5-3v6Z" />
                       </svg>
                     </a>
                     <a

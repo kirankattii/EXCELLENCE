@@ -119,7 +119,7 @@ export default function Footer() {
               </li> */}
               <li>
                 <Link
-                  href="/#accreditation"
+                  href="/about#accreditation"
                   className="hover:text-[#F2CE63] transition-colors"
                 >
                   CTH Accreditation
