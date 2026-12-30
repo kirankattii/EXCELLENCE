@@ -63,15 +63,29 @@ export default function Hero() {
 
   return (
     <>
-      <section className="relative pt-18 sm:pt-28 overflow-hidden text-white bg-[#00153D]">
-        {/* Big Ben & London Bridge Background Imagery */}
+      <section className="relative pt-24 sm:pt-28 overflow-hidden text-white bg-[#00153D]">
+        {/* Big Ben & London Bridge Background Imagery (Mobile & Desktop) */}
+        <div
+          className="md:hidden absolute inset-x-0 top-0 bottom-[150px] pointer-events-none select-none overflow-hidden"
+          aria-hidden="true"
+        >
+          <Image
+            src="/images/london-cth-mobile-bg.jpg"
+            alt=""
+            fill
+            priority
+            sizes="100vw"
+            className="object-cover object-bottom opacity-90"
+          />
+          <div className="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[#00153D] via-[#00153D]/60 to-transparent" />
+        </div>
         <Image
           src="/images/london-cth-bg.jpg"
           alt=""
           fill
           priority
           sizes="100vw"
-          className="object-cover object-[center_35%] opacity-85 pointer-events-none select-none"
+          className="hidden md:block object-cover object-[center_35%] opacity-85 pointer-events-none select-none"
           aria-hidden="true"
         />
         <div

@@ -49,13 +49,21 @@ export default function AccreditationBanner() {
       className="relative py-10 sm:py-14 bg-[#00153D] text-white overflow-hidden"
       aria-labelledby="accreditation-title"
     >
-      {/* Big Ben & London Bridge Background Imagery */}
+      {/* Big Ben & London Bridge Background Imagery (Mobile & Desktop) */}
+      <Image
+        src="/images/london-cth-mobile-bg.jpg"
+        alt=""
+        fill
+        sizes="100vw"
+        className="md:hidden object-cover object-bottom opacity-75 pointer-events-none"
+        aria-hidden="true"
+      />
       <Image
         src="/images/london-cth-bg.jpg"
         alt=""
         fill
         sizes="100vw"
-        className="object-cover object-center opacity-75 pointer-events-none"
+        className="hidden md:block object-cover object-center opacity-75 pointer-events-none"
         aria-hidden="true"
       />
       <div

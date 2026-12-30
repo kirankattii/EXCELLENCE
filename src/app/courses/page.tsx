@@ -100,14 +100,23 @@ export default function CoursesPage() {
       <main className="flex-grow">
         {/* 1. Hero Section */}
         <section className="relative pt-24 sm:pt-32 pb-20 sm:pb-24 overflow-hidden text-white bg-[#00153D]">
-          {/* Big Ben & London Bridge Background Imagery */}
+          {/* Big Ben & London Bridge Background Imagery (Mobile & Desktop) */}
+          <Image
+            src="/images/london-cth-mobile-bg.jpg"
+            alt=""
+            fill
+            priority
+            sizes="100vw"
+            className="md:hidden object-cover object-bottom opacity-85 pointer-events-none select-none"
+            aria-hidden="true"
+          />
           <Image
             src="/images/london-cth-bg.jpg"
             alt=""
             fill
             priority
             sizes="100vw"
-            className="object-cover object-[center_35%] opacity-85 pointer-events-none select-none"
+            className="hidden md:block object-cover object-[center_35%] opacity-85 pointer-events-none select-none"
             aria-hidden="true"
           />
           <div
