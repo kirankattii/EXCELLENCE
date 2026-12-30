@@ -63,7 +63,7 @@ export default function Hero() {
 
   return (
     <>
-      <section className="relative pt-24 sm:pt-28 overflow-hidden text-white bg-[#00153D]">
+      <section className="relative pt-24 sm:pt-30 overflow-hidden text-white bg-[#00153D]">
         {/* Big Ben & London Bridge Background Imagery (Mobile & Desktop) */}
         <div
           className="md:hidden absolute inset-x-0 top-0 bottom-[150px] pointer-events-none select-none overflow-hidden"
@@ -75,7 +75,7 @@ export default function Hero() {
             fill
             priority
             sizes="100vw"
-            className="object-cover object-bottom opacity-90"
+            className="object-cover object-bottom brightness-110 contrast-105 saturate-115"
           />
           <div className="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[#00153D] via-[#00153D]/60 to-transparent" />
         </div>
@@ -85,13 +85,20 @@ export default function Hero() {
           fill
           priority
           sizes="100vw"
-          className="hidden md:block object-cover object-[center_35%] opacity-85 pointer-events-none select-none"
+          className="hidden md:block object-cover object-[center_35%] brightness-110 contrast-105 saturate-115 pointer-events-none select-none"
+          aria-hidden="true"
+        />
+
+        {/* Atmospheric Royal Navy Vignette + Warm Gold Center Glow */}
+        <div
+          className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(2,38,83,0.32)_0%,rgba(0,21,61,0.68)_70%,rgba(0,21,61,0.92)_100%)] pointer-events-none"
           aria-hidden="true"
         />
         <div
-          className="absolute inset-0 bg-gradient-to-b from-[#00153D]/70 via-[#00153D]/45 to-[#00153D]/85 pointer-events-none"
+          className="absolute top-16 left-1/2 -translate-x-1/2 w-[560px] sm:w-[820px] h-[260px] bg-[radial-gradient(ellipse_at_center,rgba(242,206,99,0.16)_0%,rgba(2,38,83,0.12)_45%,transparent_75%)] blur-2xl pointer-events-none"
           aria-hidden="true"
         />
+
         {/* Floating Side Action Icons (Right Edge on Desktop, Bottom Right on Mobile) */}
         <aside
           aria-label="Quick contact"
@@ -99,7 +106,7 @@ export default function Hero() {
         >
           <a
             href="tel:+918329208271"
-            className="w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-[#00153D] hover:bg-[#10305D] text-[#F2CE63] flex items-center justify-center shadow-2xl hover:scale-110 transition-all focus-visible:outline-2 focus-visible:outline-[#F2CE63]"
+            className="w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-[#00153D] hover:bg-[#10305D] text-[#F2CE63] border border-[#F2CE63]/35 flex items-center justify-center shadow-2xl hover:scale-110 transition-all focus-visible:outline-2 focus-visible:outline-[#F2CE63]"
             aria-label="Call Admissions Directly"
             title="Call Admissions: +91 8329208271"
           >
@@ -113,44 +120,46 @@ export default function Hero() {
             aria-label="Chat on WhatsApp"
             title="Chat on WhatsApp"
           >
-            <MessageSquare className="w-4 h-4 sm:w-5 sm:h-5" aria-hidden="true" />
+            <MessageSquare
+              className="w-4 h-4 sm:w-5 sm:h-5"
+              aria-hidden="true"
+            />
           </a>
         </aside>
 
-        <div className="max-w-7xl mx-auto px-1 sm:px-8 relative z-10 text-center space-y-6 pt-2">
-          {/* Eyebrow with Gold Rules */}
-          <div className="inline-flex items-center gap-3 sm:gap-4 px-2">
-            <span className="hidden sm:block h-px w-8 bg-[#F2CE63]/80" aria-hidden="true" />
-            <span className="text-[11px] sm:text-xs font-black uppercase tracking-[0.18em] text-white/95 drop-shadow-xs">
+        <div className="max-w-7xl mx-auto px-2 sm:px-8 relative z-10 text-center space-y-6 sm:space-y-7 pt-2">
+          {/* Eyebrow Frosted Prestige Pill */}
+          <div className="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-[#00153D]/65 border border-[#F2CE63]/45 backdrop-blur-md shadow-[0_4px_20px_rgba(0,0,0,0.25)]">
+            <span className="w-2 h-2 rounded-full bg-[#F2CE63] shadow-[0_0_8px_#F2CE63] animate-pulse" />
+            <span className="text-[10.5px] sm:text-xs font-black uppercase tracking-[0.16em] text-white">
               International Culinary &amp; Hospitality Education in Goa
             </span>
-            <span className="hidden sm:block h-px w-8 bg-[#F2CE63]/80" aria-hidden="true" />
           </div>
 
-          {/* Main Central Heading matching Reference */}
+          {/* Main Central Heading */}
           <div className="space-y-4 max-w-6xl mx-auto">
-            <h1 className="text-4xl sm:text-6xl lg:text-7xl font-black tracking-tight text-white leading-[1.08] drop-shadow-[0_4px_24px_rgba(0,0,0,0.4)]">
+            <h1 className="text-4xl sm:text-6xl lg:text-7xl font-black tracking-tight text-white leading-[1.06] drop-shadow-[0_6px_28px_rgba(0,0,0,0.55)]">
               Don&apos;t Just Learn a Skill.
               <br />
-              <span className="gold-text-shine drop-shadow-[0_4px_28px_rgba(229,183,59,0.45)]">
+              <span className="gold-text-shine drop-shadow-[0_6px_32px_rgba(229,183,59,0.5)]">
                 Build a Global Career.
               </span>
             </h1>
 
-            <p className="text-base sm:text-xl text-white/95 max-w-4xl mx-auto font-medium leading-relaxed drop-shadow-[0_2px_12px_rgba(0,0,0,0.45)]">
+            <p className="text-base sm:text-xl text-white/95 max-w-4xl mx-auto font-medium leading-relaxed drop-shadow-[0_2px_14px_rgba(0,0,0,0.55)]">
               Professional training in Culinary, Patisserie, Bartending, Cruise
               Hospitality and Restaurant Service with{" "}
-              <strong className="font-black text-white">
+              <strong className="font-black text-[#F2CE63]">
                 CTH UK Qualifications.
               </strong>
             </p>
           </div>
 
-          {/* Action Buttons matching Reference */}
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 pt-1 w-full max-w-[280px] mx-auto sm:max-w-none sm:w-auto">
+          {/* Action Buttons */}
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-3.5 sm:gap-4 pt-1 w-full max-w-[290px] mx-auto sm:max-w-none sm:w-auto">
             <Link
               href="/courses"
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 gold-shine hover:brightness-105 text-[#00153D] font-black text-sm sm:text-base py-3 px-6 sm:py-4 sm:px-8 rounded-full shadow-[0_8px_24px_rgba(229,183,59,0.5)] hover:shadow-[0_16px_40px_rgba(229,183,59,0.7)] transition-all duration-200 hover:-translate-y-0.5 active:scale-95 hover:scale-105"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 gold-shine hover:brightness-105 text-[#00153D] font-black text-sm sm:text-base py-3.5 px-7 sm:py-4 sm:px-8 rounded-full shadow-[0_10px_28px_rgba(229,183,59,0.48)] hover:shadow-[0_16px_40px_rgba(229,183,59,0.65)] transition-all duration-200 hover:-translate-y-0.5 active:scale-95 hover:scale-[1.03]"
             >
               <span>Explore Our Courses</span>
               <div className="w-4 h-4 sm:w-5 sm:h-5 rounded-full bg-[#00153D] flex items-center justify-center overflow-hidden">
@@ -164,33 +173,12 @@ export default function Hero() {
 
             <Link
               href="#admissions"
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white/15 hover:bg-white/25 text-white font-bold text-sm sm:text-base py-3 px-6 sm:py-4 sm:px-7 rounded-full border border-white/40 backdrop-blur-md transition-all duration-200 shadow-md"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-[#00153D]/60 hover:bg-[#00153D]/80 text-white font-bold text-sm sm:text-base py-3.5 px-6 sm:py-4 sm:px-7 rounded-full border border-white/45 hover:border-[#F2CE63]/70 backdrop-blur-md transition-all duration-200 shadow-lg hover:-translate-y-0.5"
             >
               <Calendar className="w-4 h-4 text-[#F2CE63]" aria-hidden="true" />
               <span>Book a Campus Visit</span>
             </Link>
           </div>
-
-          {/* Trust Badges (hidden)
-          <div className="flex flex-wrap items-center justify-center gap-5 sm:gap-6 pt-1 text-xs text-white font-extrabold drop-shadow-[0_1px_6px_rgba(0,0,0,0.4)]">
-            <span className="flex items-center gap-1.5">
-              <CheckCircle2 className="w-4 h-4 text-[#F2CE63]" />
-              <span>40+ Years Trusted UK Awarding Body</span>
-            </span>
-            <span className="flex items-center gap-1.5">
-              <CheckCircle2 className="w-4 h-4 text-[#F2CE63]" />
-              <span>100+ Countries Global Reach</span>
-            </span>
-            <span className="flex items-center gap-1.5">
-              <CheckCircle2 className="w-4 h-4 text-[#F2CE63]" />
-              <span>100% CTH-UK Certification</span>
-            </span>
-            <span className="flex items-center gap-1.5">
-              <CheckCircle2 className="w-4 h-4 text-[#F2CE63]" />
-              <span>100+ Partner Institutions</span>
-            </span>
-          </div>
-          */}
 
           {/* Curved Movement Carousel (Mobile & Desktop) */}
           <div className="pt-4 sm:pt-7 pb-2 w-full overflow-hidden">

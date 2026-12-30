@@ -1,0 +1,39 @@
+.hp :focus-visible { outline: 2px solid #DAB040; outline-offset: 3px; }
+.hp-marquee { display: flex; width: max-content; }
+.hp-marquee-y { display: flex; flex-direction: column; }
+@keyframes hp-x { to { transform: translateX(-50%); } }
+@keyframes hp-y { to { transform: translateY(-50%); } }
+@keyframes hp-spin { to { transform: rotate(360deg); } }
+@keyframes hp-unspin { to { transform: rotate(-360deg); } }
+@keyframes hp-rise { from { opacity: 0; transform: translateY(22px); } }
+@keyframes hp-zoom { from { transform: scale(1.12); } }
+@keyframes hp-float { 50% { transform: translateY(-12px); } }
+@keyframes hp-dash { to { stroke-dashoffset: -48; } }
+@keyframes hp-draw { from { stroke-dashoffset: 1; } }
+@keyframes hp-wipe { from { clip-path: inset(0 0 100% 0); } to { clip-path: inset(0); } }
+@keyframes hp-progress { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+
+@media (prefers-reduced-motion: no-preference) {
+  .hp-marquee { animation: hp-x var(--dur, 40s) linear infinite; }
+  .hp-marquee-y { animation: hp-y var(--dur, 40s) linear infinite; }
+  .hp-reverse { animation-direction: reverse; }
+  .hp-pause:hover .hp-marquee, .hp-pause:hover .hp-marquee-y,
+  .hp-pause:focus-within .hp-marquee, .hp-pause:focus-within .hp-marquee-y { animation-play-state: paused; }
+  .hp-spin { animation: hp-spin var(--dur, 24s) linear infinite; }
+  .hp-unspin { animation: hp-unspin var(--dur, 24s) linear infinite; }
+  .hp-rise { animation: hp-rise .8s cubic-bezier(.2,.8,.2,1) both; animation-delay: var(--d, 0s); }
+  .hp-zoom { animation: hp-zoom 2.4s cubic-bezier(.2,.8,.2,1) both; }
+  .hp-float { animation: hp-float 6s ease-in-out infinite; animation-delay: var(--d, 0s); }
+  .hp-dash { animation: hp-dash 2s linear infinite; }
+  .hp-draw { stroke-dasharray: 1; animation: hp-draw 2s cubic-bezier(.4,0,.2,1) both; }
+  .hp-wipe { animation: hp-wipe 1s cubic-bezier(.7,0,.2,1) both; animation-delay: var(--d, 0s); }
+  .hp-progress { transform-origin: left; animation: hp-progress var(--dur, 6s) linear both; }
+}
+
+.hp-notch {
+  --r: 14px;
+  -webkit-mask: radial-gradient(circle var(--r) at 0 var(--cut, 70%), #0000 98%, #000) left / 51% 100% no-repeat,
+    radial-gradient(circle var(--r) at 100% var(--cut, 70%), #0000 98%, #000) right / 51% 100% no-repeat;
+  mask: radial-gradient(circle var(--r) at 0 var(--cut, 70%), #0000 98%, #000) left / 51% 100% no-repeat,
+    radial-gradient(circle var(--r) at 100% var(--cut, 70%), #0000 98%, #000) right / 51% 100% no-repeat;
+}
