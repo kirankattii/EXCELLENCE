@@ -1,6 +1,6 @@
 import { Suspense } from "react";
 import type { Metadata } from "next";
-import PageHero from "@/components/PageHero";
+import EnquiryHero from "@/components/EnquiryHero";
 import EnrollExperience from "@/components/EnrollExperience";
 import { buildPageMetadata } from "@/lib/seo";
 import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
@@ -40,17 +40,13 @@ export default function EnrollPage() {
       />
 
       <main className="flex-grow">
-        <PageHero
-          breadcrumbLabel="Enroll"
-          eyebrow="ADMISSIONS OPEN • CTH-UK ACCREDITED"
-          title="Enroll"
-          highlight="Today"
-          subtitle="Choose your culinary, bakery, or cruise hospitality track below and reserve a 1-on-1 admissions counseling session and live kitchen walkthrough in Goa."
-        />
+        <EnquiryHero page />
 
-        <Suspense fallback={<EnrollSkeleton />}>
-          <EnrollExperience />
-        </Suspense>
+        <div id="enquiry" className="scroll-mt-24">
+          <Suspense fallback={<EnrollSkeleton />}>
+            <EnrollExperience />
+          </Suspense>
+        </div>
       </main>
 
     </div>

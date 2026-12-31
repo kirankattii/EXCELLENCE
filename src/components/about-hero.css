@@ -1,0 +1,38 @@
+.about-hero-title {
+  font-weight: 400;
+  font-synthesis: none;
+  -webkit-text-stroke: 0px;
+}
+
+.about-hero-photo {
+  transform: scale(1.04);
+  filter: brightness(0.92) saturate(1.05);
+}
+
+.about-hero-veil {
+  background:
+    linear-gradient(90deg, rgba(0, 18, 46, 0.96) 0%, rgba(0, 21, 61, 0.88) 46%, rgba(0, 18, 46, 0.48) 74%, rgba(0, 18, 46, 0.58) 100%),
+    linear-gradient(180deg, rgba(0, 18, 46, 0.62) 0%, rgba(0, 18, 46, 0.18) 40%, rgba(0, 18, 46, 0.78) 100%);
+}
+
+@media (max-width: 1023px) {
+  .about-hero-veil {
+    background:
+      linear-gradient(180deg, rgba(0, 18, 46, 0.42) 0%, rgba(0, 21, 61, 0.28) 24%, rgba(0, 18, 46, 0.78) 52%, rgba(0, 18, 46, 0.94) 100%);
+  }
+
+  .about-hero-photo {
+    object-position: 52% 58%;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .about-hero-photo {
+    animation: about-hero-drift 18s ease-in-out alternate infinite;
+  }
+}
+
+@keyframes about-hero-drift {
+  from { transform: scale(1.04); }
+  to { transform: scale(1.1); }
+}

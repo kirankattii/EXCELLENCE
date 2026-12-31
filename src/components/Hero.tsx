@@ -1,201 +1,74 @@
 "use client";
 
+import { useEffect, useState } from "react";
 import Image from "next/image";
-import Link from "next/link";
-import { Phone, MessageSquare, Calendar } from "lucide-react";
-import { AnimatedArrow } from "@/components/ui/AnimatedArrow";
-import { CurvedMobileMarquee } from "@/components/ui/curved-mobile-marquee";
+import { Phone, MessageSquare } from "lucide-react";
+import LondonHero from "@/components/LondonHero";
+
+const partners = [
+  { name: "CTH UK", label: "Awarding Body" },
+  { name: "40+ Years", label: "Trusted UK Expertise" },
+  { name: "100+ Countries", label: "Global Reach" },
+  { name: "100+ Institutions", label: "Partner Pathways" },
+  { name: "Hotels & Resorts", label: "Global Careers" },
+  { name: "Restaurants & Catering", label: "Culinary Roles" },
+  { name: "Cruise Lines", label: "Maritime Hospitality" },
+  { name: "Airlines & Events", label: "Service Leadership" },
+];
 
 export default function Hero() {
-  const showcaseCards = [
-    {
-      title: "Diploma in Culinary Skills",
-      subtitle: "Master global cuisines and professional kitchen techniques.",
-      badge: "CTH Level 2",
-      image: "/images/courses/culinary-skills.jpg",
-      link: "/courses/diploma-in-culinary-skills",
-      featured: true,
-    },
-    {
-      title: "Diploma in Patisserie & Confectionery Skills",
-      subtitle:
-        "Turn your creativity into exquisite desserts and professional pastries.",
-      badge: "CTH Level 2",
-      image: "/images/courses/patisserie-skills.jpg",
-      link: "/courses/diploma-in-patisserie-and-confectionery-skills",
-    },
-    {
-      title: "Diploma in Cruise Hospitality Services",
-      subtitle: "Build a career in the dynamic global cruise industry.",
-      badge: "CTH Level 2",
-      image: "/images/courses/cruise-hospitality.jpg",
-      link: "/courses/diploma-in-cruise-hospitality-services",
-      featured: true,
-    },
-    {
-      title: "Certificate in Professional Bartending Skills",
-      subtitle:
-        "Learn mixology, beverage service and bar operations like a professional.",
-      badge: "CTH Level 2",
-      image: "/images/courses/bartending-skills.jpg",
-      link: "/courses/certificate-in-professional-bartending-skills",
-    },
-    {
-      title: "Certificate in Restaurant Front of House Service",
-      subtitle:
-        "Master guest service, fine dining etiquette and restaurant operations.",
-      badge: "CTH Level 2",
-      image: "/images/courses/front-of-house.jpg",
-      link: "/courses/certificate-in-restaurant-front-of-house-service",
-    },
-  ];
+  const [fabsClear, setFabsClear] = useState(true);
 
-  const partners = [
-    { name: "CTH UK", label: "Awarding Body" },
-    { name: "40+ Years", label: "Trusted UK Expertise" },
-    { name: "100+ Countries", label: "Global Reach" },
-    { name: "100+ Institutions", label: "Partner Pathways" },
-    { name: "Hotels & Resorts", label: "Global Careers" },
-    { name: "Restaurants & Catering", label: "Culinary Roles" },
-    { name: "Cruise Lines", label: "Maritime Hospitality" },
-    { name: "Airlines & Events", label: "Service Leadership" },
-  ];
+  useEffect(() => {
+    const update = () => {
+      if (window.innerWidth >= 640) {
+        setFabsClear(true);
+        return;
+      }
+      const dock = document.querySelector("[data-hero-dock]");
+      if (!dock) return;
+      const rect = dock.getBoundingClientRect();
+      const fabTop = window.innerHeight - 56;
+      const overlapping = rect.top < window.innerHeight - 8 && rect.bottom > fabTop + 8;
+      setFabsClear(!overlapping);
+    };
+    update();
+    window.addEventListener("scroll", update, { passive: true });
+    window.addEventListener("resize", update);
+    return () => {
+      window.removeEventListener("scroll", update);
+      window.removeEventListener("resize", update);
+    };
+  }, []);
 
   return (
     <>
-      <section className="relative pt-24 sm:pt-30 overflow-hidden text-white bg-[#00153D]">
-        {/* Big Ben & London Bridge Background Imagery (Mobile & Desktop) */}
-        <div
-          className="md:hidden absolute inset-x-0 top-0 bottom-[150px] pointer-events-none select-none overflow-hidden"
-          aria-hidden="true"
+      <LondonHero home visitHref="#admissions" />
+
+      <aside
+        aria-label="Quick contact"
+        className={`fixed right-3 bottom-4 z-40 flex flex-row gap-2.5 sm:top-1/2 sm:right-4 sm:bottom-auto sm:flex-col sm:-translate-y-1/2 sm:gap-3 ${fabsClear ? "" : "max-sm:hidden"}`}
+      >
+        <a
+          href="tel:+918329208271"
+          className="w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-[#00153D] hover:bg-[#10305D] text-[#F2CE63] border border-[#F2CE63]/35 flex items-center justify-center shadow-2xl hover:scale-110 transition-all focus-visible:outline-2 focus-visible:outline-[#F2CE63]"
+          aria-label="Call Admissions Directly"
+          title="Call Admissions: +91 8329208271"
         >
-          <Image
-            src="/images/london-cth-mobile-bg.jpg"
-            alt=""
-            fill
-            priority
-            sizes="100vw"
-            className="object-cover object-bottom brightness-110 contrast-105 saturate-115"
-          />
-          <div className="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[#00153D] via-[#00153D]/60 to-transparent" />
-        </div>
-        <Image
-          src="/images/london-cth-bg.jpg"
-          alt=""
-          fill
-          priority
-          sizes="100vw"
-          className="hidden md:block object-cover object-[center_35%] brightness-110 contrast-105 saturate-115 pointer-events-none select-none"
-          aria-hidden="true"
-        />
-
-        {/* Atmospheric Royal Navy Vignette + Warm Gold Center Glow */}
-        <div
-          className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(2,38,83,0.32)_0%,rgba(0,21,61,0.68)_70%,rgba(0,21,61,0.92)_100%)] pointer-events-none"
-          aria-hidden="true"
-        />
-        <div
-          className="absolute top-16 left-1/2 -translate-x-1/2 w-[560px] sm:w-[820px] h-[260px] bg-[radial-gradient(ellipse_at_center,rgba(242,206,99,0.16)_0%,rgba(2,38,83,0.12)_45%,transparent_75%)] blur-2xl pointer-events-none"
-          aria-hidden="true"
-        />
-
-        {/* Floating Side Action Icons (Right Edge on Desktop, Bottom Right on Mobile) */}
-        <aside
-          aria-label="Quick contact"
-          className="fixed bottom-4 right-3 sm:bottom-auto sm:right-4 sm:top-1/2 sm:-translate-y-1/2 z-40 flex flex-col gap-2.5 sm:gap-3"
+          <Phone className="w-4 h-4 sm:w-5 sm:h-5" aria-hidden="true" />
+        </a>
+        <a
+          href="https://wa.me/918329208271?text=Hi%20Excellence%20Education%20Academy,%20I%20am%20interested%20in%20your%20culinary%20and%20hospitality%20courses."
+          target="_blank"
+          rel="noopener noreferrer"
+          className="w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-[#25D366] hover:bg-[#20ba59] text-white flex items-center justify-center shadow-2xl hover:scale-110 transition-all focus-visible:outline-2 focus-visible:outline-[#25D366]"
+          aria-label="Chat on WhatsApp"
+          title="Chat on WhatsApp"
         >
-          <a
-            href="tel:+918329208271"
-            className="w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-[#00153D] hover:bg-[#10305D] text-[#F2CE63] border border-[#F2CE63]/35 flex items-center justify-center shadow-2xl hover:scale-110 transition-all focus-visible:outline-2 focus-visible:outline-[#F2CE63]"
-            aria-label="Call Admissions Directly"
-            title="Call Admissions: +91 8329208271"
-          >
-            <Phone className="w-4 h-4 sm:w-5 sm:h-5" aria-hidden="true" />
-          </a>
-          <a
-            href="https://wa.me/918329208271?text=Hi%20Excellence%20Education%20Academy,%20I%20am%20interested%20in%20your%20culinary%20and%20hospitality%20courses."
-            target="_blank"
-            rel="noopener noreferrer"
-            className="w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-[#25D366] hover:bg-[#20ba59] text-white flex items-center justify-center shadow-2xl hover:scale-110 transition-all focus-visible:outline-2 focus-visible:outline-[#25D366]"
-            aria-label="Chat on WhatsApp"
-            title="Chat on WhatsApp"
-          >
-            <MessageSquare
-              className="w-4 h-4 sm:w-5 sm:h-5"
-              aria-hidden="true"
-            />
-          </a>
-        </aside>
+          <MessageSquare className="w-4 h-4 sm:w-5 sm:h-5" aria-hidden="true" />
+        </a>
+      </aside>
 
-        <div className="max-w-7xl mx-auto px-2 sm:px-8 relative z-10 text-center space-y-6 sm:space-y-7 pt-2">
-          {/* Eyebrow Frosted Prestige Pill */}
-          <div className="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-[#00153D]/65 border border-[#F2CE63]/45 backdrop-blur-md shadow-[0_4px_20px_rgba(0,0,0,0.25)]">
-            <span className="w-2 h-2 rounded-full bg-[#F2CE63] shadow-[0_0_8px_#F2CE63] animate-pulse" />
-            <span className="text-[10.5px] sm:text-xs font-black uppercase tracking-[0.16em] text-white">
-              International Culinary &amp; Hospitality Education in Goa
-            </span>
-          </div>
-
-          {/* Main Central Heading */}
-          <div className="space-y-4 max-w-6xl mx-auto">
-            <h1 className="text-4xl sm:text-6xl lg:text-7xl font-black tracking-tight text-white leading-[1.06] drop-shadow-[0_6px_28px_rgba(0,0,0,0.55)]">
-              Don&apos;t Just Learn a Skill.
-              <br />
-              <span className="gold-text-shine drop-shadow-[0_6px_32px_rgba(229,183,59,0.5)]">
-                Build a Global Career.
-              </span>
-            </h1>
-
-            <p className="text-base sm:text-xl text-white/95 max-w-4xl mx-auto font-medium leading-relaxed drop-shadow-[0_2px_14px_rgba(0,0,0,0.55)]">
-              Professional training in Culinary, Patisserie, Bartending, Cruise
-              Hospitality and Restaurant Service with{" "}
-              <strong className="font-black text-[#F2CE63]">
-                CTH UK Qualifications.
-              </strong>
-            </p>
-          </div>
-
-          {/* Action Buttons */}
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-3.5 sm:gap-4 pt-1 w-full max-w-[290px] mx-auto sm:max-w-none sm:w-auto">
-            <Link
-              href="/courses"
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 gold-shine hover:brightness-105 text-[#00153D] font-black text-sm sm:text-base py-3.5 px-7 sm:py-4 sm:px-8 rounded-full shadow-[0_10px_28px_rgba(229,183,59,0.48)] hover:shadow-[0_16px_40px_rgba(229,183,59,0.65)] transition-all duration-200 hover:-translate-y-0.5 active:scale-95 hover:scale-[1.03]"
-            >
-              <span>Explore Our Courses</span>
-              <div className="w-4 h-4 sm:w-5 sm:h-5 rounded-full bg-[#00153D] flex items-center justify-center overflow-hidden">
-                <AnimatedArrow
-                  size={12}
-                  boxClassName="h-3.5 w-3.5"
-                  className="text-[#F2CE63]"
-                />
-              </div>
-            </Link>
-
-            <Link
-              href="#admissions"
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-[#00153D]/60 hover:bg-[#00153D]/80 text-white font-bold text-sm sm:text-base py-3.5 px-6 sm:py-4 sm:px-7 rounded-full border border-white/45 hover:border-[#F2CE63]/70 backdrop-blur-md transition-all duration-200 shadow-lg hover:-translate-y-0.5"
-            >
-              <Calendar className="w-4 h-4 text-[#F2CE63]" aria-hidden="true" />
-              <span>Book a Campus Visit</span>
-            </Link>
-          </div>
-
-          {/* Curved Movement Carousel (Mobile & Desktop) */}
-          <div className="pt-4 sm:pt-7 pb-2 w-full overflow-hidden">
-            <CurvedMobileMarquee cards={showcaseCards} speed={38} />
-          </div>
-        </div>
-
-        {/* Divider fading seamlessly to pure white at bottom of section */}
-        <div
-          className="relative z-10 w-full pointer-events-none -mt-4 sm:-mt-8"
-          aria-hidden="true"
-        >
-          <div className="h-16 sm:h-24 w-full bg-gradient-to-t from-white via-white/80 to-transparent" />
-        </div>
-      </section>
-
-      {/* Partner Marquee Strip on clean pure white below the sky section */}
       <section
         aria-label="Accredited and Recruiting Partners"
         className="relative z-10 bg-white border-b border-slate-100 py-6 sm:py-7 overflow-hidden group"
@@ -206,10 +79,8 @@ export default function Hero() {
           </p>
         </div>
 
-        {/* Infinite Marquee Track with edge fade masks */}
         <div className="relative w-full overflow-hidden [mask-image:linear-gradient(to_right,transparent,black_8%,black_92%,transparent)]">
           <div className="flex w-max select-none">
-            {/* Track 1 */}
             <div className="flex shrink-0 items-center gap-3 sm:gap-4 pr-3 sm:pr-4 animate-marquee will-change-transform">
               {[...partners, ...partners].map((p, idx) => (
                 <div
@@ -217,57 +88,33 @@ export default function Hero() {
                   className="flex items-center gap-2 px-4 py-2 rounded-full bg-slate-50 border border-slate-200/90 text-xs font-bold text-slate-700 hover:border-[#022653]/50 hover:bg-[#EEF2F9] transition-colors whitespace-nowrap shadow-xs shrink-0 cursor-pointer"
                 >
                   {p.name === "CTH UK" ? (
-                    <Image
-                      src="/cth-logo2.png"
-                      alt="CTH UK"
-                      width={75}
-                      height={15}
-                      className="h-3.5 w-auto object-contain"
-                    />
+                    <Image src="/cth-logo2.png" alt="CTH UK" width={75} height={15} className="h-3.5 w-auto object-contain" />
                   ) : (
                     <>
                       <span className="w-1.5 h-1.5 rounded-full bg-[#00153D]" />
-                      <span className="text-slate-900 font-extrabold">
-                        {p.name}
-                      </span>
+                      <span className="text-slate-900 font-extrabold">{p.name}</span>
                     </>
                   )}
-                  <span className="text-slate-400 text-[11px]">
-                    • {p.label}
-                  </span>
+                  <span className="text-slate-400 text-[11px]">• {p.label}</span>
                 </div>
               ))}
             </div>
 
-            {/* Track 2 - Exact clone for seamless infinite loop */}
-            <div
-              className="flex shrink-0 items-center gap-3 sm:gap-4 pr-3 sm:pr-4 animate-marquee will-change-transform"
-              aria-hidden="true"
-            >
+            <div className="flex shrink-0 items-center gap-3 sm:gap-4 pr-3 sm:pr-4 animate-marquee will-change-transform" aria-hidden="true">
               {[...partners, ...partners].map((p, idx) => (
                 <div
                   key={`p2-${idx}`}
                   className="flex items-center gap-2 px-4 py-2 rounded-full bg-slate-50 border border-slate-200/90 text-xs font-bold text-slate-700 hover:border-[#022653]/50 hover:bg-[#EEF2F9] transition-colors whitespace-nowrap shadow-xs shrink-0 cursor-pointer"
                 >
                   {p.name === "CTH UK" ? (
-                    <Image
-                      src="/cth-logo2.png"
-                      alt=""
-                      width={75}
-                      height={15}
-                      className="h-3.5 w-auto object-contain"
-                    />
+                    <Image src="/cth-logo2.png" alt="" width={75} height={15} className="h-3.5 w-auto object-contain" />
                   ) : (
                     <>
                       <span className="w-1.5 h-1.5 rounded-full bg-[#00153D]" />
-                      <span className="text-slate-900 font-extrabold">
-                        {p.name}
-                      </span>
+                      <span className="text-slate-900 font-extrabold">{p.name}</span>
                     </>
                   )}
-                  <span className="text-slate-400 text-[11px]">
-                    • {p.label}
-                  </span>
+                  <span className="text-slate-400 text-[11px]">• {p.label}</span>
                 </div>
               ))}
             </div>

@@ -1,6 +1,6 @@
 export const HERO_OPTIONS = [
   { n: 1, name: "Sky carousel", summary: "Framed open sky with a 3D carousel of course cards.", tone: "dark" },
-  { n: 2, name: "London at dusk", summary: "Cinematic Thames view with a glass course dock.", tone: "dark" },
+  { n: 2, name: "London at dusk", summary: "Brighter Thames view with a cycling course showcase.", tone: "dark" },
   { n: 3, name: "Chef poster", summary: "Giant condensed type behind a chef portrait on gold.", tone: "light" },
   { n: 4, name: "Expanding panels", summary: "Six photo panels that open when you pick a course.", tone: "dark" },
   { n: 5, name: "Boarding pass", summary: "Cruise liner scene with a boarding-pass course picker.", tone: "dark" },

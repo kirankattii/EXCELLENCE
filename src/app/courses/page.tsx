@@ -1,13 +1,7 @@
 import type { Metadata } from "next";
-import Image from "next/image";
-import Link from "next/link";
-import {
-  CheckCircle2,
-  ChevronRight,
-  Sparkles,
-} from "lucide-react";
 import CoursesCatalog from "@/components/CoursesCatalog";
 import CoursesFaq from "@/components/CoursesFaq";
+import CoursesHero from "@/components/CoursesHero";
 import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
 import { COURSE_PROGRAMS } from "@/data/courses";
 import { SITE_URL, buildPageMetadata } from "@/lib/seo";
@@ -97,100 +91,13 @@ export default function CoursesPage() {
       />
 
       <main className="flex-grow">
-        {/* 1. Hero Section */}
-        <section className="relative pt-24 sm:pt-32 pb-20 sm:pb-24 overflow-hidden text-white bg-[#00153D]">
-          {/* Big Ben & London Bridge Background Imagery (Mobile & Desktop) */}
-          <Image
-            src="/images/london-cth-mobile-bg.jpg"
-            alt=""
-            fill
-            priority
-            sizes="100vw"
-            className="md:hidden object-cover object-bottom opacity-85 pointer-events-none select-none"
-            aria-hidden="true"
-          />
-          <Image
-            src="/images/london-cth-bg.jpg"
-            alt=""
-            fill
-            priority
-            sizes="100vw"
-            className="hidden md:block object-cover object-[center_35%] opacity-85 pointer-events-none select-none"
-            aria-hidden="true"
-          />
-          <div
-            className="absolute inset-0 bg-gradient-to-b from-[#00153D]/70 via-[#00153D]/45 to-[#00153D]/85 pointer-events-none"
-            aria-hidden="true"
-          />
-          <div className="max-w-7xl mx-auto px-4 sm:px-8 relative z-10 text-center space-y-6">
-            {/* Breadcrumb */}
-            <nav
-              aria-label="Breadcrumb"
-              className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/15 border border-white/25 backdrop-blur-md text-xs font-bold text-white/95"
-            >
-              <Link
-                href="/"
-                className="hover:text-[#F2CE63] transition-colors"
-              >
-                Home
-              </Link>
-              <ChevronRight
-                className="w-3.5 h-3.5 text-[#F2CE63]"
-                aria-hidden="true"
-              />
-              <span className="gold-text-metallic font-black">Courses</span>
-            </nav>
-
-            <div className="space-y-4 max-w-6xl mx-auto">
-              <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#00153D]/30 border border-white/25 backdrop-blur-md text-[11px] font-black uppercase tracking-widest text-[#F2CE63]">
-                <Sparkles className="w-3.5 h-3.5" aria-hidden="true" />
-                <span>CTH-UK ACCREDITED CULINARY &amp; HOSPITALITY PROGRAMS</span>
-              </div>
-
-              <h1 className="text-4xl sm:text-6xl lg:text-7xl font-black tracking-tight text-white leading-[1.05] drop-shadow-[0_4px_24px_rgba(0,0,0,0.3)]">
-                Courses to Build Your{" "}
-                <span className="gold-text-metallic">Global Culinary Career</span>
-              </h1>
-
-              <p className="text-base sm:text-xl text-white/95 max-w-4xl mx-auto font-medium leading-relaxed">
-                Internationally Accredited Programs Designed for Aspiring Chefs
-                and Hospitality Professionals
-              </p>
-            </div>
-
-            {/* Quick Summary Pills */}
-            <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
-              <div className="inline-flex items-center gap-2 bg-white px-4 py-2 rounded-full shadow-md">
-                <Image
-                  src="/cth-logo.png"
-                  alt="CTH UK"
-                  width={80}
-                  height={16}
-                  className="h-3.5 w-auto object-contain"
-                />
-                <span className="text-[11px] font-black text-slate-800">
-                  Level 1 &amp; Level 2
-                </span>
-              </div>
-              <span className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-white/15 border border-white/25 backdrop-blur-md text-xs font-extrabold">
-                <CheckCircle2 className="w-3.5 h-3.5 text-[#F2CE63]" aria-hidden="true" />
-                <span>10th Pass or Equivalent</span>
-              </span>
-              <span className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-white/15 border border-white/25 backdrop-blur-md text-xs font-extrabold">
-                <CheckCircle2 className="w-3.5 h-3.5 text-[#F2CE63]" aria-hidden="true" />
-                <span>Practical Training &amp; Assessments</span>
-              </span>
-            </div>
-          </div>
-
-          <div
-            className="absolute inset-x-0 bottom-0 h-14 bg-gradient-to-t from-white via-white/75 to-transparent pointer-events-none"
-            aria-hidden="true"
-          />
-        </section>
+        <div className="h-24 bg-[#00153D] lg:hidden" aria-hidden="true" />
+        <div className="hidden lg:block">
+          <CoursesHero page />
+        </div>
 
         {/* 2. Interactive Course Catalog */}
-        <section className="py-10 sm:py-14 bg-white border-b border-slate-200/80">
+        <section id="courses-catalog" className="scroll-mt-24 bg-white border-b border-slate-200/80 py-10 sm:py-14">
           <div className="max-w-7xl mx-auto px-4 sm:px-8">
             <CoursesCatalog />
           </div>

@@ -1,0 +1,74 @@
+.lh-title {
+  font-weight: 700;
+  font-synthesis: weight;
+  -webkit-text-stroke: 0.55px currentColor;
+}
+
+.lh-hero-title {
+  font-weight: 400;
+  font-synthesis: none;
+  -webkit-text-stroke: 0px;
+}
+
+.lh-sky {
+  transform-origin: 50% 40%;
+  filter: brightness(1.18) saturate(1.22) contrast(1.06);
+}
+
+.lh-lights {
+  background:
+    radial-gradient(ellipse 28% 18% at 22% 58%, rgba(255, 196, 90, 0.42), transparent 70%),
+    radial-gradient(ellipse 22% 16% at 78% 56%, rgba(180, 214, 255, 0.28), transparent 72%),
+    radial-gradient(ellipse 18% 14% at 48% 62%, rgba(242, 206, 99, 0.22), transparent 70%);
+  mix-blend-mode: screen;
+}
+
+.lh-veil {
+  background:
+    linear-gradient(180deg, rgba(0, 18, 46, 0.62) 0%, rgba(0, 21, 61, 0.2) 24%, rgba(0, 21, 61, 0.04) 46%, rgba(0, 18, 46, 0.18) 68%, rgba(0, 18, 46, 0.78) 100%),
+    radial-gradient(ellipse 62% 42% at 50% 28%, rgba(0, 21, 61, 0.48), transparent 72%);
+}
+
+.lh-beam {
+  pointer-events: none;
+  background: linear-gradient(105deg, transparent 42%, rgba(255, 236, 170, 0.18) 50%, transparent 58%);
+  mix-blend-mode: screen;
+}
+
+@keyframes lh-ken {
+  from { transform: scale(1.08) translate3d(0, 0, 0); }
+  to { transform: scale(1.18) translate3d(-1.4%, -1.2%, 0); }
+}
+
+@keyframes lh-sweep {
+  from { transform: translateX(-70%) skewX(-16deg); opacity: 0; }
+  18% { opacity: 0.85; }
+  to { transform: translateX(90%) skewX(-16deg); opacity: 0; }
+}
+
+@keyframes lh-pulse {
+  50% { box-shadow: 0 0 0 8px rgba(242, 206, 99, 0); }
+}
+
+.lh-progress { transform-origin: left; transform: scaleX(0); }
+
+@media (prefers-reduced-motion: no-preference) {
+  .lh-sky { animation: lh-ken 22s ease-in-out alternate infinite; }
+  .lh-beam { animation: lh-sweep 9s ease-in-out 1.2s infinite; }
+  .lh-dot { animation: lh-pulse 2.4s ease-out infinite; }
+  .lh-progress { animation: lh-fill var(--dur, 5.2s) linear both; }
+}
+
+@media (max-width: 767px) {
+  .lh-sky {
+    animation: none;
+    object-position: 50% 50%;
+    transform: translate3d(0, -10%, 0) scale(1.22);
+    transform-origin: 50% 62%;
+  }
+}
+
+@keyframes lh-fill {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
