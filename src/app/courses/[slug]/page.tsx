@@ -307,6 +307,73 @@ function getRoleIcon(
   return icons[idx % icons.length];
 }
 
+const ROLE_IMAGE_MAP: Record<string, string> = {
+  // Culinary Skills
+  "Commis Chef": "/images/careers/commis-chef.jpg",
+  "Kitchen Assistant": "/eea-gallary/eea-gallary2.jpg",
+  "Line Cook": "/images/blogs/classical-knife-skills.jpg",
+  "Pastry Assistant": "/images/careers/pastry-chef.jpg",
+  "Hotel Kitchen Associate": "/images/courses/culinary-skills.jpg",
+  "Cruise Line Galley Staff": "/images/careers/cruise-galley.jpg",
+  "Resort Chef": "/images/culinary-hero.jpg",
+  "Catering Assistant": "/images/blogs/five-french-mother-sauces.jpg",
+  "Food Production Associate": "/eea-gallary/eea-gallary6.jpg",
+
+  // Patisserie & Confectionery
+  "Pastry Chef": "/images/careers/pastry-chef.jpg",
+  "Bakery Chef": "/eea-gallary/eea-gallary5.jpg",
+  "Commis Pastry Chef": "/images/blogs/french-patisserie-croissants.jpg",
+  "Chocolatier": "/images/careers/cake-artist.jpg",
+  "Cake Artist & Decorator": "/testinomials/Copy of ASH09978.jpg",
+  "Artisan Baker": "/eea-gallary/eea-gallary4.jpg",
+  "Dessert Chef": "/images/courses/patisserie-skills.jpg",
+  "Bakery & Café Professional": "/images/careers/bakery-cafe.jpg",
+  "Cruise Line Pastry Staff": "/testinomials/Copy of ASH09981.jpg",
+  "Bakery Entrepreneur": "/images/patisserie-skills.jpg",
+
+  // Cruise Hospitality
+  "Food & Beverage Attendant": "/images/careers/fine-dining-service.jpg",
+  "Restaurant Steward": "/images/blogs/silver-service-dining.jpg",
+  "Cabin Steward / Housekeeping Attendant": "/images/careers/cruise-hospitality-crew.jpg",
+  "Guest Service Associate": "/images/courses/front-of-house.jpg",
+  "Buffet Attendant": "/images/careers/banquet-hospitality.jpg",
+  "Bar Utility Staff": "/images/careers/mixologist-bar.jpg",
+  "Cruise Hospitality Crew Member": "/images/cruise-hospitality.jpg",
+  "Luxury Resort Hospitality Associate": "/images/placement-interview.jpg",
+
+  // Bartending & Mixology
+  "Bartender": "/images/careers/mixologist-bar.jpg",
+  "Mixologist": "/images/blogs/mixology-and-barista.jpg",
+  "Bar Steward": "/images/courses/bartending-skills.jpg",
+  "Lounge Bartender": "/testinomials/Copy of ASH09930.jpg",
+  "Beverage Service Associate": "/images/barista-beverage.jpg",
+  "Cruise Ship Bartender": "/images/careers/cruise-hospitality-crew.jpg",
+  "Hotel & Resort Bartender": "/images/careers/fine-dining-service.jpg",
+  "Restaurant Beverage Service Professional": "/images/blogs/silver-service-dining.jpg",
+
+  // Food & Beverage / Restaurant Service
+  "Restaurant Server": "/images/careers/fine-dining-service.jpg",
+  "Food & Beverage Associate": "/images/blogs/silver-service-dining.jpg",
+  "Fine Dining Service Professional": "/testinomials/Copy of ASH09987.jpg",
+  "Banquet Associate": "/images/careers/banquet-hospitality.jpg",
+  "Bar Service Assistant": "/images/careers/mixologist-bar.jpg",
+  "Café Supervisor": "/images/careers/bakery-cafe.jpg",
+  "Restaurant Host/Hostess": "/images/courses/front-of-house.jpg",
+  "Cruise Line Food & Beverage Crew": "/images/careers/cruise-hospitality-crew.jpg",
+  "Hotel Restaurant Associate": "/images/placement-interview.jpg",
+  "Guest Service Executive": "/images/blogs/culinary-career-ladder.jpg",
+
+  // Basic Cookery
+  "Kitchen Helper": "/eea-gallary/eea-gallary3.jpg",
+  "Trainee Cook": "/images/courses/basic-cookery.jpg",
+  "Commis Chef (Trainee)": "/images/careers/commis-chef.jpg",
+  "Food Preparation Assistant": "/testinomials/Copy of ASH09965.jpg",
+};
+
+function getRoleImage(role: string): string {
+  return ROLE_IMAGE_MAP[role] ?? "/images/careers/commis-chef.jpg";
+}
+
 export default async function CourseDetailPage({ params }: PageProps) {
   const { slug } = await params;
   const course = getCourseBySlug(slug);
@@ -923,27 +990,40 @@ export default async function CourseDetailPage({ params }: PageProps) {
               </p>
             </ScrollReveal>
 
-            {/* Career Roles Grid: Compact, modern career pathway cards */}
+            {/* Career Roles Grid: Compact, modern career pathway cards with role background imagery */}
             <StaggerContainer className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 max-w-6xl mx-auto">
               {course.careerOpportunities.map((role, idx) => (
                 <StaggerItem
                   key={idx}
-                  className="group relative rounded-2xl bg-white/[0.06] hover:bg-white/[0.12] border border-white/10 hover:border-[#F2CE63]/50 p-3.5 sm:p-4 flex flex-col justify-between gap-2.5 transition-all duration-200 hover:-translate-y-0.5"
+                  className="group relative min-h-[155px] sm:min-h-[175px] rounded-2xl overflow-hidden bg-[#00122E] border border-white/15 hover:border-[#F2CE63]/60 p-3.5 sm:p-4 flex flex-col justify-between gap-2.5 transition-all duration-300 hover:-translate-y-0.5 shadow-lg"
                 >
-                  <div className="flex items-center justify-between">
-                    <div className="w-7 h-7 rounded-lg bg-[#F2CE63]/15 border border-[#F2CE63]/25 flex items-center justify-center group-hover:gold-metallic group-hover:text-[#00153D] transition-colors">
+                  <Image
+                    src={getRoleImage(role)}
+                    alt=""
+                    fill
+                    sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 20vw"
+                    className="object-cover object-center group-hover:scale-105 transition-transform duration-500"
+                    aria-hidden="true"
+                  />
+                  <div
+                    className="absolute inset-0 bg-gradient-to-t from-[#00122E]/95 via-[#00153D]/65 to-[#00122E]/35 group-hover:via-[#00153D]/55 transition-colors"
+                    aria-hidden="true"
+                  />
+
+                  <div className="relative z-10 flex items-center justify-between">
+                    <div className="w-7 h-7 rounded-lg bg-[#00153D]/80 backdrop-blur-sm border border-[#F2CE63]/40 flex items-center justify-center group-hover:gold-metallic group-hover:text-[#00153D] transition-colors">
                       {getRoleIcon(role, idx)}
                     </div>
-                    <span className="text-[10px] font-bold text-white/40 group-hover:text-[#F2CE63] transition-colors">
+                    <span className="text-[10px] font-bold text-white/70 group-hover:text-[#F2CE63] transition-colors">
                       #{String(idx + 1).padStart(2, "0")}
                     </span>
                   </div>
 
-                  <div>
-                    <h3 className="text-xs sm:text-sm font-bold text-white group-hover:text-[#F2CE63] transition-colors leading-snug">
+                  <div className="relative z-10">
+                    <h3 className="text-xs sm:text-sm font-bold text-white group-hover:text-[#F2CE63] transition-colors leading-snug drop-shadow-sm">
                       {role}
                     </h3>
-                    <span className="text-[10px] text-white/50 block mt-0.5">
+                    <span className="text-[10px] text-white/75 block mt-0.5">
                       Employment Ready
                     </span>
                   </div>

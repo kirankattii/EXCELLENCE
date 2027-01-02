@@ -111,7 +111,9 @@ export default function GallerySection({
   const [spotlightIndex, setSpotlightIndex] = useState(0);
   const [isAutoPlaying, setIsAutoPlaying] = useState(true);
   const [isStageInteracting, setIsStageInteracting] = useState(false);
-  const [showAll, setShowAll] = useState(showAllByDefault);
+  const [expandedSections, setExpandedSections] = useState<
+    Partial<Record<GalleryCategory, boolean>>
+  >({});
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
 
   const prefersReducedMotion = useReducedMotion();
@@ -158,12 +160,37 @@ export default function GallerySection({
     return results;
   }, [filteredPhotos, safeSpotlightIndex]);
 
-  const visibleBentoPhotos = useMemo(() => {
-    if (showAll || activeFilter !== "all" || filteredPhotos.length <= 9) {
-      return filteredPhotos;
-    }
-    return filteredPhotos.slice(0, 9);
-  }, [activeFilter, filteredPhotos, showAll]);
+  const filteredIndexById = useMemo(() => {
+    const map = new Map<string, number>();
+    filteredPhotos.forEach((item, index) => {
+      map.set(item.id, index);
+    });
+    return map;
+  }, [filteredPhotos]);
+
+  const mosaicSections = useMemo(() => {
+    const categories =
+      activeFilter === "all"
+        ? GALLERY_CATEGORIES.filter(
+            (c): c is { id: GalleryCategory; label: string } => c.id !== "all",
+          )
+        : GALLERY_CATEGORIES.filter(
+            (c): c is { id: GalleryCategory; label: string } =>
+              c.id === activeFilter,
+          );
+
+    return categories
+      .map((category) => {
+        const items = filteredPhotos.filter(
+          (item) => item.category === category.id,
+        );
+        return {
+          ...category,
+          items,
+        };
+      })
+      .filter((section) => section.items.length > 0);
+  }, [activeFilter, filteredPhotos]);
 
   const closeTopLayer = useCallback(async () => {
     const dialog = dialogRef.current;
@@ -655,9 +682,9 @@ export default function GallerySection({
           </div>
         )}
 
-        {/* 2. Interactive Bento Mosaic Grid (only on /gallery or when showMosaic is enabled) */}
+        {/* 2. Interactive Bento Mosaic Grid by Sections (only on /gallery or when showMosaic is enabled) */}
         {showMosaic ? (
-          <div className="space-y-6">
+          <div className="space-y-12">
             <div className="flex flex-wrap items-center justify-between gap-3">
               <div className="flex items-center gap-2.5">
                 <span className="inline-flex items-center justify-center w-8 h-8 rounded-full bg-[#EEF2F9] text-[#022653]">
@@ -668,83 +695,122 @@ export default function GallerySection({
                     Interactive Photo Mosaic
                   </h3>
                   <p className="text-xs text-slate-500 font-medium">
-                    Click any photograph to open high-resolution inspection mode
+                    Browse by section or click any photograph to open high-resolution inspection mode
                   </p>
                 </div>
               </div>
 
               <span className="text-xs font-bold text-slate-500 tabular-nums">
-                Showing {visibleBentoPhotos.length} of {filteredPhotos.length}{" "}
-                photos
+                {mosaicSections.length}{" "}
+                {mosaicSections.length === 1 ? "section" : "sections"} ·{" "}
+                {filteredPhotos.length} photos
               </span>
             </div>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-5">
-              {visibleBentoPhotos.map((photo, index) => (
-                <button
-                  key={photo.id}
-                  type="button"
-                  onClick={() => openLightbox(index)}
-                  aria-label={`Open ${photo.title} in fullscreen gallery`}
-                  className={`group relative text-left rounded-[28px] overflow-hidden border border-slate-200/90 shadow-[0_4px_20px_rgba(0,21,61,0.04)] hover:shadow-xl hover:border-[#022653]/40 transition-all duration-300 bg-slate-100 cursor-pointer ${getBentoLayoutClass(
-                    index,
-                    visibleBentoPhotos.length,
-                  )}`}
-                >
-                  <Image
-                    src={photo.src}
-                    alt={photo.title}
-                    fill
-                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                    className={`object-cover group-hover:scale-105 transition-transform duration-500 ${getObjectPositionClass(
-                      photo,
-                    )}`}
-                  />
+            {mosaicSections.map((section) => {
+              const isExpanded =
+                activeFilter !== "all" ||
+                Boolean(expandedSections[section.id]);
+              const visibleItems =
+                isExpanded || section.items.length <= 3
+                  ? section.items
+                  : section.items.slice(0, 3);
+              const hasMore =
+                activeFilter === "all" && section.items.length > 3;
 
-                  {/* Top Tag & Expand Indicator */}
-                  <div className="absolute top-4 left-4 right-4 flex items-center justify-between gap-2 z-10">
-                    <span className="inline-block gold-metallic text-[#00153D] text-[10px] font-black uppercase tracking-wider px-3 py-1 rounded-full shadow-sm">
-                      {photo.tag}
-                    </span>
+              return (
+                <div key={section.id} className="space-y-5">
+                  <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-200 pb-3">
+                    <div className="flex items-center gap-2.5">
+                      <h4 className="text-xl sm:text-2xl font-black text-slate-950 tracking-tight">
+                        {section.label}
+                      </h4>
+                      <span className="inline-flex items-center px-2.5 py-0.5 rounded-full bg-[#EEF2F9] text-[#022653] text-xs font-black tabular-nums">
+                        {section.items.length}
+                      </span>
+                    </div>
 
-                    <span className="w-8 h-8 rounded-full bg-[#00153D]/75 text-white flex items-center justify-center opacity-0 translate-y-1 group-hover:opacity-100 group-hover:translate-y-0 group-focus-visible:opacity-100 group-focus-visible:translate-y-0 transition-all duration-200 backdrop-blur-sm">
-                      <Expand className="w-3.5 h-3.5" aria-hidden="true" />
-                    </span>
+                    {hasMore && (
+                      <button
+                        type="button"
+                        onClick={() =>
+                          setExpandedSections((prev) => ({
+                            ...prev,
+                            [section.id]: !prev[section.id],
+                          }))
+                        }
+                        className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-slate-100 hover:bg-[#00153D] text-slate-800 hover:text-white text-xs font-black transition-colors cursor-pointer"
+                      >
+                        <span>
+                          {isExpanded
+                            ? "Show Less"
+                            : `View All ${section.items.length}`}
+                        </span>
+                        <ChevronRight
+                          className={`w-3.5 h-3.5 transition-transform ${
+                            isExpanded ? "rotate-90" : ""
+                          }`}
+                          aria-hidden="true"
+                        />
+                      </button>
+                    )}
                   </div>
 
-                  {/* Gradient Overlay & Caption */}
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#00153D]/90 via-[#00153D]/25 to-transparent opacity-85 group-hover:opacity-95 transition-opacity flex flex-col justify-end p-5 sm:p-6 text-white">
-                    <span className="text-[10px] font-black text-[#F2CE63] uppercase tracking-wider mb-1">
-                      {photo.categoryLabel}
-                    </span>
-                    <h4 className="text-base sm:text-lg font-black tracking-tight text-white leading-snug">
-                      {photo.title}
-                    </h4>
-                    <p className="text-xs text-white/80 font-medium mt-1 line-clamp-2">
-                      {photo.caption}
-                    </p>
-                  </div>
-                </button>
-              ))}
-            </div>
+                  <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-5">
+                    {visibleItems.map((photo, index) => {
+                      const lightboxIdx =
+                        filteredIndexById.get(photo.id) ?? index;
+                      return (
+                        <button
+                          key={photo.id}
+                          type="button"
+                          onClick={() => openLightbox(lightboxIdx)}
+                          aria-label={`Open ${photo.title} in fullscreen gallery`}
+                          className={`group relative text-left rounded-[28px] overflow-hidden border border-slate-200/90 shadow-[0_4px_20px_rgba(0,21,61,0.04)] hover:shadow-xl hover:border-[#022653]/40 transition-all duration-300 bg-slate-100 cursor-pointer ${getBentoLayoutClass(
+                            index,
+                            visibleItems.length,
+                          )}`}
+                        >
+                          <Image
+                            src={photo.src}
+                            alt={photo.title}
+                            fill
+                            sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                            className={`object-cover group-hover:scale-105 transition-transform duration-500 ${getObjectPositionClass(
+                              photo,
+                            )}`}
+                          />
 
-            {/* Expand / Collapse All Toggle */}
-            {activeFilter === "all" && filteredPhotos.length > 9 && !showAllByDefault && (
-              <div className="flex justify-center pt-2">
-                <button
-                  type="button"
-                  onClick={() => setShowAll((prev) => !prev)}
-                  className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-slate-950 hover:bg-[#00153D] text-white text-xs font-black tracking-wide shadow-md transition-colors cursor-pointer"
-                >
-                  <Images className="w-4 h-4" aria-hidden="true" />
-                  <span>
-                    {showAll
-                      ? "Show Featured Highlights"
-                      : `Explore All ${filteredPhotos.length} Moments`}
-                  </span>
-                </button>
-              </div>
-            )}
+                          {/* Top Tag & Expand Indicator */}
+                          <div className="absolute top-4 left-4 right-4 flex items-center justify-between gap-2 z-10">
+                            <span className="inline-block gold-metallic text-[#00153D] text-[10px] font-black uppercase tracking-wider px-3 py-1 rounded-full shadow-sm">
+                              {photo.tag}
+                            </span>
+
+                            <span className="w-8 h-8 rounded-full bg-[#00153D]/75 text-white flex items-center justify-center opacity-0 translate-y-1 group-hover:opacity-100 group-hover:translate-y-0 group-focus-visible:opacity-100 group-focus-visible:translate-y-0 transition-all duration-200 backdrop-blur-sm">
+                              <Expand className="w-3.5 h-3.5" aria-hidden="true" />
+                            </span>
+                          </div>
+
+                          {/* Gradient Overlay & Caption */}
+                          <div className="absolute inset-0 bg-gradient-to-t from-[#00153D]/90 via-[#00153D]/25 to-transparent opacity-85 group-hover:opacity-95 transition-opacity flex flex-col justify-end p-5 sm:p-6 text-white">
+                            <span className="text-[10px] font-black text-[#F2CE63] uppercase tracking-wider mb-1">
+                              {photo.categoryLabel}
+                            </span>
+                            <h5 className="text-base sm:text-lg font-black tracking-tight text-white leading-snug">
+                              {photo.title}
+                            </h5>
+                            <p className="text-xs text-white/80 font-medium mt-1 line-clamp-2">
+                              {photo.caption}
+                            </p>
+                          </div>
+                        </button>
+                      );
+                    })}
+                  </div>
+                </div>
+              );
+            })}
           </div>
         ) : (
           <div className="flex justify-center">

@@ -256,8 +256,8 @@ export default function AboutPage() {
               <ScrollReveal variant="fade-up" delay={0.1} className="lg:col-span-6 space-y-4">
                 <div className="relative w-full aspect-[16/10] rounded-[32px] overflow-hidden border border-slate-200 shadow-xl bg-slate-100">
                   <Image
-                    src="/eea-gallary/eea-gallary1.jpg"
-                    alt="Excellence Education Academy Goa reception lobby"
+                    src="/gallary/gallary1.jpg"
+                    alt="Excellence Education Academy Goa campus"
                     fill
                     className="object-cover"
                     sizes="(max-width: 1024px) 100vw, 50vw"

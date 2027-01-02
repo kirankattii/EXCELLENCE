@@ -5,7 +5,7 @@ import BackToTopButton from "@/components/BackToTopButton";
 
 export default function Footer() {
   return (
-    <footer className="bg-[#00153D] border-t border-[#10305D] text-slate-300">
+    <footer className="bg-[#000D26] border-t border-[#0B2247] text-slate-300">
       <div className="max-w-7xl mx-auto px-4 sm:px-8 py-10 sm:py-14">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10">
           {/* Column 1 (Brand Info) */}

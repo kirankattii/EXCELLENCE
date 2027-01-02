@@ -1,12 +1,5 @@
 import Image from "next/image";
-import {
-  Flame,
-  Globe2,
-  CheckCircle2,
-  ChefHat,
-  Award,
-  Ship,
-} from "lucide-react";
+import { CheckCircle2, Sparkles } from "lucide-react";
 import {
   ScrollReveal,
   StaggerContainer,
@@ -14,222 +7,184 @@ import {
 } from "@/components/ui/ScrollReveal";
 
 export default function WhyJoinUs() {
-  const pillars = [
-    {
-      num: "01",
-      icon: ChefHat,
-      title: "Practical, Hands-On Learning",
-      description:
-        "Our curriculum blends classroom theory with extensive practical experience through live cooking demonstrations, hands-on lab sessions, and industry internships.",
-    },
-    {
-      num: "02",
-      icon: Award,
-      title: "British CTH-UK Accreditation",
-      description:
-        "Our association with CTH-UK ensures your qualification is internationally recognized across over 100 countries, opening doors to global opportunities.",
-    },
-    {
-      num: "03",
-      icon: Ship,
-      title: "Dedicated Placement Support",
-      description:
-        "We support students with structured career guidance, interview preparation, and placement assistance, helping secure roles across hotels, resorts, catering, cruise lines, events, and airlines.",
-    },
-  ];
-
   return (
     <section
       id="why-join-us"
-      className="py-10 sm:py-14 bg-[#FAF9FD] border-b border-slate-200/80"
+      className="bg-white py-10 sm:py-14 border-b border-slate-100"
     >
-      <div className="max-w-7xl mx-auto px-4 sm:px-8 space-y-6 sm:space-y-8">
-        {/* Section Header */}
+      <div className="max-w-7xl mx-auto px-4 sm:px-8 space-y-8 sm:space-y-10">
+        {/* Section Header (moved from Stats) */}
         <ScrollReveal
           variant="fade-up"
-          className="max-w-6xl mx-auto text-center space-y-3 sm:space-y-4"
+          className="max-w-5xl mx-auto text-center space-y-4"
         >
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-slate-200 text-xs font-black text-[#022653] shadow-xs">
-            <span>• THE EXCELLENCE ADVANTAGE •</span>
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#EEF2F9] border border-[#022653]/20 text-xs font-black text-[#022653] shadow-xs">
+            <Sparkles className="w-3.5 h-3.5" aria-hidden="true" />
+            <span>PROVEN CAREER TRACK RECORD</span>
           </div>
 
-          <h2 className="text-2xl sm:text-4xl md:text-5xl font-black tracking-tight text-slate-950">
-            Top Reasons to Join Goa&apos;s Leading Culinary Academy
+          <h2 className="text-3xl sm:text-5xl font-black tracking-tight text-slate-950">
+            Accelerating your pathway into high-earning hospitality
           </h2>
 
-          <p className="text-sm sm:text-base md:text-lg text-slate-600 leading-relaxed max-w-4xl mx-auto font-normal">
-            Goa&apos;s booming hospitality sector makes it an ideal place to
-            train for a culinary career. Excellence Education Academy combines
-            this advantage with state-of-the-art facilities, expert instructors,
-            and globally recognized CTH-UK certification.
+          <p className="text-base sm:text-lg text-slate-600 max-w-4xl mx-auto font-normal">
+            Practical, hands-on culinary and bakery training with comprehensive
+            placement assistance preparing graduates for careers in top hotels,
+            resorts, and cruise lines worldwide.
           </p>
         </ScrollReveal>
 
-        {/* 3 Bento Feature Highlights matching reference Section 3 with Lime Badges */}
+        {/* Row 1: 1. British, 2. State, 3. Practical */}
         <StaggerContainer
           staggerDelay={0.1}
-          className="flex md:grid md:grid-cols-3 gap-4 sm:gap-6 overflow-x-auto md:overflow-x-visible snap-x snap-mandatory scroll-px-4 sm:scroll-px-8 md:scroll-px-0 scroll-smooth no-scrollbar -mx-4 px-4 sm:-mx-8 sm:px-8 md:mx-0 md:px-0 py-1 md:py-0"
+          className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch"
         >
-          {pillars.map((p, idx) => {
-            const Icon = p.icon;
-            return (
-              <StaggerItem
-                key={idx}
-                className="w-[82vw] sm:w-[340px] md:w-auto shrink-0 md:shrink snap-start bg-white rounded-[22px] sm:rounded-[28px] p-5 sm:p-6 sm:px-7 border border-slate-200/90 shadow-[0_4px_20px_rgba(0,21,61,0.03)] hover:shadow-[0_16px_36px_rgba(2,38,83,0.08)] hover:border-[#022653]/40 transition-all flex flex-col justify-between group cursor-default"
-              >
-                <div className="space-y-3 sm:space-y-3.5">
-                  <div className="flex items-center gap-3.5">
-                    {/* Electric Lime Square Badge */}
-                    <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-2xl gold-metallic text-[#00153D] flex items-center justify-center shrink-0 font-black shadow-sm group-hover:scale-105 transition-transform">
-                      <Icon className="w-5 h-5 sm:w-6 sm:h-6" />
-                    </div>
-                    <h3 className="text-lg sm:text-xl font-black text-slate-950 tracking-tight leading-snug">
-                      {p.title}
-                    </h3>
-                  </div>
+          {/* 1. British CTH-UK Accreditation (Deep Navy) */}
+          <StaggerItem className="lg:col-span-4 bg-[#00153D] text-white rounded-[28px] p-6 sm:p-7 shadow-xl flex flex-col justify-between space-y-6 relative overflow-hidden group">
+            <div
+              className="absolute -top-20 -right-20 w-64 h-64 bg-white/10 rounded-full blur-2xl pointer-events-none"
+              aria-hidden="true"
+            />
 
-                  <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-normal">
-                    {p.description}
-                  </p>
-
-                  {p.num === "02" && (
-                    <div className="pt-2">
-                      <div className="inline-flex items-center px-2.5 py-1.5 rounded-xl bg-slate-50 border border-slate-200/80">
-                        <Image
-                          src="/cth-approved.png"
-                          alt="CTH Approved Centre"
-                          width={140}
-                          height={56}
-                          className="h-6 sm:h-7 w-auto object-contain"
-                        />
-                      </div>
-                    </div>
-                  )}
-                </div>
-              </StaggerItem>
-            );
-          })}
-        </StaggerContainer>
-
-        {/* 2 Big Feature Visual Blocks */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-5 sm:gap-8 pt-0 ">
-          {/* Sub-block 1: State-of-the-Art Training Kitchens */}
-          <ScrollReveal
-            variant="fade-up"
-            delay={0.1}
-            className="bg-white rounded-[22px] sm:rounded-[32px] p-5 sm:p-8  border border-slate-200/90 shadow-[0_4px_24px_rgba(0,21,61,0.04)] hover:shadow-[0_16px_40px_rgba(2,38,83,0.08)] hover:border-[#022653]/40 transition-all duration-300 flex flex-col justify-between space-y-5 sm:space-y-8"
-          >
-            <div className="space-y-3.5 sm:space-y-4">
-              <div className="flex items-center gap-3.5 sm:gap-4">
-                <div className="w-11 h-11 sm:w-12 sm:h-12 shrink-0 rounded-2xl gold-metallic text-[#00153D] flex items-center justify-center shadow-xs">
-                  <Flame className="w-5 h-5 sm:w-6 sm:h-6" aria-hidden="true" />
-                </div>
-
-                <h3 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-950 tracking-tight leading-snug">
-                  State-of-the-Art Training Kitchens and Facilities
-                </h3>
+            <div className="space-y-3.5 relative z-10">
+              <div className="inline-flex items-center gap-3">
+                <span className="text-[11px] font-black uppercase tracking-widest text-[#F2CE63]">
+                  International Recognition
+                </span>
+                <span
+                  className="h-[2px] w-10 bg-[#F2CE63]/80 rounded-full"
+                  aria-hidden="true"
+                />
               </div>
 
-              <p className="text-sm sm:text-base text-slate-600 leading-relaxed font-normal">
-                In our modern kitchen and bakery labs, students train with
-                professional-grade equipment to simulate real restaurant and
-                hotel environments. They cook, bake, and mix drinks under the
-                guidance of experienced chefs through live demos and interactive
-                workshops.
+              <h3 className="text-2xl sm:text-[26px] font-black leading-tight tracking-tight text-white">
+                British CTH-UK Accreditation
+              </h3>
+
+              <p className="text-xs sm:text-sm text-white/90 leading-relaxed font-normal">
+                Our association with the Confederation of Tourism &amp;
+                Hospitality (CTH), UK ensures your qualification is recognized
+                across over 100 countries, opening doors to global pathways.
               </p>
-
-              <div className="space-y-2 pt-2">
-                <div className="flex items-center gap-2 text-xs font-semibold text-slate-700">
-                  <CheckCircle2
-                    className="w-4 h-4 text-[#022653]"
-                    aria-hidden="true"
-                  />
-                  <span>
-                    Professional-grade kitchen &amp; bakery training labs
-                  </span>
-                </div>
-                <div className="flex items-center gap-2 text-xs font-semibold text-slate-700">
-                  <CheckCircle2
-                    className="w-4 h-4 text-[#022653]"
-                    aria-hidden="true"
-                  />
-                  <span>
-                    Live cooking demonstrations &amp; interactive workshops
-                  </span>
-                </div>
-                <div className="flex items-center gap-2 text-xs font-semibold text-slate-700">
-                  <CheckCircle2
-                    className="w-4 h-4 text-[#022653]"
-                    aria-hidden="true"
-                  />
-                  <span>Simulated real restaurant and hotel environments</span>
-                </div>
-              </div>
             </div>
 
-            <div className="relative w-full aspect-[16/9] rounded-2xl overflow-hidden border border-slate-200 shadow-sm">
+            <div className="relative w-full aspect-[16/10] rounded-2xl overflow-hidden border border-white/15 shadow-md">
+              <Image
+                src="/images/cth-plaque.jpg"
+                alt="CTH - Confederation of Tourism & Hospitality Approved Centre Plaque"
+                fill
+                sizes="(max-width: 1024px) 100vw, 33vw"
+                className="object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+            </div>
+          </StaggerItem>
+
+          {/* 2. State-of-the-Art Training Kitchens (Crisp White) */}
+          <StaggerItem className="lg:col-span-4 bg-white rounded-[28px] p-6 sm:p-7 border border-slate-200/90 shadow-[0_4px_24px_rgba(0,21,61,0.04)] flex flex-col justify-between space-y-6 hover:border-[#022653]/40 hover:shadow-lg transition-all group">
+            <div className="space-y-3.5">
+              <span className="inline-block text-[11px] font-black uppercase tracking-wider text-[#00153D] bg-[#FAF9FD] px-3.5 py-1 rounded-full border border-[#DAB040]/45">
+                Campus Facilities
+              </span>
+
+              <h3 className="text-2xl sm:text-[26px] font-black text-[#00153D] leading-tight tracking-tight">
+                State-of-the-Art Training Kitchens
+              </h3>
+
+              <div
+                className="h-[2px] w-10 bg-[#DAB040] rounded-full"
+                aria-hidden="true"
+              />
+
+              <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-normal">
+                In our modern kitchen and bakery labs, students train with
+                professional-grade equipment designed to simulate real
+                restaurant and luxury hotel environments.
+              </p>
+            </div>
+
+            <div className="relative w-full aspect-[16/10] rounded-2xl overflow-hidden border border-slate-200/80 shadow-md">
               <Image
                 src="/eea-gallary/eea-gallary2.jpg"
                 alt="State-of-the-Art Commercial Training Kitchen at Excellence Education Academy Goa"
                 fill
-                className="object-cover"
+                sizes="(max-width: 1024px) 100vw, 33vw"
+                className="object-cover group-hover:scale-105 transition-transform duration-500"
               />
             </div>
-          </ScrollReveal>
+          </StaggerItem>
 
-          {/* Sub-block 2: Global Stage / Career Opportunities */}
+          {/* 3. Practical, Hands-On Learning (Shining Metallic Gold) */}
+          <StaggerItem className="lg:col-span-4 gold-metallic text-[#00153D] rounded-[28px] p-6 sm:p-7 shadow-xl flex flex-col justify-between space-y-6 relative overflow-hidden group">
+            <div className="space-y-3.5">
+              <span className="inline-block text-[11px] font-black uppercase tracking-wider text-[#00153D] bg-white/90 px-3.5 py-1 rounded-full shadow-xs">
+                Hands-On Training
+              </span>
+
+              <h3 className="text-2xl sm:text-[26px] font-black leading-tight tracking-tight text-[#00153D]">
+                Practical, Hands-On Learning
+              </h3>
+
+              <p className="text-xs sm:text-sm text-[#00153D]/90 leading-relaxed font-medium">
+                Our curriculum blends classroom theory with extensive practical
+                experience through live cooking demonstrations, hands-on lab
+                sessions, and industry internships.
+              </p>
+            </div>
+
+            <div className="relative w-full aspect-[16/10] rounded-2xl overflow-hidden border border-black/10 shadow-md">
+              <Image
+                src="/images/courses/culinary-skills.jpg"
+                alt="Chef plating dish during hands-on practical culinary training"
+                fill
+                sizes="(max-width: 1024px) 100vw, 33vw"
+                className="object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+            </div>
+          </StaggerItem>
+        </StaggerContainer>
+
+        {/* Row 2: 4. Career Opportunities, 5. Dedicated Placement Support */}
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 items-stretch">
+          {/* 4. Career Opportunities */}
           <ScrollReveal
             variant="fade-up"
-            delay={0.2}
-            className="bg-white rounded-[22px] sm:rounded-[32px] p-5 sm:p-6 md:p-7 border border-slate-200/90 shadow-[0_4px_24px_rgba(0,21,61,0.04)] hover:shadow-[0_16px_40px_rgba(2,38,83,0.08)] hover:border-[#022653]/40 transition-all duration-300 flex flex-col justify-between space-y-5 sm:space-y-8"
+            delay={0.1}
+            className="bg-white rounded-[28px] p-6 sm:p-8 border border-slate-200/90 shadow-[0_4px_24px_rgba(0,21,61,0.04)] hover:shadow-[0_16px_40px_rgba(2,38,83,0.08)] hover:border-[#022653]/40 transition-all duration-300 flex flex-col justify-between space-y-6 group"
           >
-            <div className="space-y-3.5 sm:space-y-4">
-              <div className="flex items-center gap-3.5 sm:gap-4">
-                <div className="w-11 h-11 sm:w-12 sm:h-12 shrink-0 rounded-2xl gold-metallic text-[#00153D] flex items-center justify-center shadow-xs">
-                  <Globe2 className="w-5 h-5 sm:w-6 sm:h-6" aria-hidden="true" />
-                </div>
+            <div className="space-y-3.5">
+              <span className="inline-block text-[11px] font-black uppercase tracking-wider text-[#00153D] bg-[#FAF9FD] px-3.5 py-1 rounded-full border border-[#DAB040]/45">
+                Global Pathways
+              </span>
 
-                <h3 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-950 tracking-tight leading-snug">
-                  Career Opportunities &amp; Placements
-                </h3>
-              </div>
+              <h3 className="text-2xl sm:text-[26px] font-black text-[#00153D] leading-tight tracking-tight">
+                Career Opportunities
+              </h3>
+
+              <div
+                className="h-[2px] w-10 bg-[#DAB040] rounded-full"
+                aria-hidden="true"
+              />
 
               <p className="text-sm sm:text-base text-slate-600 leading-relaxed font-normal">
-                Graduates build careers across hotels and resorts, restaurants
-                and catering, cruise lines, event management, airlines, and
-                more. We support students with professional career guidance and
-                structured industry placement assistance.
+                Graduates build rewarding careers across luxury hotels and
+                resorts, fine-dining restaurants, international cruise lines,
+                event management, and airline hospitality.
               </p>
 
-              <div className="space-y-2 pt-2">
+              <div className="space-y-2 pt-1">
                 <div className="flex items-center gap-2 text-xs font-semibold text-slate-700">
                   <CheckCircle2
-                    className="w-4 h-4 text-[#022653]"
+                    className="w-4 h-4 text-[#022653] shrink-0"
                     aria-hidden="true"
                   />
-                  <span>
-                    Industry-focused career guidance and placement preparation
-                  </span>
+                  <span>Luxury hotels, resorts, and fine-dining restaurants</span>
                 </div>
                 <div className="flex items-center gap-2 text-xs font-semibold text-slate-700">
                   <CheckCircle2
-                    className="w-4 h-4 text-[#022653]"
+                    className="w-4 h-4 text-[#022653] shrink-0"
                     aria-hidden="true"
                   />
-                  <span>
-                    Dedicated placement cell connecting graduates with
-                    recruiters
-                  </span>
-                </div>
-                <div className="flex items-center gap-2 text-xs font-semibold text-slate-700">
-                  <CheckCircle2
-                    className="w-4 h-4 text-[#022653]"
-                    aria-hidden="true"
-                  />
-                  <span>
-                    Comprehensive placement assistance across global hospitality
-                    sectors
-                  </span>
+                  <span>International cruise lines, airlines, and global events</span>
                 </div>
               </div>
             </div>
@@ -237,9 +192,71 @@ export default function WhyJoinUs() {
             <div className="relative w-full aspect-[16/9] rounded-2xl overflow-hidden border border-slate-200 shadow-sm">
               <Image
                 src="/images/cruise-hospitality.jpg"
-                alt="Global Cruise Hospitality Career Placements"
+                alt="Global Hospitality and Cruise Line Career Opportunities"
                 fill
-                className="object-cover"
+                sizes="(max-width: 1024px) 100vw, 50vw"
+                className="object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+            </div>
+          </ScrollReveal>
+
+          {/* 5. Dedicated Placement Support */}
+          <ScrollReveal
+            variant="fade-up"
+            delay={0.2}
+            className="bg-[#00153D] text-white rounded-[28px] p-6 sm:p-8 shadow-xl flex flex-col justify-between space-y-6 relative overflow-hidden group"
+          >
+            <div
+              className="absolute -top-20 -right-20 w-64 h-64 bg-white/10 rounded-full blur-2xl pointer-events-none"
+              aria-hidden="true"
+            />
+
+            <div className="space-y-3.5 relative z-10">
+              <div className="inline-flex items-center gap-3">
+                <span className="text-[11px] font-black uppercase tracking-widest text-[#F2CE63]">
+                  Global Hospitality Careers
+                </span>
+                <span
+                  className="h-[2px] w-10 bg-[#F2CE63]/80 rounded-full"
+                  aria-hidden="true"
+                />
+              </div>
+
+              <h3 className="text-2xl sm:text-[26px] font-black leading-tight tracking-tight text-white">
+                Placement Support
+              </h3>
+
+              <p className="text-sm sm:text-base text-white/90 leading-relaxed font-normal">
+                We support students with structured career guidance, interview
+                preparation, and placement assistance, connecting graduates with
+                leading hospitality recruiters worldwide.
+              </p>
+
+              <div className="space-y-2 pt-1">
+                <div className="flex items-center gap-2 text-xs font-semibold text-white/90">
+                  <CheckCircle2
+                    className="w-4 h-4 text-[#F2CE63] shrink-0"
+                    aria-hidden="true"
+                  />
+                  <span>Structured interview preparation and portfolio coaching</span>
+                </div>
+                <div className="flex items-center gap-2 text-xs font-semibold text-white/90">
+                  <CheckCircle2
+                    className="w-4 h-4 text-[#F2CE63] shrink-0"
+                    aria-hidden="true"
+                  />
+                  <span>Dedicated placement cell connecting graduates with recruiters</span>
+                </div>
+              </div>
+            </div>
+
+            <div className="relative w-full aspect-[16/9] rounded-2xl overflow-hidden border border-white/15 shadow-md">
+              <Image
+                src="/images/placement-interview.jpg"
+                alt="Hospitality career placement interview at Excellence Education Academy"
+                fill
+                sizes="(max-width: 1024px) 100vw, 50vw"
+                className="object-cover group-hover:scale-105 transition-transform duration-500"
               />
             </div>
           </ScrollReveal>

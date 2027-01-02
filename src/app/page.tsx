@@ -4,7 +4,6 @@ import WhyJoinUs from "@/components/WhyJoinUs";
 // import GallerySection from "@/components/GallerySection";
 import Testimonials from "@/components/Testimonials";
 // import CertificatesShowcase from "@/components/CertificatesShowcase";
-import Stats from "@/components/Stats";
 // import BlogSection from "@/components/BlogSection";
 import AdmissionForm from "@/components/AdmissionForm";
 import { buildPageMetadata } from "@/lib/seo";
@@ -48,9 +47,6 @@ export default function Home() {
 
         {/* 7. Official UK Diplomas — Featured CTH collection on Home */}
         {/* <CertificatesShowcase showIndividualGrid={false} /> */}
-
-        {/* 8. Career Support — Internships, career guidance and verified opportunities */}
-        <Stats />
 
         {/* 8. Latest Workshops & Events — Academy activities and masterclasses */}
         {/* <BlogSection /> */}

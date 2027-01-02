@@ -34,7 +34,7 @@ export default function AboutHero() {
           <span className="text-[#FFDF96]">About</span>
         </nav>
 
-        <div className="mt-4 grid min-h-0 flex-1 items-end gap-3 sm:mt-5 lg:grid-cols-[minmax(0,1.05fr)_minmax(280px,0.95fr)] lg:items-center lg:gap-10">
+        <div className="mt-4 flex min-h-0 flex-1 items-end sm:mt-5 lg:items-center">
           <div className="max-w-xl">
             <p className="text-[12px] font-semibold tracking-wide text-[#FFDF96] sm:text-sm">Excellence Education Academy, Goa</p>
             <h1 className={`${instrument.className} about-hero-title mt-1 text-[clamp(1.85rem,5.2vw,3.85rem)] leading-[0.92] text-white`}>
@@ -55,44 +55,6 @@ export default function AboutHero() {
               <Link href="/courses" className="inline-flex h-9 items-center rounded-full bg-white/10 px-3.5 text-[12px] font-bold text-white ring-1 ring-white/30 backdrop-blur-md transition hover:bg-white/20 sm:h-11 sm:px-5 sm:text-sm">
                 Explore courses
               </Link>
-            </div>
-          </div>
-
-          <div className="hidden min-h-0 lg:grid lg:h-[min(38vh,340px)] lg:grid-cols-[1.35fr_0.75fr] lg:gap-3">
-            <figure className="relative overflow-hidden rounded-[28px] ring-1 ring-white/20">
-              <Image
-                src="/eea-gallary/eea-gallary2.jpg"
-                alt="Commercial hot kitchen at Excellence Education Academy"
-                fill
-                loading="eager"
-                sizes="(max-width: 1024px) 0vw, 32vw"
-                className="object-cover"
-              />
-              <figcaption className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#00122E]/85 to-transparent px-4 py-3 text-sm font-semibold">
-                Hot kitchen training floor
-              </figcaption>
-            </figure>
-            <div className="grid grid-rows-2 gap-3">
-              <figure className="relative overflow-hidden rounded-[22px] ring-1 ring-white/20">
-                <Image
-                  src="/eea-gallary/eea-gallary4.jpg"
-                  alt="Bakery and pastry lab at Excellence Education Academy"
-                  fill
-                  loading="eager"
-                  sizes="(max-width: 1024px) 0vw, 16vw"
-                  className="object-cover"
-                />
-              </figure>
-              <figure className="relative overflow-hidden rounded-[22px] ring-1 ring-white/20">
-                <Image
-                  src="/eea-gallary/eea-gallary6.jpg"
-                  alt="Kitchen workstations at Excellence Education Academy"
-                  fill
-                  loading="eager"
-                  sizes="(max-width: 1024px) 0vw, 16vw"
-                  className="object-cover"
-                />
-              </figure>
             </div>
           </div>
         </div>
