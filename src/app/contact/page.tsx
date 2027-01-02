@@ -10,7 +10,6 @@ import {
   Sparkles,
 } from "lucide-react";
 import AdmissionForm from "@/components/AdmissionForm";
-import { HeroAtmosphere } from "@/components/ui/HeroAtmosphere";
 import { buildPageMetadata } from "@/lib/seo";
 import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
 
@@ -45,9 +44,36 @@ export default function ContactPage() {
 
       <main className="flex-grow">
         {/* 1. Hero Section */}
-        <section className="relative pt-28 sm:pt-36 pb-20 sm:pb-24 overflow-hidden text-white bg-gradient-to-b from-[#00153D] via-[#00153D] to-[#022653]">
-          {/* Faded White Globe, UK Flag & Cruise Ship Atmosphere */}
-          <HeroAtmosphere />
+        <section className="relative pt-28 sm:pt-36 pb-20 sm:pb-24 overflow-hidden text-white bg-[#00122E]">
+          {/* Big Ben & London Bridge Background Imagery (Mobile & Desktop) */}
+          <Image
+            src="/images/london-cth-mobile-bg.jpg"
+            alt=""
+            fill
+            loading="eager"
+            fetchPriority="high"
+            sizes="100vw"
+            className="md:hidden object-cover object-center pointer-events-none"
+            aria-hidden="true"
+          />
+          <Image
+            src="/images/london-cth-bg.jpg"
+            alt="Big Ben and London Bridge at dusk"
+            fill
+            loading="eager"
+            fetchPriority="high"
+            sizes="100vw"
+            className="hidden md:block object-cover object-[50%_42%] pointer-events-none"
+            aria-hidden="true"
+          />
+          <div
+            className="absolute inset-0 bg-gradient-to-b from-[#00122E]/70 via-[#00153D]/45 to-[#00122E]/75 pointer-events-none"
+            aria-hidden="true"
+          />
+          <div
+            className="absolute inset-0 bg-[radial-gradient(ellipse_65%_50%_at_50%_45%,rgba(0,21,61,0.5),transparent_75%)] pointer-events-none"
+            aria-hidden="true"
+          />
           <div className="max-w-7xl mx-auto px-4 sm:px-8 relative z-10 text-center space-y-6">
             {/* Breadcrumb */}
             <nav
@@ -249,9 +275,6 @@ export default function ContactPage() {
             </div>
           </div>
         </section>
-
-        {/* 4. Contact & Admissions Inquiry Form */}
-        <AdmissionForm />
 
       </main>
 
