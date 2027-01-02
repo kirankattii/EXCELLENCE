@@ -43,6 +43,30 @@ const TESTIMONIALS: TestimonialItem[] = [
     quote:
       "From dough lamination to chocolate tempering, our faculty guided us step by step. Earning an Ofqual-regulated CTH diploma from the UK is a proud milestone in my career.",
   },
+  {
+    name: "Ashwini Ajendra Kumar Bawa",
+    role: "CTH Level 2 Certificate in Professional Restaurant Front of House Service",
+    location: "Distinction • Goa Campus",
+    image: "/testinomials/Copy of IMG_1260 (1).jpg",
+    quote:
+      "Training in front-of-house dining etiquette, guest service standards, and practical service drills helped me graduate with Distinction and earn my UK-regulated CTH certificate.",
+  },
+  {
+    name: "Richard Victor Pereira",
+    role: "CTH Level 2 Certificate in Professional Restaurant Front of House Service",
+    location: "Merit • Goa Campus",
+    image: "/testinomials/Copy of IMG_1248 (1).jpg",
+    quote:
+      "The structured hospitality mentorship and real restaurant service practice at Excellence Education Academy prepared me with the confidence and skills for international service standards.",
+  },
+  {
+    name: "Suleman",
+    role: "CTH Level 2 Certificate in Professional Restaurant Front of House Service",
+    location: "Distinction • Goa Campus",
+    image: "/testinomials/cb912b19-b3a9-4763-a0a7-c6abef574be0 (1).png",
+    quote:
+      "Hands-on front-of-house hospitality training and supportive faculty guidance enabled me to master fine-dining service and achieve Distinction in my CTH UK qualification.",
+  },
 ];
 
 function TestimonialCard({ item }: { item: TestimonialItem }) {
