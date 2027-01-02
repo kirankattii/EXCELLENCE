@@ -2,6 +2,7 @@ export type GalleryCategory =
   | "practicals"
   | "kitchens"
   | "hospitality"
+  | "workshops"
   | "launch";
 
 export interface GalleryItem {
@@ -24,6 +25,7 @@ export const GALLERY_CATEGORIES: {
   { id: "practicals", label: "Live Practicals" },
   { id: "kitchens", label: "Kitchens & Labs" },
   { id: "hospitality", label: "Campus & Hospitality" },
+  { id: "workshops", label: "Workshops & Events" },
   { id: "launch", label: "Inauguration & Launch" },
 ];
 
@@ -358,6 +360,291 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     category: "launch",
     categoryLabel: "Inauguration & Launch",
     tag: "Community",
+    focalPoint: "top",
+  },
+
+  // Cake Mixing — Chubby Cheeks School x EEA
+  {
+    id: "cake-mixing-chubby-1",
+    src: "/images/events/cake-mixing-chubby-1.jpg",
+    title: "Cake Mixing Ceremony • Chubby Cheeks School",
+    caption:
+      "Students wearing hairnets and gloves enthusiastically mixing festive dry fruits, nuts, and aromatic spices during our Chubby Cheeks School x EEA cake mixing session.",
+    category: "workshops",
+    categoryLabel: "Workshops & Events",
+    tag: "Cake Mixing",
+    focalPoint: "top",
+  },
+  {
+    id: "cake-mixing-chubby-2",
+    src: "/images/events/cake-mixing-chubby-2.jpg",
+    title: "Festive Dry Fruits & Spice Blending",
+    caption:
+      "Hands-on seasonal cake mixing close-up as young participants blend candied peels, raisins, cherries, and warm holiday spices.",
+    category: "workshops",
+    categoryLabel: "Workshops & Events",
+    tag: "Cake Mixing",
+    focalPoint: "center",
+  },
+  {
+    id: "cake-mixing-chubby-3",
+    src: "/images/events/cake-mixing-chubby-3.jpg",
+    title: "Chubby Cheeks x EEA Group Celebration",
+    caption:
+      "Students and culinary faculty proudly displaying the freshly mixed festive batch and participation certificates after the workshop.",
+    category: "workshops",
+    categoryLabel: "Workshops & Events",
+    tag: "School Outreach",
+    focalPoint: "top",
+  },
+  {
+    id: "cake-mixing-dryfruits",
+    src: "/images/events/cake-mixing-dryfruits.jpg",
+    title: "Overhead Festive Fruit & Spice Medley",
+    caption:
+      "Rich overhead texture of candied fruits, raisins, nuts, and aromatic spices ready for the seasonal cake mixing tradition.",
+    category: "workshops",
+    categoryLabel: "Workshops & Events",
+    tag: "Cake Mixing",
+    focalPoint: "center",
+  },
+
+  // German Bakery Class
+  {
+    id: "german-bakery-1",
+    src: "/images/events/german-bakery-1.jpg",
+    title: "German Bakery Masterclass • Dining Session",
+    caption:
+      "Participants seated in our Goa campus dining hall for an interactive tasting and presentation on authentic German baking traditions.",
+    category: "workshops",
+    categoryLabel: "Workshops & Events",
+    tag: "German Bakery",
+    focalPoint: "top",
+  },
+  {
+    id: "german-bakery-2",
+    src: "/images/events/german-bakery-2.jpg",
+    title: "German Bakery Workshop Briefing",
+    caption:
+      "Faculty introducing European dough techniques and classic recipes inside our sunlit beverage and hospitality training studio.",
+    category: "workshops",
+    categoryLabel: "Workshops & Events",
+    tag: "German Bakery",
+    focalPoint: "top",
+  },
+  {
+    id: "german-bakery-3",
+    src: "/images/events/german-bakery-3.jpg",
+    title: "German Bakery Class Participants & Faculty",
+    caption:
+      "Group portrait of attendees and chef mentors gathered beside freshly baked German pastries in the commercial training kitchen.",
+    category: "workshops",
+    categoryLabel: "Workshops & Events",
+    tag: "German Bakery",
+    focalPoint: "top",
+  },
+  {
+    id: "german-bakery-pastries",
+    src: "/images/events/german-bakery-pastries.jpg",
+    title: "Freshly Baked German Custard Pastries",
+    caption:
+      "Warm golden slices of traditional German cream pastry plated fresh from the ovens during the masterclass.",
+    category: "workshops",
+    categoryLabel: "Workshops & Events",
+    tag: "German Bakery",
+    focalPoint: "center",
+  },
+  {
+    id: "german-bakery-demo",
+    src: "/images/events/german-bakery-demo.jpg",
+    title: "Live Baking Demo in the Hot Kitchen",
+    caption:
+      "Workshop participants watching closely under the commercial exhaust hood during a hands-on German baking demonstration.",
+    category: "workshops",
+    categoryLabel: "Workshops & Events",
+    tag: "German Bakery",
+    focalPoint: "top",
+  },
+
+  // St Xaviers HSS x EEA
+  {
+    id: "st-xaviers-1",
+    src: "/images/events/st-xaviers-1.jpg",
+    title: "St Xavier's HSS • Dining Service Mentorship",
+    caption:
+      "Faculty demonstrating formal table service etiquette to visiting St Xavier's Higher Secondary School students.",
+    category: "workshops",
+    categoryLabel: "Workshops & Events",
+    tag: "St Xavier's HSS",
+    focalPoint: "top",
+  },
+  {
+    id: "st-xaviers-reception",
+    src: "/images/events/st-xaviers-reception.jpg",
+    title: "St Xavier's HSS • Campus Welcome & Group Photo",
+    caption:
+      "Visiting St Xavier's Higher Secondary School students cheering together at our festively decorated Alto Porvorim reception.",
+    category: "workshops",
+    categoryLabel: "Workshops & Events",
+    tag: "St Xavier's HSS",
+    focalPoint: "top",
+  },
+  {
+    id: "st-xaviers-classroom",
+    src: "/images/events/st-xaviers-classroom.jpg",
+    title: "St Xavier's HSS • Career Orientation Session",
+    caption:
+      "Students attending an interactive hospitality career briefing inside our campus classroom.",
+    category: "workshops",
+    categoryLabel: "Workshops & Events",
+    tag: "St Xavier's HSS",
+    focalPoint: "top",
+  },
+  {
+    id: "st-xaviers-3",
+    src: "/images/events/st-xaviers-3.jpg",
+    title: "St Xavier's HSS • Live Cooking Demo",
+    caption:
+      "Interactive hot-kitchen demonstration introducing students to professional pan techniques and commercial kitchen workflow.",
+    category: "workshops",
+    categoryLabel: "Workshops & Events",
+    tag: "St Xavier's HSS",
+    focalPoint: "top",
+  },
+
+  // Arabic Cuisine Workshop
+  {
+    id: "arabic-cuisine-1",
+    src: "/images/events/arabic-cuisine-1.jpg",
+    title: "Arabic Cuisine Workshop • Full Group",
+    caption:
+      "Participants and faculty standing behind the completed Arabic culinary spread inside our Alto Porvorim hospitality lounge.",
+    category: "workshops",
+    categoryLabel: "Workshops & Events",
+    tag: "Arabic Cuisine",
+    focalPoint: "top",
+  },
+  {
+    id: "arabic-cuisine-2",
+    src: "/images/events/arabic-cuisine-2.jpg",
+    title: "Arabic Feast & Mezze Display",
+    caption:
+      "An abundant spread of spiced Mandi rice, silky hummus, grilled meats, dips, and chilled mocktails prepared during the masterclass.",
+    category: "workshops",
+    categoryLabel: "Workshops & Events",
+    tag: "Arabic Cuisine",
+    focalPoint: "center",
+  },
+  {
+    id: "arabic-cuisine-3",
+    src: "/images/events/arabic-cuisine-3.jpg",
+    title: "Signature Spiced Arabic Chicken Mandi",
+    caption:
+      "Fragrant long-grain basmati rice crowned with spiced roast chicken, golden raisins, and toasted cashews.",
+    category: "workshops",
+    categoryLabel: "Workshops & Events",
+    tag: "Arabic Cuisine",
+    focalPoint: "center",
+  },
+  {
+    id: "arabic-cuisine-4",
+    src: "/images/events/arabic-cuisine-4.jpg",
+    title: "Artisan Chickpea Hummus",
+    caption:
+      "Velvety Middle Eastern hummus finished with whole chickpeas, paprika, and extra-virgin olive oil.",
+    category: "workshops",
+    categoryLabel: "Workshops & Events",
+    tag: "Arabic Cuisine",
+    focalPoint: "center",
+  },
+  {
+    id: "arabic-cuisine-5",
+    src: "/images/events/arabic-cuisine-5.jpg",
+    title: "Herb-Garnished Grilled Arabic Chicken",
+    caption:
+      "Char-grilled spiced chicken finished with fresh herbs, prepared during the hands-on Arabic Cuisine class.",
+    category: "workshops",
+    categoryLabel: "Workshops & Events",
+    tag: "Arabic Cuisine",
+    focalPoint: "center",
+  },
+  {
+    id: "arabic-cuisine-pouring",
+    src: "/images/events/arabic-cuisine-pouring.jpg",
+    title: "Arabic Cuisine • Signature Beverage Service",
+    caption:
+      "Chef and faculty pouring refreshing house-made citrus drinks alongside the Arabic feast during live service.",
+    category: "workshops",
+    categoryLabel: "Workshops & Events",
+    tag: "Arabic Cuisine",
+    focalPoint: "top",
+  },
+  {
+    id: "arabic-cuisine-prep",
+    src: "/images/events/arabic-cuisine-prep.jpg",
+    title: "Arabic Cuisine • Hands-On Kitchen Prep",
+    caption:
+      "Participant whipping a fresh cream accompaniment inside the commercial training kitchen during the workshop.",
+    category: "workshops",
+    categoryLabel: "Workshops & Events",
+    tag: "Arabic Cuisine",
+    focalPoint: "top",
+  },
+  {
+    id: "arabic-cuisine-6",
+    src: "/images/events/arabic-cuisine-6.jpg",
+    title: "Arabic Cuisine Workshop Certificates",
+    caption:
+      "Graduates proudly holding their completion certificates in front of the Excellence Education Academy emblem wall.",
+    category: "workshops",
+    categoryLabel: "Workshops & Events",
+    tag: "Arabic Cuisine",
+    focalPoint: "top",
+  },
+
+  // Spring Valley HSS x EEA
+  {
+    id: "spring-valley-1",
+    src: "/images/events/spring-valley-1.jpg",
+    title: "Spring Valley HSS • Patisserie Lab Visit",
+    caption:
+      "Visiting Spring Valley Higher Secondary School students and teachers exploring our climate-controlled bakery and pastry studio.",
+    category: "workshops",
+    categoryLabel: "Workshops & Events",
+    tag: "Spring Valley HSS",
+    focalPoint: "top",
+  },
+  {
+    id: "spring-valley-2",
+    src: "/images/events/spring-valley-2.jpg",
+    title: "Spring Valley HSS • Hands-On Baking",
+    caption:
+      "Students participating in a live dough-preparation and cocoa-mixing session guided by our pastry chef.",
+    category: "workshops",
+    categoryLabel: "Workshops & Events",
+    tag: "Spring Valley HSS",
+    focalPoint: "top",
+  },
+  {
+    id: "spring-valley-tray",
+    src: "/images/events/spring-valley-tray.jpg",
+    title: "Spring Valley HSS • Student Bakery Showcase",
+    caption:
+      "Visiting students proudly holding their freshly crafted tray of chocolate treats inside the pastry studio.",
+    category: "workshops",
+    categoryLabel: "Workshops & Events",
+    tag: "Spring Valley HSS",
+    focalPoint: "top",
+  },
+  {
+    id: "spring-valley-3",
+    src: "/images/events/spring-valley-3.jpg",
+    title: "Spring Valley HSS • Cruise Hospitality Briefing",
+    caption:
+      "Interactive classroom presentation introducing students to global Cruise Hospitality career pathways and CTH UK qualifications.",
+    category: "workshops",
+    categoryLabel: "Workshops & Events",
+    tag: "Spring Valley HSS",
     focalPoint: "top",
   },
 ];

@@ -130,6 +130,7 @@ export default function GallerySection({
       practicals: 0,
       kitchens: 0,
       hospitality: 0,
+      workshops: 0,
       launch: 0,
     };
     for (const item of GALLERY_ITEMS) {
