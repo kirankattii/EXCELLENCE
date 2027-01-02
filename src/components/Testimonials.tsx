@@ -55,7 +55,7 @@ const TESTIMONIALS: TestimonialItem[] = [
     name: "Richard Victor Pereira",
     role: "CTH Level 2 Certificate in Professional Restaurant Front of House Service",
     location: "Merit • Goa Campus",
-    image: "/testinomials/Copy of IMG_1248 (1).jpg",
+    image: "/testinomials/richard.jpg",
     quote:
       "The structured hospitality mentorship and real restaurant service practice at Excellence Education Academy prepared me with the confidence and skills for international service standards.",
   },
@@ -66,6 +66,14 @@ const TESTIMONIALS: TestimonialItem[] = [
     image: "/testinomials/cb912b19-b3a9-4763-a0a7-c6abef574be0 (1).png",
     quote:
       "Hands-on front-of-house hospitality training and supportive faculty guidance enabled me to master fine-dining service and achieve Distinction in my CTH UK qualification.",
+  },
+  {
+    name: "CTH Level 1 Graduate",
+    role: "CTH Level 1 Award in Basic Cookery Skills",
+    location: "Graduated • Goa Campus",
+    image: "/testinomials/WhatsApp Image 2027-01-02 at 3.54.56 PM.jpeg",
+    quote:
+      "Starting from foundational knife skills and kitchen hygiene, the practical culinary sessions at Excellence Education Academy helped me earn my CTH UK Award.",
   },
 ];
 
